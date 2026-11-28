@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:51:36+09:00",
+ "updated": "2026-11-29T08:00:02+09:00",
  "queue": {
   "published": 221,
   "rejected": 35,
@@ -12,7 +12,12 @@
  "pending_requests": 0,
  "last_result": "published fugaku-supercomputer-security-incident-2026",
  "consecutive_failures": 0,
- "current_job": null,
+ "current_job": {
+  "job": "ppp-reconcile",
+  "label": "プラットフォーム同期",
+  "since": "2026-11-29T08:00:02+09:00",
+  "engine": "none"
+ },
  "last_run": {
   "job": "x-auto-improve",
   "label": "x-auto-improve",
