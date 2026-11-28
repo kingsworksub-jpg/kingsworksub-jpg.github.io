@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:24:45+09:00",
+ "updated": "2026-11-29T03:19:46+09:00",
  "items": [
   {
    "category": "gear",
@@ -18097,6 +18097,841 @@
    "id": "2026w48-049",
    "status": "approved",
    "created": "2026-11-27",
+   "retry": 0
+  },
+  {
+   "category": "software",
+   "new_category": null,
+   "theme": "LMMSで最初の1曲を作る、無料DAWのトラックとパターンを覚える",
+   "angle": "LMMSのSong EditorとBeat+Bassline Editorの役割を整理し、無料DAWで最初の1曲を組み立てる手順を説明する。",
+   "article_type": "guide",
+   "keywords": [
+    "LMMS 使い方",
+    "無料 DAW 初心者",
+    "LMMS パターン"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://lmms.io/download",
+    "https://lmms.io/",
+    "https://docs.lmms.io/user-manual/getting-started/faq",
+    "https://github.com/LMMS/lmms"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/LMMS_0.4.0_ScreenShot.png/960px-LMMS_0.4.0_ScreenShot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:LMMS_0.4.0_ScreenShot.png",
+     "license": "Public domain",
+     "author": "Sam H. (SH10453), Michigan, USA",
+     "title": "LMMS 0.4.0 ScreenShot.png"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/LMMS_1.0.0.png/960px-LMMS_1.0.0.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:LMMS_1.0.0.png",
+     "license": "CC0",
+     "author": "Sti2nd",
+     "title": "LMMS 1.0.0.png"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/LMMS_1.2.1_Demo.png/960px-LMMS_1.2.1_Demo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:LMMS_1.2.1_Demo.png",
+     "license": "CC0",
+     "author": "Ranged Ranger",
+     "title": "LMMS 1.2.1 Demo.png"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 22,
+    "verifiable": 20,
+    "images": 18,
+    "season": 12,
+    "demand": 9,
+    "amazon": 0,
+    "total": 81
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-050",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "setup",
+   "new_category": null,
+   "theme": "ヘッドホンスタンドで机を整える、置きっぱなしが生む埃とケーブルの問題",
+   "angle": "ヘッドホンをスタンドに立てることがケーブルの絡まりやイヤーパッドの傷みをどう減らすか、机の上に定位置をつくる意味を整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "ヘッドホンスタンド 必要性",
+    "デスク ケーブル整理"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://ergovanta.com/blogs/news/benefits-of-a-headphone-stand-which-storage-option-fits",
+    "https://desky.com/blogs/news/headphone-stand-vs-desk-hook-comparison",
+    "https://en.wikipedia.org/wiki/Headphones"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Devialet_200_remote_%26_Headphone_stand_%282015-04-12_19.22.38_by_c-g.%29.jpg/960px-Devialet_200_remote_%26_Headphone_stand_%282015-04-12_19.22.38_by_c-g.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Devialet_200_remote_%26_Headphone_stand_(2015-04-12_19.22.38_by_c-g.).jpg",
+     "license": "CC BY 2.0",
+     "author": "c-g.",
+     "title": "Devialet 200 remote & Headphone stand (2015-04-12 19.22.38 by c-g.).jpg"
+    },
+    {
+     "url": "https://live.staticflickr.com/4618/40245358391_3d5ea9e749_b.jpg",
+     "page": "https://www.flickr.com/photos/43319799@N00/40245358391",
+     "license": "BY-SA 2.0",
+     "author": "Technomancy",
+     "title": "DIY headphone stand"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/CES_2012_-_Ferrari_headphones_%286791380478%29.jpg/960px-CES_2012_-_Ferrari_headphones_%286791380478%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:CES_2012_-_Ferrari_headphones_(6791380478).jpg",
+     "license": "CC BY 2.0",
+     "author": "The Conmunity -  Pop Culture Geek from Los Angeles, CA, USA",
+     "title": "CES 2012 - Ferrari headphones (6791380478).jpg"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 20,
+    "verifiable": 17,
+    "images": 15,
+    "season": 12,
+    "demand": 8,
+    "amazon": 10,
+    "total": 82
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-051",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "tech",
+   "new_category": null,
+   "theme": "TOP500で富岳が止まった理由、スパコンの情報漏洩が変える運用",
+   "angle": "2026年11月に報じられた富岳の不正アクセスを、TOP500の稼働と研究データの取り扱いという観点から整理する。",
+   "article_type": "news",
+   "keywords": [
+    "富岳 不正アクセス",
+    "TOP500 スパコン セキュリティ"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://top500.org/system/179807",
+    "https://www.japantimes.co.jp/news/2026/11/17/japan/fugaku-unauthorized-access/",
+    "https://www.theregister.com/security/2026/11/17/japans-fugaku-supercomputer-has-decidedly-un-super-security/5310333",
+    "https://www.riken.jp/en/news_pubs/news/2026/20261116_2/index.html"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/FugakuSupercomputerSC18.jpg/960px-FugakuSupercomputerSC18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:FugakuSupercomputerSC18.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Raysonho @ Open Grid Scheduler / Scalable Grid Engine",
+     "title": "FugakuSupercomputerSC18.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Fugaku_20200809_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Fugaku_20200809_1.jpg",
+     "license": "CC BY 4.0",
+     "author": "文部科学省",
+     "title": "Fugaku 20200809 1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/RIKEN_R-CCS_Fugaku.jpg/960px-RIKEN_R-CCS_Fugaku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:RIKEN_R-CCS_Fugaku.jpg",
+     "license": "CC0",
+     "author": "Barsaka2",
+     "title": "RIKEN R-CCS Fugaku.jpg"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 25,
+    "verifiable": 20,
+    "images": 18,
+    "season": 12,
+    "demand": 10,
+    "amazon": 0,
+    "total": 85
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-052",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "drink",
+   "new_category": null,
+   "theme": "国産糖から作るPEFボトル、飲料容器が替わる理由",
+   "angle": "AvantiumのPEFが日本の飲料容器として認められた動きを、PETとの違いとリサイクル設計の観点から説明する。",
+   "article_type": "news",
+   "keywords": [
+    "PEF ボトル 日本",
+    "飲料容器 サトウキビ"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://www.packaginginsights.com/news/avantium-pef-approved-japan-recycling.html",
+    "https://worldbiomarketinsights.com/avantiums-releaf-receives-key-approval-in-japans-pet-industry/",
+    "https://prtimes.jp/main/html/rd/p/000000009.000136301.html"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/A_PET_bottle_with_BCRS_return_mark_-_RSKY.jpg/960px-A_PET_bottle_with_BCRS_return_mark_-_RSKY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:A_PET_bottle_with_BCRS_return_mark_-_RSKY.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Robert Sim",
+     "title": "A PET bottle with BCRS return mark - RSKY.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Container_for_recycling_PET_beverage_bottles.jpg/960px-Container_for_recycling_PET_beverage_bottles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Container_for_recycling_PET_beverage_bottles.jpg",
+     "license": "CC0",
+     "author": "Dafadllyn",
+     "title": "Container for recycling PET beverage bottles.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%E3%82%B5%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E5%A4%A9%E7%84%B6%E6%B0%B4.jpg/960px-%E3%82%B5%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E5%A4%A9%E7%84%B6%E6%B0%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:%E3%82%B5%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E5%A4%A9%E7%84%B6%E6%B0%B4.jpg",
+     "license": "CC0",
+     "author": "HiLens Image Works",
+     "title": "サントリー天然水.jpg"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 24,
+    "verifiable": 19,
+    "images": 16,
+    "season": 10,
+    "demand": 8,
+    "amazon": 0,
+    "total": 77
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-053",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "sakeware",
+   "new_category": null,
+   "theme": "ぐい呑みとおちょこの違い、容量と形から選ぶ日本酒の器",
+   "angle": "ぐい呑みとおちょこは大きさで呼び分けられることを、容量・形・飲み方の観点から整理して選び方を示す。",
+   "article_type": "guide",
+   "keywords": [
+    "ぐい呑み おちょこ 違い",
+    "日本酒 酒器 選び方"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://tanoshiiosake.jp/14029",
+    "https://japanesecrafts.com/blogs/news/guinomi-ochoko",
+    "https://www.jtopia.co.jp/blogs/blog/guinomi-vs-ochoko-sake-tips",
+    "https://cafora.jp/journal/guinomi-ochoko"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Porcelain_guinomi_0108_-_DPLA_-_332d36d818841ace2caff96be223d2d7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Porcelain_guinomi_0108_-_DPLA_-_332d36d818841ace2caff96be223d2d7.jpg",
+     "license": "Public domain",
+     "author": "",
+     "title": "Porcelain guinomi 0108 - DPLA - 332d36d818841ace2caff96be223d2d7.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Stoneware_guinomi_0101_-_DPLA_-_c9d8711c4ca276a6b628475964b3eca5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Stoneware_guinomi_0101_-_DPLA_-_c9d8711c4ca276a6b628475964b3eca5.jpg",
+     "license": "Public domain",
+     "author": "",
+     "title": "Stoneware guinomi 0101 - DPLA - c9d8711c4ca276a6b628475964b3eca5.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Stoneware_guinomi_0123_-_DPLA_-_526ff40786147c997cf6a49c4b7a220e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Stoneware_guinomi_0123_-_DPLA_-_526ff40786147c997cf6a49c4b7a220e.jpg",
+     "license": "Public domain",
+     "author": "",
+     "title": "Stoneware guinomi 0123 - DPLA - 526ff40786147c997cf6a49c4b7a220e.jpg"
+    }
+   ],
+   "season": "冬",
+   "score": {
+    "novelty": 18,
+    "verifiable": 19,
+    "images": 18,
+    "season": 15,
+    "demand": 9,
+    "amazon": 8,
+    "total": 87
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-054",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "fashion",
+   "new_category": null,
+   "theme": "冬の靴下は素材と厚みで決まる、ウールとコットンの選び分け",
+   "angle": "ウールは湿気を吸っても保温できるのに対しコットンは汗を吸って冷えることを、厚みや用途と合わせて説明する。",
+   "article_type": "guide",
+   "keywords": [
+    "ウール 靴下 冬",
+    "コットン 靴下 違い"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://www.rei.com/learn/expert-advice/socks.html",
+    "https://www.woolpower.com/blog/post/are-wool-socks-warmer-than-cotton-socks-",
+    "https://unitedbyblue.com/pages/warmest-socks-guide"
+   ],
+   "images": [
+    {
+     "url": "https://live.staticflickr.com/2509/4202477346_3a38524232_b.jpg",
+     "page": "https://www.flickr.com/photos/49503168860@N01/4202477346",
+     "license": "BY 2.0",
+     "author": "bark",
+     "title": "40+51 Wool Socks"
+    },
+    {
+     "url": "https://live.staticflickr.com/4149/4953424533_c975850ed9_b.jpg",
+     "page": "https://www.flickr.com/photos/17293359@N07/4953424533",
+     "license": "BY 2.0",
+     "author": "ingermaaike2",
+     "title": "machine knit socks"
+    },
+    {
+     "url": "https://live.staticflickr.com/218/550059697_aec7d97f9a.jpg",
+     "page": "https://www.flickr.com/photos/96466040@N00/550059697",
+     "license": "BY 2.0",
+     "author": "LollyKnit",
+     "title": "Canyon Hiking Socks"
+    }
+   ],
+   "season": "冬",
+   "score": {
+    "novelty": 17,
+    "verifiable": 18,
+    "images": 14,
+    "season": 15,
+    "demand": 9,
+    "amazon": 10,
+    "total": 83
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-055",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "jazz",
+   "new_category": null,
+   "theme": "キャノンボール・アダレイの『枯葉』、1958年の演奏がスタンダードを決めた",
+   "angle": "アルバム『Somethin' Else』に収録された1958年の『枯葉』の演奏が、ジャズのスタンダードとして定着した背景をたどる。",
+   "article_type": "guide",
+   "keywords": [
+    "キャノンボール・アダレイ 枯葉",
+    "Somethin' Else 1958"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Somethin%27_Else_(Cannonball_Adderley_album)",
+    "https://www.milesdavis.com/albums/cannonball-adderley-somethin-else/",
+    "https://en.wikipedia.org/wiki/Autumn_Leaves_(song)"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Somethin%E2%80%99_Else.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Somethin%E2%80%99_Else.jpg",
+     "license": "Public domain",
+     "author": "Blue Note Records/Cannonball Adderley",
+     "title": "Somethin’ Else.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cannonball1961.jpg/960px-Cannonball1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cannonball1961.jpg",
+     "license": "CC0",
+     "author": "Dave Brinkman (ANEFO)",
+     "title": "Cannonball1961.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Aankomst_Julian_Cannonball_Adderley_op_Schiphol%2C_Bestanddeelnr_912-3198.jpg/960px-Aankomst_Julian_Cannonball_Adderley_op_Schiphol%2C_Bestanddeelnr_912-3198.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Aankomst_Julian_Cannonball_Adderley_op_Schiphol,_Bestanddeelnr_912-3198.jpg",
+     "license": "CC0",
+     "author": "Dave Brinkman / Anefo",
+     "title": "Aankomst Julian Cannonball Adderley op Schiphol, Bestanddeelnr 912-3198.jpg"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 21,
+    "verifiable": 19,
+    "images": 17,
+    "season": 12,
+    "demand": 8,
+    "amazon": 2,
+    "total": 79
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-056",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "music",
+   "new_category": null,
+   "theme": "Sunoの集団訴訟に著名アーティストが加わった意味",
+   "angle": "Sunoに対する集団訴訟に著名ミュージシャンが加わったことで訴訟の論点がどう広がったか、AI音楽の学習データ問題を整理する。",
+   "article_type": "news",
+   "keywords": [
+    "Suno 集団訴訟",
+    "AI 音楽 著作権"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://www.musicbusinessworldwide.com/the-chicks-join-jason-isbells-class-action-against-suno-as-amended-complaint-adds-16-plaintiffs-and-targets-v6/",
+    "https://www.musicradar.com/music-industry/jason-isbells-suno-class-action-gathers-pace-as-16-more-artists-sign-up-to-suit",
+    "https://www.digitalmusicnews.com/2026/11/24/jason-isbell-expands-suno-lawsuit/"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Suno_AI_icon.svg/960px-Suno_AI_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Suno_AI_icon.svg",
+     "license": "Public domain",
+     "author": "Suno, Inc.",
+     "title": "Suno AI icon.svg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Suno_logo_July_2024.svg/960px-Suno_logo_July_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Suno_logo_July_2024.svg",
+     "license": "Public domain",
+     "author": "Suno, Inc.",
+     "title": "Suno logo July 2024.svg"
+    },
+    {
+     "url": "https://live.staticflickr.com/65535/54106285534_52b393c992_b.jpg",
+     "page": "https://www.flickr.com/photos/52522100@N07/54106285534",
+     "license": "BY 2.0",
+     "author": "TechCrunch",
+     "title": "TechCrunch_Disrupt 2024_D3_AI’s Role in Music and Video-2"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 24,
+    "verifiable": 19,
+    "images": 14,
+    "season": 12,
+    "demand": 10,
+    "amazon": 0,
+    "total": 79
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-057",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "film",
+   "new_category": null,
+   "theme": "『ゴッドファーザー』の撮影、暗い色が作ったマフィアの世界",
+   "angle": "ゴードン・ウィリスがトップライトと露出抑制で作った暗部を、1972年のスタジオ撮影の文脈で読み解く。",
+   "article_type": "guide",
+   "keywords": [
+    "ゴッドファーザー 撮影",
+    "ゴードン・ウィリス 照明"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://theasc.com/post/the-film-book/gordon-willis-tribute-the-godfather/",
+    "https://www.indiewire.com/features/general/godfather-50th-anniversary-cinematography-1234712372/",
+    "https://nofilmschool.com/2016/11/gordon-willis-the-godfather",
+    "https://en.wikipedia.org/wiki/The_Godfather"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Francis_Ford_Coppola%27s_handwritten_casting_notes_for_The_Godfather%2C_at_Francis_Ford_Coppola_Winery%2C_near_Geyserville%2C_2011.jpg/960px-Francis_Ford_Coppola%27s_handwritten_casting_notes_for_The_Godfather%2C_at_Francis_Ford_Coppola_Winery%2C_near_Geyserville%2C_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Francis_Ford_Coppola%27s_handwritten_casting_notes_for_The_Godfather,_at_Francis_Ford_Coppola_Winery,_near_Geyserville,_2011.jpg",
+     "license": "CC0",
+     "author": "DimiTalen",
+     "title": "Francis Ford Coppola's handwritten casting notes for The Godfather, at Francis Ford Coppola Winery, near Geyserville, 2011.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/The_Godfather.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Godfather.png",
+     "license": "Public domain",
+     "author": "The original uploader was Solarcaine at English Wikipedia.",
+     "title": "The Godfather.png"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Mario_Puzo%2C_author_of_%22Godfather%22_at_party%2C_New_York_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Mario_Puzo,_author_of_%22Godfather%22_at_party,_New_York_City.jpg",
+     "license": "Public domain",
+     "author": "Bernard Gotfryd",
+     "title": "Mario Puzo, author of \"Godfather\" at party, New York City.jpg"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 20,
+    "verifiable": 19,
+    "images": 17,
+    "season": 12,
+    "demand": 9,
+    "amazon": 0,
+    "total": 77
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-058",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "book",
+   "new_category": null,
+   "theme": "『罪と罰』1866年、ドストエフスキーが書いた罪の心理",
+   "angle": "『罪と罰』が1866年に『ロシアの報知』で連載された経緯と、主人公の罪の心理がどう組み立てられているかを整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "罪と罰 1866",
+    "ドストエフスキー 連載"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crime_and_Punishment",
+    "https://en.wikisource.org/wiki/Crime_and_Punishment",
+    "https://blog.oup.com/2017/10/crime-punishment-siberia-st-petersburg/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Cover_of_the_first_edition_of_Crime_and_Punishment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Cover_of_the_first_edition_of_Crime_and_Punishment.jpg",
+     "license": "Public domain",
+     "author": "Издатели А. Базунов, Э. Прац и Я. Вейденштраух, 1867, С-Пете",
+     "title": "Cover of the first edition of Crime and Punishment.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Dostoevsky_Crime_and_Punishment.jpg/960px-Dostoevsky_Crime_and_Punishment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dostoevsky_Crime_and_Punishment.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "George Grie",
+     "title": "Dostoevsky Crime and Punishment.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/F.Dostoevsky_Crime_and_Punishment.jpg/960px-F.Dostoevsky_Crime_and_Punishment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:F.Dostoevsky_Crime_and_Punishment.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "George Grie",
+     "title": "F.Dostoevsky Crime and Punishment.jpg"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 18,
+    "verifiable": 20,
+    "images": 18,
+    "season": 11,
+    "demand": 8,
+    "amazon": 5,
+    "total": 80
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-059",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "interior",
+   "new_category": null,
+   "theme": "本棚の奥行きは25cm、本と壁の無駄をなくす寸法",
+   "angle": "一般的な本の寸法から本棚の適切な奥行きを導き、奥行き過多で生じる無駄と手前の本の扱いを整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "本棚 奥行き 25cm",
+    "本棚 寸法 選び方"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://layoutr.app/blog/standard-bookshelf-depth",
+    "https://www.perfectbookshelf.eu/en/11-Dimensions",
+    "https://scholarsail.com/blog/bookshelf-dimensions",
+    "https://woodworking.stackexchange.com/questions/2896/is-there-an-average-depth-that-works-best-for-book-shelves"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Bookshelf-40x20.svg/960px-Bookshelf-40x20.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bookshelf-40x20.svg",
+     "license": "Public domain",
+     "author": "Booksshelf.gif: Original by CatherineMunro\nBooksshelf.svg: V",
+     "title": "Bookshelf-40x20.svg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Part_of_a_bookshelf_containing_books_by_Aristotle_%281%29.jpg/960px-Part_of_a_bookshelf_containing_books_by_Aristotle_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Part_of_a_bookshelf_containing_books_by_Aristotle_(1).jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Roman Eisele",
+     "title": "Part of a bookshelf containing books by Aristotle (1).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Abbotsford_House_Study_Room.jpg/960px-Abbotsford_House_Study_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Abbotsford_House_Study_Room.jpg",
+     "license": "CC0",
+     "author": "Michael D Beckwith",
+     "title": "Abbotsford House Study Room.jpg"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 19,
+    "verifiable": 18,
+    "images": 16,
+    "season": 12,
+    "demand": 8,
+    "amazon": 10,
+    "total": 83
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-060",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "dev",
+   "new_category": null,
+   "theme": "rsyncでバックアップを差分更新する、外付けSSDを毎回コピーしない",
+   "angle": "rsyncの--archiveと--deleteを使い、外付けSSDへのバックアップを差分だけ更新する手順と、削除時の注意点を説明する。",
+   "article_type": "guide",
+   "keywords": [
+    "rsync バックアップ 差分",
+    "rsync archive delete"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://linux.die.net/man/1/rsync",
+    "https://wiki.archlinux.org/title/Rsync",
+    "https://www.admin-magazine.com/Articles/Using-rsync-for-Backups",
+    "https://rsync.samba.org/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Grsync_captura_de_pantalla.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Grsync_captura_de_pantalla.png",
+     "license": "Public domain",
+     "author": "",
+     "title": "Grsync captura de pantalla.png"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Output_of_the_rsync_command_running_from_Grsync.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Output_of_the_rsync_command_running_from_Grsync.png",
+     "license": "Public domain",
+     "author": "Software author or developer teamm",
+     "title": "Output of the rsync command running from Grsync.png"
+    },
+    {
+     "url": "https://live.staticflickr.com/3873/14998096829_d3a64749d0.jpg",
+     "page": "https://www.flickr.com/photos/91795203@N02/14998096829",
+     "license": "BY 2.0",
+     "author": "xmodulo",
+     "title": "Rsync Backup with S3QL"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 17,
+    "verifiable": 20,
+    "images": 14,
+    "season": 12,
+    "demand": 9,
+    "amazon": 5,
+    "total": 77
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-061",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "gear",
+   "new_category": null,
+   "theme": "YAMAHA URX22Cを単独で見る、旧UR22Cから何が変わったか",
+   "angle": "URX22CがUR22Cの後継として何を変えたのか、公式情報と販売店の説明をもとに型番の整理から説明する。",
+   "article_type": "review",
+   "keywords": [
+    "URX22C UR22C 違い",
+    "YAMAHA オーディオインターフェース"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://usa.yamaha.com/audio/music-audio-production/products/interfaces/urx-c/urx22c/",
+    "https://usa.yamaha.com/audio/music-audio-production/news/2025/1009-yamaha-and-steinberg-announce.html",
+    "https://www.soundhouse.co.jp/en/contents/staff-blog/index?post=4805"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Yamaha_Audiogram3.png/960px-Yamaha_Audiogram3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Audiogram3.png",
+     "license": "CC BY-SA 4.0",
+     "author": "User:JrawX",
+     "title": "Yamaha Audiogram3.png"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Avalon_VT-737SP_%26_Yamaha_Steinberg_MR816CSX.jpg/960px-Avalon_VT-737SP_%26_Yamaha_Steinberg_MR816CSX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Avalon_VT-737SP_%26_Yamaha_Steinberg_MR816CSX.jpg",
+     "license": "CC BY-SA 2.0",
+     "author": "Fritz CLEON",
+     "title": "Avalon VT-737SP & Yamaha Steinberg MR816CSX.jpg"
+    },
+    {
+     "source": "commons",
+     "title": "Focusrite Scarlett 2i2, 2i4, 6i6 USB2.0 Audio Interfaces with Focusrite Mic Preamps - 2014 NAMM Show (by Matt Vanacoro).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Focusrite_Scarlett_2i2%2C_2i4%2C_6i6_USB2.0_Audio_Interfaces_with_Focusrite_Mic_Preamps_-_2014_NAMM_Show_%28by_Matt_Vanacoro%29.jpg/960px-Focusrite_Scarlett_2i2%2C_2i4%2C_6i6_USB2.0_Audio_Interfaces_with_Focusrite_Mic_Preamps_-_2014_NAMM_Show_%28by_Matt_Vanacoro%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Focusrite_Scarlett_2i2,_2i4,_6i6_USB2.0_Audio_Interfaces_with_Focusrite_Mic_Preamps_-_2014_NAMM_Show_(by_Matt_Vanacoro).jpg",
+     "license": "CC BY 2.0",
+     "author": "Matt Vanacoro",
+     "size": "6000x4000"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 22,
+    "verifiable": 19,
+    "images": 14,
+    "season": 12,
+    "demand": 8,
+    "amazon": 10,
+    "total": 85
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-062",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "learning",
+   "new_category": null,
+   "theme": "相対音感を鍛える、音程を当てる練習の順番",
+   "angle": "完全音程から始めて短音程・長音程へ進むなど、インターバルの聞き分けを段階的に鍛える練習の順番を示す。",
+   "article_type": "guide",
+   "keywords": [
+    "相対音感 鍛え方",
+    "インターバル 耳 練習"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://www.musical-u.com/learn/ultimate-guide-to-interval-ear-training/",
+    "https://www.teoria.com/en/exercises/ie.php",
+    "https://tonedear.com/ear-training/intervals",
+    "https://www.hooktheory.com/blog/ear-training-apps-and-exercises/"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Music_Theory_%28ear_Training%29_rhythm_music.jpg/960px-Music_Theory_%28ear_Training%29_rhythm_music.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Music_Theory_(ear_Training)_rhythm_music.jpg",
+     "license": "CC0",
+     "author": "Gerardolagunes",
+     "title": "Music Theory (ear Training) rhythm music.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Music_Theory_%28ear_Training%29_rhythm_music_with_Qr_code_5.jpg/960px-Music_Theory_%28ear_Training%29_rhythm_music_with_Qr_code_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Music_Theory_(ear_Training)_rhythm_music_with_Qr_code_5.jpg",
+     "license": "CC0",
+     "author": "Gerardolagunes",
+     "title": "Music Theory (ear Training) rhythm music with Qr code 5.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/W.P.A._Federal_Music_Project_offers_the_following_courses_for_adults_-_piano%2C_voice%2C_violin%2C_cello%2C_ear_training%2C_theory%2C_%28and%29_ensemble_appreciation_at_the_Chelsea_Community_Music_Center_LCCN98515052.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:W.P.A._Federal_Music_Project_offers_the_following_courses_for_adults_-_piano,_voice,_violin,_cello,_ear_training,_theory,_(and)_ensemble_appreciation_at_the_Chelsea_Community_Music_Center_LCCN98515052.jpg",
+     "license": "Public domain",
+     "author": "Work Projects Administration Poster Collection",
+     "title": "W.P.A. Federal Music Project offers the following courses for adults - piano, voice, violin, cello, ear training, theory, (and) ensemble appreciation at the Chelsea Community Music Center LCCN98515052.jpg"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 18,
+    "verifiable": 18,
+    "images": 13,
+    "season": 12,
+    "demand": 9,
+    "amazon": 2,
+    "total": 72
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-063",
+   "status": "approved",
+   "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "anime",
+   "new_category": null,
+   "theme": "『機動戦士ガンダム』の宇宙戦、リアルロボットの出発点",
+   "angle": "1979年の『機動戦士ガンダム』がロボットアニメをリアルロボットの方向へ押し出した背景を、宇宙戦の描写から整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "機動戦士ガンダム 1979",
+    "リアルロボット 出発点"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam",
+    "https://en.wikipedia.org/wiki/Real_robot",
+    "https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Full_scale_model_of_RX-78-2_Gundam_at_Shiokaze_K%C5%8Den_%286155475801%29.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=127797442",
+     "license": "BY 2.0",
+     "author": "Maarten Heerlien",
+     "title": "Full scale model of RX-78-2 Gundam at Shiokaze Kōen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/RX-78-2_GUNDAM_%289350224325%29.jpg/960px-RX-78-2_GUNDAM_%289350224325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:RX-78-2_GUNDAM_(9350224325).jpg",
+     "license": "CC BY-SA 2.0",
+     "author": "Melvin Loi",
+     "title": "RX-78-2 GUNDAM (9350224325).jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Gundam_%28203944252%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Gundam_(203944252).jpg",
+     "license": "CC BY 2.0",
+     "author": "Andrew Evans",
+     "title": "Gundam (203944252).jpg"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 20,
+    "verifiable": 19,
+    "images": 15,
+    "season": 12,
+    "demand": 9,
+    "amazon": 5,
+    "total": 80
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w48-064",
+   "status": "approved",
+   "created": "2026-11-29",
    "retry": 0
   }
  ]
