@@ -3753,5 +3753,18 @@
   "ameba_entry": null,
   "needs_manual_review": null,
   "updated_at": "2026-11-29T00:06:14+09:00"
+ },
+ "fugaku-supercomputer-security-incident-2026": {
+  "title": "富岳への不正アクセス報道が問い直す、研究基盤としてのスパコン運用",
+  "platforms": [
+   "github"
+  ],
+  "hatena_entry": null,
+  "hatena_series": null,
+  "hatena_series_no": null,
+  "note_key": null,
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-11-29T08:00:07+09:00"
  }
 }
