@@ -4525,6 +4525,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-11-28T23:24:45+09:00"
+  },
+  {
+   "id": "2026w48-052",
+   "category": "tech",
+   "theme": "TOP500で富岳が止まった理由、スパコンの情報漏洩が変える運用",
+   "slug": "fugaku-supercomputer-security-incident-2026",
+   "status": "published",
+   "url": "https://kingsworksub-jpg.github.io/posts/fugaku-supercomputer-security-incident-2026/",
+   "platforms": [
+    "github"
+   ],
+   "canonical_platform": "github",
+   "canonical_url": "https://kingsworksub-jpg.github.io/posts/fugaku-supercomputer-security-incident-2026/",
+   "hatena_entry": null,
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-11-29T07:50:42+09:00"
   }
  ]
 }
