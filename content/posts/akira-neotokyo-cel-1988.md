@@ -2,6 +2,8 @@
 title: "セル画16万枚と327色の夜――『AKIRA』ネオ東京の手描き画面を支えた制作構造"
 description: "1988年公開のアニメ映画『AKIRA』は、16万枚超のセル画と50の新色を含む327色、約9×12インチの手描き背景、プレスコ録音、手描きの光の尾でネオ東京の夜を構築した。当時の日本のアニメ制作で異例だった根拠を整理する。"
 images: ["/images/og/akira-neotokyo-cel-1988.jpg"]
+ogImageWidth: 1200
+ogImageHeight: 630
 date: "2026-11-20T21:56:03+09:00"
 categories: ["anime"]
 tags: ["AKIRA", "セル画", "アニメーション制作", "1988年映画"]

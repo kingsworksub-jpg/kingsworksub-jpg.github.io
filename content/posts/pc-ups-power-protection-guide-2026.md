@@ -2,6 +2,8 @@
 title: "音楽制作PCを守る電源対策：停電や瞬停から作品を守るUPSの選び方と容量計算"
 description: "録音中や制作中の不意な停電、電圧降下からPCとオーディオ機器を守る「UPS（無停電電源装置）」の選び方を解説。常時商用、ラインインタラクティブ、常時インバーターの3方式の違いから、消費電力のVA・W換算、容量の見積もり手順まで詳しく紹介します。"
 images: ["/images/og/pc-ups-power-protection-guide-2026.jpg"]
+ogImageWidth: 1200
+ogImageHeight: 630
 date: "2026-11-25T12:15:00+09:00"
 categories: ["pc"]
 tags: ["UPS", "電源対策", "DTM", "PC制作環境"]
