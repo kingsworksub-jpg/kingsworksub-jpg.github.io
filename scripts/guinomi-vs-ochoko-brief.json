@@ -1,0 +1,84 @@
+{
+  "slug": "guinomi-vs-ochoko-sake-vessel-guide",
+  "slot_time": "17:30",
+  "channel": "ameba",
+  "platforms": ["ameba"],
+  "canonical_platform": "ameba",
+  "category": "sakeware",
+  "article_type": "guide",
+  "theme": "ぐい呑みとおちょこの違い、容量と形から選ぶ日本酒の器",
+  "angle": "ぐい呑みとおちょこは大きさで呼び分けられることを、容量・形・飲み方の観点から整理して選び方を示す。",
+  "target_chars": 5000,
+  "image_dir": "images/guinomi-vs-ochoko",
+  "date": "2026-11-29T17:33:04+09:00",
+  "research": {
+    "facts": [
+      {
+        "claim": "おちょことぐい呑みの決定的な違いは大きさにあり、おちょこは片手に乗るほどの小ぶりなものが主流で、ぐい呑みはおちょこよりひとまわり大きく茶碗よりもやや小さいサイズを指す。",
+        "source_url": "https://tanoshiiosake.jp/14029",
+        "source_title": "たのしいお酒.jp"
+      },
+      {
+        "claim": "おちょコの主流のサイズは2勺（約36ミリリットル）〜2.5勺（約45ミリリットル）で、一口〜二口で飲み切る容量である。",
+        "source_url": "https://tanoshiiosake.jp/14029",
+        "source_title": "たのしいお酒.jp"
+      },
+      {
+        "claim": "ぐい呑みは、おちょこの主流より大きい50ミリリットル前後〜100ミリリットルのものが比較的多く見られ、1合サイズのものもあるなど幅広い容量がある。",
+        "source_url": "https://tanoshiiosake.jp/14029",
+        "source_title": "たのしいお酒.jp"
+      },
+      {
+        "claim": "ぐい呑みの名前の由来には、「ぐいっとつかんで飲むものだから」や「ぐいぐい飲める量のお酒が入る器」といった諸説がある。",
+        "source_url": "https://tanoshiiosake.jp/14029",
+        "source_title": "たのしいお酒.jp"
+      },
+      {
+        "claim": "ガラス製のぐい呑みは薄手のものが多くシャープな飲み口が持ち味のため吟醸酒系に合い、陶器製のぐい呑みは厚みがあって口当たりがまろやかになるためコクのある純米酒によく合う。",
+        "source_url": "https://tanoshiiosake.jp/14029",
+        "source_title": "たのしいお酒.jp"
+      }
+    ],
+    "numbers": [
+      {
+        "item": "有田焼 ぐい呑み 青き明星の口径・高さ・容量",
+        "value": "7.3cm・4.4cm・80ml",
+        "source_url": "https://www.jtopia.co.jp/blogs/blog/guinomi-vs-ochoko-sake-tips"
+      }
+    ],
+    "unverified": [
+      "「ぐい呑み」および「おちょこ」の境界容量に関する公的・統一的な規格値の有無"
+    ]
+  },
+  "recent_titles": [
+    "日本酒の温度で変わる香りと味わい、冷酒から燗酒までの美味しい温度帯ガイド",
+    "家飲み日本酒をさらに美味しく！旨味を引き出す保存方法と保管のポイント",
+    "純米酒と本醸造酒の違いとは？原料と製法から紐解く日本酒の選び方"
+  ],
+  "image_candidates": [
+    {
+      "id": "c1",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Arabesque_black_sake_cup_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Arabesque_black_sake_cup_01.jpg",
+      "license": "CC BY 2.0",
+      "author": "Ken from Lisle, IL, USA",
+      "credit": "Photo: Ken from Lisle, IL, USA / CC BY 2.0"
+    },
+    {
+      "id": "c2",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Black-crystal-oval-sake-cup-02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Black-crystal-oval-sake-cup-02.jpg",
+      "license": "CC BY 2.0",
+      "author": "Ken from Lisle, IL, USA",
+      "credit": "Photo: Ken from Lisle, IL, USA / CC BY 2.0"
+    }
+  ],
+  "products": [
+    {
+      "name": "有田焼 ぐい呑み 青き明星",
+      "asin": "B079V94X9Q",
+      "note": "高級感のある有田焼のぐい呑み代表例"
+    }
+  ],
+  "channel_notes": "Ameba特化記事として、ドリンク・酒の器の分析、陶器とガラスの違いによる味わいの変化、容量・形ごとの選び方を徹底解説する。drink-labカテゴリーとして、専門的かつ実践的な構成にする。"
+}

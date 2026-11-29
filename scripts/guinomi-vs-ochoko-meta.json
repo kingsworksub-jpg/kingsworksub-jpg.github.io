@@ -1,0 +1,36 @@
+{
+ "title": "ぐい呑みとおちょこの違いを容量・素材で整理、数値に基づく日本酒の器選び",
+ "description": "おちょことぐい呑みの違いは大きさにあります。2勺〜2.5勺（約36〜45ml）と50〜100ml前後の容量差、ガラスと陶器で変わる口当たりや酒質との相性、さらに80mlの具体的な寸法例まで、酒器選びの基準を詳しく解説します。",
+ "tags": [
+  "drink-lab",
+  "日本酒",
+  "ぐい呑み",
+  "おちょこ",
+  "酒器"
+ ],
+ "x_post": "おちょこは2勺〜2.5勺（約36〜45ml）、ぐい呑みは50〜100ml前後が主流。サイズの違いだけでなく、ガラスと陶器で変わる口当たりや吟醸酒・純米酒との相性まで数値で整理しました。\n{{CANONICAL_URL}}\n#日本酒 #酒器",
+ "figures": [
+  {
+   "candidate_id": "c1",
+   "local_path": "images/guinomi-vs-ochoko/Arabesque_black_sake_cup_01.jpg",
+   "alt": "黒い唐草模様のぐい呑みタイプの酒器",
+   "caption": "陶器ならではの厚みと存在感を持つ酒器のイメージ",
+   "credit": "Photo: Ken from Lisle, IL, USA / CC BY 2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Arabesque_black_sake_cup_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arabesque_black_sake_cup_01.jpg",
+   "license": "CC BY 2.0",
+   "author": "Ken from Lisle, IL, USA"
+  },
+  {
+   "candidate_id": "c2",
+   "local_path": "images/guinomi-vs-ochoko/Black-crystal-oval-sake-cup-02.jpg",
+   "alt": "クリスタル調の黒い楕円形をした酒器",
+   "caption": "素材や形状によって口当たりと飲み心地が変わる酒器の例",
+   "credit": "Photo: Ken from Lisle, IL, USA / CC BY 2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Black-crystal-oval-sake-cup-02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Black-crystal-oval-sake-cup-02.jpg",
+   "license": "CC BY 2.0",
+   "author": "Ken from Lisle, IL, USA"
+  }
+ ]
+}
