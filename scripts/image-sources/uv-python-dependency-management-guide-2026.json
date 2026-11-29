@@ -1,0 +1,16 @@
+{
+ "/images/uv-python-guide/img1.jpg": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Coala_Terminal_usage.png/960px-Coala_Terminal_usage.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Coala_Terminal_usage.png",
+  "license": "AGPL",
+  "author": "coala.io",
+  "title": ""
+ },
+ "/images/uv-python-guide/img2.jpg": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nested_Ellipses.svg/960px-Nested_Ellipses.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Nested_Ellipses.svg",
+  "license": "CC BY-SA 4.0",
+  "author": "Adam majewski",
+  "title": ""
+ }
+}

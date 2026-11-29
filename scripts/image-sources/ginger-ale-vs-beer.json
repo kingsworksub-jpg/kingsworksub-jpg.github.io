@@ -1,0 +1,16 @@
+{
+ "/images/ginger/ale.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Canada_Dry_ginger_ale_can.jpg/960px-Canada_Dry_ginger_ale_can.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Canada_Dry_ginger_ale_can.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Fmvh",
+  "title": ""
+ },
+ "/images/ginger/beer.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Ginger_beer.jpeg/960px-Ginger_beer.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ginger_beer.jpeg",
+  "license": "CC BY-SA 3.0",
+  "author": "User:Accedie",
+  "title": ""
+ }
+}

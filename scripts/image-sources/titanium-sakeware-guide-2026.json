@@ -1,0 +1,23 @@
+{
+ "/images/titanium-sakeware/img1.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Bday_sake_set.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bday_sake_set.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Matt K from NYMFC",
+  "title": ""
+ },
+ "/images/titanium-sakeware/img2.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Sake_Set_Bunnies.jpg/960px-Sake_Set_Bunnies.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sake_Set_Bunnies.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Claire H. from New York City, USA",
+  "title": ""
+ },
+ "/images/titanium-sakeware/c2.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Black_crystal_oval_sake_set_4cup.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_crystal_oval_sake_set_4cup.jpg",
+  "license": "CC BY 2.0",
+  "author": "Ken from Lisle, IL, USA",
+  "title": ""
+ }
+}
