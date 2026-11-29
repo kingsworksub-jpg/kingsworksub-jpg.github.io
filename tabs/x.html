@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X Accounting Reports - @100labjtvn</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root{--bg:#f4f7fb;--card:#fff;--text:#182230;--muted:#5b6b7f;--line:#dbe5f0;--accent:#1d9bf0;--good:#1a7f37;--warn:#b54708;}
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{max-width:100%;overflow-x:hidden}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+    .wrap{width:100%;max-width:1280px;margin:0 auto;padding:14px}
+    @media(min-width:768px){.wrap{padding:24px}}
+    h1{margin:0 0 6px;font-size:clamp(20px,4.5vw,28px);overflow-wrap:anywhere}
+    .sub{color:var(--muted);margin-bottom:18px;font-size:13px;overflow-wrap:anywhere}
+    .grid{display:grid;gap:14px;min-width:0}
+    /* min(100%, Npx) で、スマホの狭い画面では1列に崩れるようにする（従来の minmax(360px,1fr) が横スクロールの原因） */
+    .kpis{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));margin-bottom:14px}
+    .charts{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));margin-bottom:14px}
+    /* 指標ごとに「数値 + ミニ推移グラフ」を同じカードへまとめる */
+    .metric-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+    .metric-card h3{font-size:14px;margin:0}
+    .metric-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+    .badge{display:inline-block;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:700;white-space:nowrap}
+    .badge-good{background:#e8f5ec;color:#1a7f37}
+    .badge-warn{background:#fff1e5;color:#b54708}
+    .badge-flat{background:#eef6ff;color:#0b5cad}
+    .badge-ref{background:#eef0ff;color:#4f46b8}
+    .metric-values{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:10px}
+    .metric-values span{display:flex;flex-direction:column;min-width:74px}
+    .metric-values small{color:var(--muted);font-size:11px}
+    .metric-values b{font-size:16px}
+    .metric-values b.target{color:var(--muted);font-size:14px}
+    .group-title{font-size:14px;margin:18px 0 8px;color:var(--muted)}
+    .chart-box.mini{height:150px}
+    details{margin-top:12px}
+    summary{cursor:pointer;color:var(--muted);font-size:13px}
+    .two{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));margin-bottom:14px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 1px 2px rgba(0,0,0,.03);min-width:0;overflow-wrap:anywhere}
+    .kpi .label{color:var(--muted);font-size:12px} .kpi .value{font-size:clamp(20px,5vw,28px);font-weight:700;margin-top:6px} .kpi .delta{font-size:12px;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}
+    h2{font-size:16px;margin:0 0 12px;overflow-wrap:anywhere}
+    .table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+    table{width:100%;border-collapse:collapse;font-size:13px;table-layout:auto}
+    th,td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;overflow-wrap:anywhere;word-break:break-word}
+    th{color:var(--muted);font-weight:600}
+    /* Chart.js はキャンバスに固定px幅を書き込むため、親で高さを固定して幅を100%に抑制する */
+    .chart-box{position:relative;width:100%;height:260px}
+    @media(min-width:768px){.chart-box{height:320px}}
+    canvas{max-width:100%!important;max-height:100%!important}
+    ul{margin:0;padding-left:18px} li{margin:6px 0;overflow-wrap:anywhere}
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;background:#eef6ff;color:#0b5cad;border-radius:999px;padding:2px 8px;font-size:11px;margin:2px 4px 2px 0}
+    code{overflow-wrap:anywhere;word-break:break-all}
+    @media(max-width:640px){
+      /* 表は見出しを隠して1行1カードの縦積みにする。長文もラベル付きで折り返す */
+      table.responsive thead{display:none}
+      table.responsive,table.responsive tbody,table.responsive tr,table.responsive td{display:block;width:100%}
+      table.responsive tr{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:4px}
+      table.responsive td{border-bottom:1px dotted var(--line);padding:6px 8px}
+      table.responsive td:last-child{border-bottom:0}
+      table.responsive td::before{content:attr(data-label);display:block;color:var(--muted);font-size:11px;font-weight:600}
+      .chart-box{height:220px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>X Account Consulting Report</h1>
+    <div class="sub">@100labjtvn / 最終更新: 2026-11-29 07:10 JST / 対象日: 2026-11-29 / レポートに基づく自動改善エコシステム（数値・投稿・リンク方針）</div>
+
+    <div class="grid kpis">
+      <div class="card kpi"><div class="label">フォロワー</div><div class="value">361</div><div class="delta">フォロー中 1617</div></div>
+      <div class="card kpi"><div class="label">フォロー比率</div><div class="value">0.223</div><div class="delta">followers / following</div></div>
+      <div class="card kpi"><div class="label">平均表示</div><div class="value">123.36</div><div class="delta">サンプル 28 件</div></div>
+      <div class="card kpi"><div class="label">平均いいね</div><div class="value">2.93</div><div class="delta">平均返信 0.11</div></div>
+      <div class="card kpi"><div class="label">いいね率（表示あたり）</div><div class="value">2.375%</div><div class="delta">エンゲージ率 2.578%</div></div>
+      <div class="card kpi"><div class="label">フォロワー100人あたりいいね</div><div class="value">0.812</div><div class="delta">表示/フォロワー 0.342 回</div></div>
+      <div class="card kpi"><div class="label">フォロワー増加率</div><div class="value">-1.366%</div><div class="delta">前期比 -402.206%</div></div>
+      <div class="card kpi"><div class="label">リンク投稿比率</div><div class="value">0.929</div><div class="delta">無反応比率 0.679</div></div>
+      <div class="card kpi"><div class="label">いいね済み投稿数（累計）</div><div class="value">2240</div><div class="delta">自動いいねの実績（ローカル状態）</div></div>
+    </div>
+
+    <div class="card" style="margin-bottom:14px"><h2>全パラメータの相対比較（客観判定）</h2>
+      <p class="muted">絶対値ではなく、表示あたり/フォロワーあたりの率と倍率で比較しています。判定は前期比±5%以上で改善/悪化、±5%未満は横ばい。中央値比は直近7観測の中央値との差。目標の↑/↓は望ましい方向、グラフの破線は別軸に置いた目標値です。下の指標カードに、同じ指標の数値と推移グラフを並べています。</p>
+      <details>
+        <summary>数値一覧（早見表）を開く</summary>
+        <div class="table-wrap"><table class="responsive">
+          <thead><tr><th>指標</th><th>現在値</th><th>前期比</th><th>中央値比</th><th>目標</th><th>判定</th><th>内容</th></tr></thead>
+          <tbody><tr><td data-label='指標:'>いいね率</td><td data-label='現在値:'>2.375%</td><td data-label='前期比:'>+2.5%</td><td data-label='中央値比:'>-0.3%</td><td data-label='目標:'>↑ 3%</td><td data-label='判定:'>横ばい</td><td data-label='内容:'>平均表示あたりのいいね数。インプレッションの質を示す</td></tr><tr><td data-label='指標:'>返信率</td><td data-label='現在値:'>0.089%</td><td data-label='前期比:'>+2.3%</td><td data-label='中央値比:'>+6.0%</td><td data-label='目標:'>↑ 0.15%</td><td data-label='判定:'>横ばい</td><td data-label='内容:'>平均表示あたりの返信数。対話の生まれやすさ</td></tr><tr><td data-label='指標:'>リポスト率</td><td data-label='現在値:'>0.113%</td><td data-label='前期比:'>-0.9%</td><td data-label='中央値比:'>+0.9%</td><td data-label='目標:'>↑ 0.2%</td><td data-label='判定:'>横ばい</td><td data-label='内容:'>平均表示あたりのリポスト数。拡散の生まれやすさ</td></tr><tr><td data-label='指標:'>エンゲージメント率</td><td data-label='現在値:'>2.578%</td><td data-label='前期比:'>+2.3%</td><td data-label='中央値比:'>+0.3%</td><td data-label='目標:'>↑ 3.2%</td><td data-label='判定:'>横ばい</td><td data-label='内容:'>平均表示あたりのリアクション合計（いいね+返信+RP）</td></tr><tr><td data-label='指標:'>フォロワー1人あたり表示</td><td data-label='現在値:'>0.342回/人</td><td data-label='前期比:'>+9.6%</td><td data-label='中央値比:'>+6.0%</td><td data-label='目標:'>↑ 0.5回/人</td><td data-label='判定:'>改善</td><td data-label='内容:'>フォロワー規模で割った表示数。リーチの効率</td></tr><tr><td data-label='指標:'>フォロワー100人あたりいいね</td><td data-label='現在値:'>0.812件</td><td data-label='前期比:'>+12.2%</td><td data-label='中央値比:'>+5.4%</td><td data-label='目標:'>↑ 1件</td><td data-label='判定:'>改善</td><td data-label='内容:'>フォロワー規模で割ったいいね数。大小アカウント間の比較に使う</td></tr><tr><td data-label='指標:'>フォロワー増加率</td><td data-label='現在値:'>-1.366%</td><td data-label='前期比:'>-402.2%</td><td data-label='中央値比:'>-153.4%</td><td data-label='目標:'>↑ 0.5%</td><td data-label='判定:'>悪化</td><td data-label='内容:'>前回観測からのフォロワー増加率（日次ではないので観測間隔に注意）</td></tr><tr><td data-label='指標:'>フォロワー/フォロー比率</td><td data-label='現在値:'>22.325%</td><td data-label='前期比:'>+7.5%</td><td data-label='中央値比:'>+3.6%</td><td data-label='目標:'>↑ 30%</td><td data-label='判定:'>改善</td><td data-label='内容:'>フォロワー÷フォロー中。高いほど一方的でないフォロー構造</td></tr><tr><td data-label='指標:'>無反応投稿比率</td><td data-label='現在値:'>0.679</td><td data-label='前期比:'>-4.4%</td><td data-label='中央値比:'>+5.4%</td><td data-label='目標:'>↓ 0.4</td><td data-label='判定:'>横ばい</td><td data-label='内容:'>リアクションが0の投稿の割合。低いほど良い</td></tr><tr><td data-label='指標:'>リンク投稿比率</td><td data-label='現在値:'>0.929</td><td data-label='前期比:'>+2.9%</td><td data-label='中央値比:'>+3.0%</td><td data-label='目標:'>↓ 0.3</td><td data-label='判定:'>横ばい</td><td data-label='内容:'>URLを含む投稿の割合。表示数の観測では低い方が良い傾向</td></tr><tr><td data-label='指標:'>非リンク/リンク 表示倍率</td><td data-label='現在値:'>80.958倍</td><td data-label='前期比:'>+62.1%</td><td data-label='中央値比:'>+66.9%</td><td data-label='目標:'>↓ 20倍</td><td data-label='判定:'>参考値</td><td data-label='内容:'>非リンク投稿の平均表示をリンク投稿の平均表示で割った値（2倍ならリンクが不利）</td></tr><tr><td data-label='指標:'>非リンク/リンク いいね倍率</td><td data-label='現在値:'>119.355倍</td><td data-label='前期比:'>+40.3%</td><td data-label='中央値比:'>+59.7%</td><td data-label='目標:'>↓ 30倍</td><td data-label='判定:'>参考値</td><td data-label='内容:'>非リンク投稿の平均いいねをリンク投稿の平均いいねで割った値</td></tr></tbody>
+        </table></div>
+      </details>
+      
+    </div>
+
+    <h3 class='group-title'>エンゲージメント率（表示あたり）</h3><div class='grid metric-grid'><div class='card metric-card'><div class='metric-head'><h3>いいね率</h3><span class='badge badge-flat'>横ばい</span></div><div class='metric-values'><span><small>現在値</small><b>2.375%</b></span><span><small>前期比</small><b>+2.5%</b></span><span><small>中央値比</small><b>-0.3%</b></span><span><small>目標</small><b class='target'>↑ 3%</b></span></div><div class='chart-box mini'><canvas id='chart-like-rate-pct'></canvas></div><p class='muted'>平均表示あたりのいいね数。インプレッションの質を示す / 観測 7 点 / 破線=目標（別軸）</p></div><div class='card metric-card'><div class='metric-head'><h3>返信率</h3><span class='badge badge-flat'>横ばい</span></div><div class='metric-values'><span><small>現在値</small><b>0.089%</b></span><span><small>前期比</small><b>+2.3%</b></span><span><small>中央値比</small><b>+6.0%</b></span><span><small>目標</small><b class='target'>↑ 0.15%</b></span></div><div class='chart-box mini'><canvas id='chart-reply-rate-pct'></canvas></div><p class='muted'>平均表示あたりの返信数。対話の生まれやすさ / 観測 7 点 / 破線=目標（別軸）</p></div><div class='card metric-card'><div class='metric-head'><h3>リポスト率</h3><span class='badge badge-flat'>横ばい</span></div><div class='metric-values'><span><small>現在値</small><b>0.113%</b></span><span><small>前期比</small><b>-0.9%</b></span><span><small>中央値比</small><b>+0.9%</b></span><span><small>目標</small><b class='target'>↑ 0.2%</b></span></div><div class='chart-box mini'><canvas id='chart-repost-rate-pct'></canvas></div><p class='muted'>平均表示あたりのリポスト数。拡散の生まれやすさ / 観測 7 点 / 破線=目標（別軸）</p></div><div class='card metric-card'><div class='metric-head'><h3>エンゲージメント率</h3><span class='badge badge-flat'>横ばい</span></div><div class='metric-values'><span><small>現在値</small><b>2.578%</b></span><span><small>前期比</small><b>+2.3%</b></span><span><small>中央値比</small><b>+0.3%</b></span><span><small>目標</small><b class='target'>↑ 3.2%</b></span></div><div class='chart-box mini'><canvas id='chart-engagement-rate-pct'></canvas></div><p class='muted'>平均表示あたりのリアクション合計（いいね+返信+RP） / 観測 7 点 / 破線=目標（別軸）</p></div></div><h3 class='group-title'>リーチ効率（フォロワーあたり）</h3><div class='grid metric-grid'><div class='card metric-card'><div class='metric-head'><h3>フォロワー1人あたり表示</h3><span class='badge badge-good'>改善</span></div><div class='metric-values'><span><small>現在値</small><b>0.342回/人</b></span><span><small>前期比</small><b>+9.6%</b></span><span><small>中央値比</small><b>+6.0%</b></span><span><small>目標</small><b class='target'>↑ 0.5回/人</b></span></div><div class='chart-box mini'><canvas id='chart-views-per-follower'></canvas></div><p class='muted'>フォロワー規模で割った表示数。リーチの効率 / 観測 7 点 / 破線=目標（別軸）</p></div><div class='card metric-card'><div class='metric-head'><h3>フォロワー100人あたりいいね</h3><span class='badge badge-good'>改善</span></div><div class='metric-values'><span><small>現在値</small><b>0.812件</b></span><span><small>前期比</small><b>+12.2%</b></span><span><small>中央値比</small><b>+5.4%</b></span><span><small>目標</small><b class='target'>↑ 1件</b></span></div><div class='chart-box mini'><canvas id='chart-likes-per-100-followers'></canvas></div><p class='muted'>フォロワー規模で割ったいいね数。大小アカウント間の比較に使う / 観測 7 点 / 破線=目標（別軸）</p></div></div><h3 class='group-title'>フォロワー構造</h3><div class='grid metric-grid'><div class='card metric-card'><div class='metric-head'><h3>フォロワー増加率</h3><span class='badge badge-warn'>悪化</span></div><div class='metric-values'><span><small>現在値</small><b>-1.366%</b></span><span><small>前期比</small><b>-402.2%</b></span><span><small>中央値比</small><b>-153.4%</b></span><span><small>目標</small><b class='target'>↑ 0.5%</b></span></div><div class='chart-box mini'><canvas id='chart-followers-growth-pct'></canvas></div><p class='muted'>前回観測からのフォロワー増加率（日次ではないので観測間隔に注意） / 観測 6 点 / 破線=目標（別軸）</p></div><div class='card metric-card'><div class='metric-head'><h3>フォロワー/フォロー比率</h3><span class='badge badge-good'>改善</span></div><div class='metric-values'><span><small>現在値</small><b>22.325%</b></span><span><small>前期比</small><b>+7.5%</b></span><span><small>中央値比</small><b>+3.6%</b></span><span><small>目標</small><b class='target'>↑ 30%</b></span></div><div class='chart-box mini'><canvas id='chart-follow-ratio-pct'></canvas></div><p class='muted'>フォロワー÷フォロー中。高いほど一方的でないフォロー構造 / 観測 7 点 / 破線=目標（別軸）</p></div></div><h3 class='group-title'>投稿品質 / リンク影響</h3><div class='grid metric-grid'><div class='card metric-card'><div class='metric-head'><h3>無反応投稿比率</h3><span class='badge badge-flat'>横ばい</span></div><div class='metric-values'><span><small>現在値</small><b>0.679</b></span><span><small>前期比</small><b>-4.4%</b></span><span><small>中央値比</small><b>+5.4%</b></span><span><small>目標</small><b class='target'>↓ 0.4</b></span></div><div class='chart-box mini'><canvas id='chart-zero-engagement-ratio'></canvas></div><p class='muted'>リアクションが0の投稿の割合。低いほど良い / 観測 7 点 / 破線=目標（別軸）</p></div><div class='card metric-card'><div class='metric-head'><h3>リンク投稿比率</h3><span class='badge badge-flat'>横ばい</span></div><div class='metric-values'><span><small>現在値</small><b>0.929</b></span><span><small>前期比</small><b>+2.9%</b></span><span><small>中央値比</small><b>+3.0%</b></span><span><small>目標</small><b class='target'>↓ 0.3</b></span></div><div class='chart-box mini'><canvas id='chart-link-post-ratio'></canvas></div><p class='muted'>URLを含む投稿の割合。表示数の観測では低い方が良い傾向 / 観測 7 点 / 破線=目標（別軸）</p></div><div class='card metric-card'><div class='metric-head'><h3>非リンク/リンク 表示倍率</h3><span class='badge badge-ref'>参考値</span></div><div class='metric-values'><span><small>現在値</small><b>80.958倍</b></span><span><small>前期比</small><b>+62.1%</b></span><span><small>中央値比</small><b>+66.9%</b></span><span><small>目標</small><b class='target'>↓ 20倍</b></span></div><div class='chart-box mini'><canvas id='chart-non-link-views-multiple'></canvas></div><p class='muted'>非リンク投稿の平均表示をリンク投稿の平均表示で割った値（2倍ならリンクが不利） / 観測 7 点 / 破線=目標（別軸）</p></div><div class='card metric-card'><div class='metric-head'><h3>非リンク/リンク いいね倍率</h3><span class='badge badge-ref'>参考値</span></div><div class='metric-values'><span><small>現在値</small><b>119.355倍</b></span><span><small>前期比</small><b>+40.3%</b></span><span><small>中央値比</small><b>+59.7%</b></span><span><small>目標</small><b class='target'>↓ 30倍</b></span></div><div class='chart-box mini'><canvas id='chart-non-link-likes-multiple'></canvas></div><p class='muted'>非リンク投稿の平均いいねをリンク投稿の平均いいねで割った値 / 観測 6 点 / 破線=目標（別軸）</p></div></div>
+
+    <div class="grid charts">
+      <div class="card"><h2>基礎データ（参考）：フォロワー/フォロー中 推移</h2><div class="chart-box"><canvas id="c1"></canvas></div></div>
+      <div class="card"><h2>基礎データ（参考）：平均リアクション数（いいね/返信/RP）</h2><div class="chart-box"><canvas id="c2"></canvas></div><p class="muted">表示数は桁が違うため、このグラフからは除外しています。表示あたりの率は各指標カードを参照。</p></div>
+      <div class="card"><h2>最新運用シグナル（自動化の実績）</h2>
+        <div class="table-wrap"><table class="responsive">
+          <thead><tr><th>指標</th><th>値</th><th>内容 / 出典</th></tr></thead>
+          <tbody><tr><td data-label='指標:'>いいね済み投稿数（累計）</td><td data-label='値:'>2240</td><td data-label='内容:'>自動いいねが押した投稿IDの数 / x-likes-state.json</td></tr><tr><td data-label='指標:'>返信対応済み投稿数（累計）</td><td data-label='値:'>169</td><td data-label='内容:'>通知ベース＋フォロー中TLの両ジョブが処理した投稿IDの数 / x-replies-state.json</td></tr><tr><td data-label='指標:'>フォロー中TLで返信した数（累計）</td><td data-label='値:'>150</td><td data-label='内容:'>フォロー中TLジョブが返信した投稿IDの数 / x-following-reply-state.json</td></tr><tr><td data-label='指標:'>アンフォロー候補数（現在）</td><td data-label='値:'>1263</td><td data-label='内容:'>相互フォローでないため解除候補として残っているアカウント数 / x-unfollow-candidates.json</td></tr><tr><td data-label='指標:'>アンフォロー実行回数（累計）</td><td data-label='値:'>1988</td><td data-label='内容:'>これまでに解除した回数のログ行数 / x-unfollow-log.jsonl</td></tr></tbody>
+        </table></div>
+        <p class="muted">※ X公式アナリティクスではなく、このPC上の自動化ログ（ローカル状態）です。</p>
+      </div>
+    </div>
+
+    <div class="grid two">
+      <div class="card"><h2>LLM診断サマリー</h2>
+        <p><b>model:</b> google/gemini-3.5-flash-lite / <b>confidence:</b> 0.65</p>
+        <p>リンク投稿比率が92.9%と極端に高く、無反応投稿比率も67.9%に達しています。非リンク投稿の表示数がリンク投稿に比べて約81倍と圧倒的に多いため、アルゴリズム上のリンクペナルティやフォロワーへのリーチ阻害が強く発生している状態です。フォロワー増加率は微増傾向ですが、履歴日数（6日）およびサンプル数（28件）が少ないためデータ不足を考慮し、慎重な改善が必要です。</p>
+        <h2>課題</h2><ul><li>リンク投稿比率が92.9%と過剰であり、URLを含む投稿のインプレッションが極端に低迷している（リンク平均18.38 viewsに対し、非リンク平均1,488 views）。</li><li>無反応投稿比率が67.9%と高く、大半の投稿がエンゲージメントを生めていない。</li><li>フォロワー数（361）に対してフォロー中（1617）が多く、フォロワー/フォロー比率が22.3%とアンバランスな構造になっている。</li></ul>
+      </div>
+      <div class="card"><h2>次アクション（LLM提案）</h2><ul><li><b>リンク投稿比率の削減とテキスト主体の投稿への移行</b><br><span class='muted'>非リンク投稿の表示数がリンク投稿の約81倍となっており、リンク付きの連続投稿がインプレッションを極端に押し下げているため。</span><br><span class='pill'>metric: link_post_ratio</span> <span class='pill'>horizon: 14d</span> <span class='pill'>risk: 一時的にブログや外部サイトへの直接の誘導数が減少する可能性がある。</span></li><li><b>世界観を伝える「非リンク型」の雑記・エピソード投稿の強化</b><br><span class='muted'>固定ポストのように大人の嗜好やライフスタイルに関するテキスト投稿が良好な反応を得ているため、エンゲージメントの底上げを図る。</span><br><span class='pill'>metric: zero_engagement_ratio</span> <span class='pill'>horizon: 14d</span> <span class='pill'>risk: 方向性がぶれるとフォロワーのエンゲージメントが分散する恐れがある。</span></li><li><b>フォロー・フォロワー比率の健全化</b><br><span class='muted'>大量のフォロー状態がアカウントの信頼性やインプレッションに悪影響を及ぼしている可能性があるため。</span><br><span class='pill'>metric: follow_ratio_pct</span> <span class='pill'>horizon: 30d</span> <span class='pill'>risk: 相互フォロー解除による一時的な関係性の変化。</span></li><li><b>リプライ・コミュニケーションの継続と質の向上</b><br><span class='muted'>対話の生まれやすさを維持し、アカウントのエンゲージメント率を下支えするため。</span><br><span class='pill'>metric: reply_rate_pct</span> <span class='pill'>horizon: 14d</span> <span class='pill'>risk: 工数や対応時間の負担が増加する。</span></li></ul>
+        <h2>LLM試行ログ</h2><ul><li>google/gemini-3.5-flash-lite: ok=True </li></ul>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px"><h2>自動ルール調整（レポート→実運用）</h2>
+      <div class='table-wrap'><table class='responsive'><thead><tr><th>rule</th><th>key</th><th>before</th><th>after</th><th>auto</th><th>reason</th></tr></thead><tbody><tr><td data-label='rule:'>R_STRUGGLING_ENGAGEMENT</td><td data-label='key:'>X_MAX_AUTO_REPLIES_PER_DAY</td><td data-label='before:'>4</td><td data-label='after:'>↓ 2</td><td data-label='auto:'>yes</td><td data-label='reason:'>sample=28 zero_ratio=0.679 avg_views=123.36</td></tr><tr><td data-label='rule:'>R_STRUGGLING_ENGAGEMENT</td><td data-label='key:'>X_MAX_REPLIES_PER_DAY</td><td data-label='before:'>4</td><td data-label='after:'>↓ 2</td><td data-label='auto:'>yes</td><td data-label='reason:'>sample=28 zero_ratio=0.679 avg_views=123.36</td></tr><tr><td data-label='rule:'>R_STRUGGLING_ENGAGEMENT</td><td data-label='key:'>X_MAX_LIKES_PER_DAY</td><td data-label='before:'>15</td><td data-label='after:'>↓ 10</td><td data-label='auto:'>yes</td><td data-label='reason:'>sample=28 zero_ratio=0.679 avg_views=123.36</td></tr><tr><td data-label='rule:'>R_STRUGGLING_ENGAGEMENT</td><td data-label='key:'>X_DAY_INTERVAL_MIN</td><td data-label='before:'>36</td><td data-label='after:'>↑ 42</td><td data-label='auto:'>yes</td><td data-label='reason:'>sample=28 zero_ratio=0.679 avg_views=123.36</td></tr><tr><td data-label='rule:'>R_STRUGGLING_ENGAGEMENT</td><td data-label='key:'>X_DAY_INTERVAL_MAX</td><td data-label='before:'>75</td><td data-label='after:'>↑ 85</td><td data-label='auto:'>yes</td><td data-label='reason:'>sample=28 zero_ratio=0.679 avg_views=123.36</td></tr><tr><td data-label='rule:'>R_STRUGGLING_ENGAGEMENT</td><td data-label='key:'>X_NIGHT_INTERVAL_MIN</td><td data-label='before:'>140</td><td data-label='after:'>↑ 160</td><td data-label='auto:'>yes</td><td data-label='reason:'>sample=28 zero_ratio=0.679 avg_views=123.36</td></tr><tr><td data-label='rule:'>R_STRUGGLING_ENGAGEMENT</td><td data-label='key:'>X_NIGHT_INTERVAL_MAX</td><td data-label='before:'>240</td><td data-label='after:'>↑ 270</td><td data-label='auto:'>yes</td><td data-label='reason:'>sample=28 zero_ratio=0.679 avg_views=123.36</td></tr></tbody></table></div>
+      <p><b>ブログ記事生成プロンプト（現在の実効値・プラットフォーム別）:</b><br>github: 既定値<br>hatena: 既定値<br>ameba: 既定値<br>note: BLOG_CTA_LEVEL=strong / BLOG_DEPTH_STYLE=comparison</p><p class='muted'>プロンプトの自動調整は各ブログの日次レポートが提案し、同じ <code>x_deploy.py --auto-safe</code> / <code>x_verify.py --apply-rollbacks</code> 基盤で反映・検証されます。記事生成では <code>canonical_platform</code> の設定だけを適用します。LLMによるプロンプト本文の自由変更は行いません。</p>
+      <p class="muted">allowlist / hard cap / min / step の範囲内で、KPIに応じて上下両方向に自動適用。投稿数上限・巡回間隔・リンク方針に加え、ブログ記事生成LLMへのプロンプト指示も同じ基盤で調整する。</p>
+    </div>
+
+    <div class="card"><h2>上位投稿（最新サンプル）</h2>
+      <div class="table-wrap"><table class="responsive"><thead><tr><th>time</th><th>likes</th><th>replies</th><th>RP</th><th>views</th><th>text</th></tr></thead><tbody><tr><td data-label='time:'>2026-09-22T14:15:28.000Z</td><td data-label='likes:'>73</td><td data-label='replies:'>2</td><td data-label='RP:'>4</td><td data-label='views:'>2945</td><td data-label='text:'>固定 DylanB @100labjtvn · 9月22日 ファンアカウント JAZZとROCK。ウィスキーと葉巻。電子機器と服。 効率やコスパの時代に、少しばかりの「色気」と「無駄」を。 大人の雑記ノート『StudioNotes』で愛用品の記録を書いています。お酒片手に覗いてみ</td></tr><tr><td data-label='time:'>2026-11-24T12:44:42.000Z</td><td data-label='likes:'>2</td><td data-label='replies:'>0</td><td data-label='RP:'>0</td><td data-label='views:'>24</td><td data-label='text:'>DylanB @100labjtvn · 11月24日 ファンアカウント お酒や茶が染みて使い込むほど表情が変わる「萩の七化け」。貫入と多孔質な土が生み出す色の変化の仕組みや、一楽二萩三唐津と称された背景、使用前に水分を含ませる手入れの基本をまとめました。 https:// ki</td></tr><tr><td data-label='time:'>2026-11-24T12:13:16.000Z</td><td data-label='likes:'>1</td><td data-label='replies:'>0</td><td data-label='RP:'>0</td><td data-label='views:'>33</td><td data-label='text:'>DylanB @100labjtvn · 11月24日 ファンアカウント バンドの黄金期を支えた彼の足跡や、近年のステージ復帰についてブログにまとめました。 Héroes del Silencioの写真から消された5人目、ギタリストAlan Boguslavskyの軌跡 king</td></tr><tr><td data-label='time:'>2026-11-24T12:13:10.000Z</td><td data-label='likes:'>1</td><td data-label='replies:'>1</td><td data-label='RP:'>0</td><td data-label='views:'>31</td><td data-label='text:'>DylanB @100labjtvn · 11月24日 ファンアカウント スペインの伝説的ロックバンド、Héroes del Silencioの歩みで語られることの少ない5人目のギタリスト、Alan Boguslavsky。黄金期を支え、のちに表舞台から姿を消した彼の知られざる足</td></tr><tr><td data-label='time:'>2026-11-25T11:18:32.000Z</td><td data-label='likes:'>1</td><td data-label='replies:'>0</td><td data-label='RP:'>0</td><td data-label='views:'>21</td><td data-label='text:'>DylanB @100labjtvn · 11月25日 ファンアカウント スマホの指紋や顔認証だけで安全にサインインできる「パスキー」の仕組みを解説。FIDO2の公開鍵暗号や偽サイトを防ぐ強み、Google・Apple・Microsoftでの設定手順と機種変更時の注意点をまとめま</td></tr></tbody></table></div>
+    </div>
+
+    <div class="card" style="margin-top:16px"><h2>Phase 4 効果検証（最新）</h2>
+      <p><b>date:</b> 2026-11-28 / <b>adopt:</b> 0 <b>hold:</b> 6 <b>rollback:</b> 0</p><div class='table-wrap'><table class='responsive'><thead><tr><th>deployment</th><th>decision</th><th>score</th><th>evidence</th><th>reason</th></tr></thead><tbody><tr><td data-label='deployment:'>20261123-182300</td><td data-label='decision:'>hold</td><td data-label='score:'></td><td data-label='evidence:'></td><td data-label='reason:'>not_applied</td></tr><tr><td data-label='deployment:'>20261124-080123</td><td data-label='decision:'>hold</td><td data-label='score:'></td><td data-label='evidence:'></td><td data-label='reason:'>insufficient_horizon:4/7</td></tr><tr><td data-label='deployment:'>20261125-071047</td><td data-label='decision:'>hold</td><td data-label='score:'></td><td data-label='evidence:'></td><td data-label='reason:'>not_applied</td></tr><tr><td data-label='deployment:'>20261126-071032</td><td data-label='decision:'>hold</td><td data-label='score:'></td><td data-label='evidence:'></td><td data-label='reason:'>insufficient_horizon:2/7</td></tr><tr><td data-label='deployment:'>20261127-071956</td><td data-label='decision:'>hold</td><td data-label='score:'></td><td data-label='evidence:'></td><td data-label='reason:'>insufficient_horizon:1/7</td></tr><tr><td data-label='deployment:'>20261128-071032</td><td data-label='decision:'>hold</td><td data-label='score:'></td><td data-label='evidence:'></td><td data-label='reason:'>not_applied</td></tr></tbody></table></div>
+      <p class="muted">KPIが明確に悪化したdeploymentは、日次ランナーが <code>python scripts/x_verify.py --apply-rollbacks</code> で自動ロールバックします。</p>
+    </div>
+
+    <div class="card" style="margin-top:16px"><h2>Phase 3 自動デプロイ</h2>
+      <ul>
+        <li><b>dry-run:</b> <code>python scripts/x_deploy.py --proposal data/x-consulting/proposals/2026-11-29.json --dry-run --auto-safe</code></li>
+        <li><b>apply:</b> <code>python scripts/x_deploy.py --proposal data/x-consulting/proposals/2026-11-29.json --auto-safe</code></li>
+        <li><b>rollback:</b> <code>python scripts/x_deploy.py --rollback &lt;deployment_id&gt;</code></li>
+        <li class="muted">allowlist かつ <code>auto_safe=true</code> のルール変更を、上下両方向に自動適用。hard cap / min / step で暴走を防ぐ。</li>
+      </ul>
+    </div>
+  </div>
+<script>
+const D = {"labels": ["2026-11-22", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"], "metrics": {"like_rate_pct": {"label": "いいね率", "unit": "%", "color": "#1d9bf0", "data": [2.483, 2.391, 2.402, 2.374, 2.372, 2.317, 2.375], "targetLabel": "目標 3%", "min": 2.2921, "max": 2.5079, "target": 3.0, "targetMin": 2.26236, "targetMax": 3.05464}, "reply_rate_pct": {"label": "返信率", "unit": "%", "color": "#1d9bf0", "data": [0.078, 0.052, 0.082, 0.086, 0.087, 0.087, 0.089], "targetLabel": "目標 0.15%", "min": 0.04645, "max": 0.09455, "target": 0.15, "targetMin": 0.04416, "targetMax": 0.15784}, "repost_rate_pct": {"label": "リポスト率", "unit": "%", "color": "#1d9bf0", "data": [0.099, 0.104, 0.115, 0.111, 0.113, 0.114, 0.113], "targetLabel": "目標 0.2%", "min": 0.0966, "max": 0.1174, "target": 0.2, "targetMin": 0.09092, "targetMax": 0.20808}, "engagement_rate_pct": {"label": "エンゲージメント率", "unit": "%", "color": "#1d9bf0", "data": [2.66, 2.548, 2.599, 2.571, 2.572, 2.519, 2.578], "targetLabel": "目標 3.2%", "min": 2.49785, "max": 2.68115, "target": 3.2, "targetMin": 2.46452, "targetMax": 3.25448}, "views_per_follower": {"label": "フォロワー1人あたり表示", "unit": "回/人", "color": "#1a7f37", "data": [0.375, 0.36, 0.329, 0.316, 0.314, 0.312, 0.342], "targetLabel": "目標 0.5回/人", "min": 0.30255, "max": 0.38445, "target": 0.5, "targetMin": 0.29696, "targetMax": 0.51504}, "likes_per_100_followers": {"label": "フォロワー100人あたりいいね", "unit": "件", "color": "#1a7f37", "data": [0.931, 0.861, 0.79, 0.751, 0.744, 0.724, 0.812], "targetLabel": "目標 1件", "min": 0.69295, "max": 0.96205, "target": 1.0, "targetMin": 0.70192, "targetMax": 1.02208}, "followers_growth_pct": {"label": "フォロワー増加率", "unit": "%", "color": "#b54708", "data": [null, -1.323, -0.536, -0.539, -0.542, -0.272, -1.366], "targetLabel": "目標 0.5%", "min": -1.5301, "max": -0.1079, "target": 0.5, "targetMin": -1.51528, "targetMax": 0.64928}, "follow_ratio_pct": {"label": "フォロワー/フォロー比率", "unit": "%", "color": "#1a7f37", "data": [22.979, 21.29, 20.284, 21.796, 21.793, 20.76, 22.325], "targetLabel": "目標 30%", "min": 19.87975, "max": 23.38325, "target": 30.0, "targetMin": 19.50672, "targetMax": 30.77728}, "zero_engagement_ratio": {"label": "無反応投稿比率", "unit": "", "color": "#1d9bf0", "data": [0.571, 0.586, 0.621, 0.667, 0.7, 0.71, 0.679], "targetLabel": "目標 0.4", "min": 0.55015, "max": 0.73085, "target": 0.4, "targetMin": 0.3752, "targetMax": 0.7348}, "link_post_ratio": {"label": "リンク投稿比率", "unit": "", "color": "#1d9bf0", "data": [0.964, 0.931, 0.897, 0.9, 0.9, 0.903, 0.929], "targetLabel": "目標 0.3", "min": 0.88695, "max": 0.97405, "target": 0.3, "targetMin": 0.24688, "targetMax": 1.01712}, "non_link_views_multiple": {"label": "非リンク/リンク 表示倍率", "unit": "倍", "color": "#6366f1", "data": [65.386, 37.628, 40.152, 47.061, 54.537, 49.958, 80.958], "targetLabel": "目標 20倍", "min": 31.1285, "max": 87.4575, "target": 20.0, "targetMin": 15.12336, "targetMax": 85.83464}, "non_link_likes_multiple": {"label": "非リンク/リンク いいね倍率", "unit": "倍", "color": "#6366f1", "data": [null, 49.324, 58.738, 74.758, 82.233, 85.069, 119.355], "targetLabel": "目標 30倍", "min": 38.81935, "max": 129.85965, "target": 30.0, "targetMin": 22.8516, "targetMax": 126.5034}}, "followers": [378, 373, 371, 369, 367, 366, 361], "following": [1645, 1752, 1829, 1693, 1684, 1763, 1617], "ratios": [0.23, 0.213, 0.203, 0.218, 0.218, 0.208, 0.223], "avg_likes": [3.52, 3.21, 2.93, 2.77, 2.73, 2.65, 2.93], "avg_replies": [0.11, 0.07, 0.1, 0.1, 0.1, 0.1, 0.11], "avg_views": [141.75, 134.24, 121.97, 116.67, 115.07, 114.35, 123.36], "avg_reposts": [0.14, 0.14, 0.14, 0.13, 0.13, 0.13, 0.14], "link_ratio": [0.964, 0.931, 0.897, 0.9, 0.9, 0.903, 0.929], "zero_ratio": [0.571, 0.586, 0.621, 0.667, 0.7, 0.71, 0.679], "followers_delta": [null, -5.0, -2.0, -2.0, -2.0, -1.0, -5.0], "followers_growth": [null, -1.323, -0.536, -0.539, -0.542, -0.272, -1.366], "like_rate": [2.483, 2.391, 2.402, 2.374, 2.372, 2.317, 2.375], "reply_rate": [0.078, 0.052, 0.082, 0.086, 0.087, 0.087, 0.089], "repost_rate": [0.099, 0.104, 0.115, 0.111, 0.113, 0.114, 0.113], "engagement_rate": [2.66, 2.548, 2.599, 2.571, 2.572, 2.519, 2.578], "views_per_follower": [0.375, 0.36, 0.329, 0.316, 0.314, 0.312, 0.342], "likes_per_100_followers": [0.931, 0.861, 0.79, 0.751, 0.744, 0.724, 0.812], "follow_ratio_pct": [22.979, 21.29, 20.284, 21.796, 21.793, 20.76, 22.325], "link_views_multiple": [65.386, 37.628, 40.152, 47.061, 54.537, 49.958, 80.958], "link_likes_multiple": [null, 49.324, 58.738, 74.758, 82.233, 85.069, 119.355]};
+const base = {responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{position:'bottom'}}};
+new Chart(document.getElementById('c1'), {type:'line',data:{labels:D.labels,datasets:[
+  {label:'Followers',data:D.followers,borderColor:'#1d9bf0',tension:.2},
+  {label:'Following',data:D.following,borderColor:'#f59e0b',tension:.2},
+  {label:'Ratio',data:D.ratios,borderColor:'#10b981',tension:.2,yAxisID:'y1'}
+]},options:{...base,scales:{y:{beginAtZero:false},y1:{position:'right',beginAtZero:true,grid:{drawOnChartArea:false}}}}});
+new Chart(document.getElementById('c2'), {type:'line',data:{labels:D.labels,datasets:[
+  {label:'Avg Likes',data:D.avg_likes,borderColor:'#ef4444',tension:.2},
+  {label:'Avg Replies',data:D.avg_replies,borderColor:'#14b8a6',tension:.2},
+  {label:'Avg Reposts',data:D.avg_reposts,borderColor:'#8b5cf6',tension:.2}
+]},options:{...base,scales:{y:{beginAtZero:true}}}});
+// 指標カードごとに 1 系列のミニ推移グラフを描く。判定色で線を分け、欠測は繋がない。
+// 現在値は観測レンジに合わせた左軸、目標は別軸の破線。目標が遠くても現在値は潰れない。
+Object.keys(D.metrics).forEach(function(key) {
+  var cfg = D.metrics[key];
+  var el = document.getElementById('chart-' + key.replace(/_/g, '-'));
+  if (!el) return;
+  var datasets = [{
+    label: cfg.label, data: cfg.data, yAxisID: 'y', borderColor: cfg.color,
+    backgroundColor: cfg.color, pointBackgroundColor: cfg.color, tension: .2,
+    spanGaps: false, pointRadius: 2, pointHoverRadius: 4, fill: false
+  }];
+  var scales = {y: {min: cfg.min, max: cfg.max,
+    ticks: {callback: function(v) {return v + cfg.unit;}}}};
+  if (cfg.target !== null) {
+    datasets.push({
+      label: cfg.targetLabel,
+      data: D.labels.map(function() { return cfg.target; }),
+      yAxisID: 'y1', borderColor: '#64748b', borderDash: [6, 4], borderWidth: 1.5,
+      pointRadius: 0, pointHoverRadius: 0, fill: false, tension: 0
+    });
+    scales.y1 = {min: cfg.targetMin, max: cfg.targetMax, position: 'right',
+      display: false, grid: {drawOnChartArea: false}};
+  }
+  new Chart(el, {type: 'line', data: {labels: D.labels, datasets: datasets},
+    options: {...base,
+      plugins: {legend: {display: false}, tooltip: {callbacks: {label: function(ctx) {
+        if (ctx.dataset.yAxisID === 'y1') return cfg.targetLabel;
+        return cfg.label + ': ' + ctx.parsed.y + cfg.unit;
+      }}}},
+      scales: scales}});
+});
+</script>
+</body>
+</html>
