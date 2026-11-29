@@ -33,10 +33,15 @@ count=$(grep -Fo "googletagmanager.com/gtag/js?id=$MEASUREMENT_ID" "$HOME_HTML" 
 grep -Eq "gtag\(['\"]config['\"],[[:space:]]*['\"]$MEASUREMENT_ID['\"]" "$POST_HTML" \
   || fail "記事HTMLに gtag config ($MEASUREMENT_ID) がありません: $POST_HTML"
 
-# 必須トークンはコミット済みテンプレートが保証するものだけを確認する。
-# 回遊/検索/読了などの拡張イベントはテンプレート未反映だと存在しないため任意。
+# 拡張計測テンプレートがコミット済みなので、回遊/検索/読了イベントまで必須で確認する。
 for token in \
   "affiliate_click" \
+  "internal_link_click" \
+  "site_search" \
+  "article_progress" \
+  "article_read" \
+  "outbound_click" \
+  "article_group" \
   "ascsubtag" \
   "countapi"
 do
