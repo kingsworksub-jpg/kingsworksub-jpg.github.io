@@ -203,6 +203,97 @@ for _spec in PLATFORMS.values():
     _spec["kpis"].append("peak_hour")
 
 
+# 各タブのHTMLで「数値＋推移グラフ」を同じカードにまとめるためのグループ。
+# spec["metrics"] の全キーを必ず1グループに含めること。
+PLATFORM_METRIC_GROUPS: dict[str, list[tuple[str, list[str]]]] = {
+    "github": [
+        ("検索流入（Search Console サンプル）", [
+            "gsc_impressions", "gsc_clicks", "gsc_ctr_pct", "gsc_position", "gsc_sample_pages",
+        ]),
+        ("GA4 トラフィック", [
+            "ga4_pageviews", "github_pageviews", "ga4_active_users", "ga4_sessions",
+            "post_pageviews", "post_view_share_pct",
+        ]),
+        ("記事ビュー / 収益導線", [
+            "countapi_views_total", "views_weekly_delta", "affiliate_coverage_pct",
+            "published_articles", "countapi_articles",
+        ]),
+        ("投稿時刻", ["peak_hour"]),
+    ],
+    "hatena": [
+        ("投稿 cadence / 継続", [
+            "published_entries", "entries_last_7d", "entries_last_30d", "freshness_days", "peak_hour",
+        ]),
+        ("コンテンツ品質", [
+            "hub_ratio_pct", "affiliate_coverage_pct", "avg_body_chars", "cross_post_ratio_pct",
+        ]),
+    ],
+    "ameba": [
+        ("投稿 cadence / 継続", [
+            "published_entries", "entries_last_7d", "entries_last_30d", "freshness_days", "peak_hour",
+        ]),
+        ("交流活動（自動化の実績）", [
+            "outbound_likes_7d", "outbound_follows_7d", "outbound_likes_30d",
+            "outbound_follows_30d", "active_days_ratio_30d",
+        ]),
+        ("記事の導線 / 厚み", ["affiliate_coverage_pct", "avg_body_chars"]),
+    ],
+    "note": [
+        ("読者とエンゲージ", [
+            "total_reads", "total_likes", "total_comments", "avg_reads_per_note",
+            "like_rate_pct", "comment_rate_pct",
+        ]),
+        ("記事構造 / 収益", [
+            "notes_published", "stats_rows_total", "excluded_deleted_notes", "paid_ratio_pct",
+            "avg_body_chars", "longform_ratio_pct",
+        ]),
+        ("投稿 cadence / 継続", ["freshness_days", "notes_last_7d", "notes_last_30d", "peak_hour"]),
+    ],
+}
+
+
+# 目標値 = (値, 望ましい方向)。higher=大きいほど良い / lower=小さいほど良い / neutral=参照値。
+# X レポートと同じく、目標は現在値の縮尺を変えずに別軸の破線で描く。
+PLATFORM_TARGETS: dict[str, dict[str, tuple[float, str]]] = {
+    "github": {
+        "ga4_pageviews": (3000, "higher"), "github_pageviews": (3000, "higher"),
+        "ga4_active_users": (2500, "higher"), "ga4_sessions": (2800, "higher"),
+        "post_pageviews": (600, "higher"), "post_view_share_pct": (25, "higher"),
+        "gsc_impressions": (300, "higher"), "gsc_clicks": (20, "higher"),
+        "gsc_ctr_pct": (6, "higher"), "gsc_position": (5, "lower"),
+        "gsc_sample_pages": (30, "neutral"), "countapi_views_total": (5000, "higher"),
+        "views_weekly_delta": (150, "higher"), "affiliate_coverage_pct": (95, "higher"),
+        "published_articles": (350, "neutral"), "countapi_articles": (320, "neutral"),
+        "peak_hour": (7, "neutral"),
+    },
+    "hatena": {
+        "published_entries": (180, "neutral"), "entries_last_7d": (10, "higher"),
+        "entries_last_30d": (40, "higher"), "freshness_days": (1, "lower"),
+        "hub_ratio_pct": (60, "higher"), "affiliate_coverage_pct": (90, "higher"),
+        "avg_body_chars": (8000, "higher"), "cross_post_ratio_pct": (70, "higher"),
+        "peak_hour": (12, "neutral"),
+    },
+    "ameba": {
+        "published_entries": (45, "neutral"), "entries_last_7d": (3, "higher"),
+        "entries_last_30d": (20, "higher"), "freshness_days": (3, "lower"),
+        "outbound_likes_7d": (1000, "higher"), "outbound_follows_7d": (800, "higher"),
+        "outbound_likes_30d": (3500, "higher"), "outbound_follows_30d": (3000, "higher"),
+        "active_days_ratio_30d": (95, "higher"), "affiliate_coverage_pct": (100, "higher"),
+        "avg_body_chars": (10000, "higher"), "peak_hour": (23, "neutral"),
+    },
+    "note": {
+        "notes_published": (80, "neutral"), "stats_rows_total": (100, "neutral"),
+        "excluded_deleted_notes": (10, "lower"), "total_reads": (2500, "higher"),
+        "total_likes": (250, "higher"), "total_comments": (10, "higher"),
+        "avg_reads_per_note": (30, "higher"), "like_rate_pct": (12, "higher"),
+        "comment_rate_pct": (0.5, "higher"), "paid_ratio_pct": (5, "neutral"),
+        "avg_body_chars": (7000, "higher"), "longform_ratio_pct": (95, "higher"),
+        "freshness_days": (1, "lower"), "notes_last_7d": (4, "higher"),
+        "notes_last_30d": (30, "higher"), "peak_hour": (21, "neutral"),
+    },
+}
+
+
 # ---------------------------------------------------------------------------
 # 基本ユーティリティ
 # ---------------------------------------------------------------------------
@@ -1052,13 +1143,33 @@ h1{margin:0 0 6px;font-size:clamp(20px,4.5vw,27px);overflow-wrap:anywhere}
 h2{font-size:16px;margin:0 0 12px;overflow-wrap:anywhere}
 .sub{color:var(--muted);margin-bottom:18px;font-size:13px;overflow-wrap:anywhere}
 .grid{display:grid;gap:14px;min-width:0}
-.kpis{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));margin-bottom:14px}
+/* 冒頭のKPIは常に2列。カード内の余白・文字も詰めてコンパクトに並べる。 */
+.kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px}
 .charts{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));margin-bottom:14px}
+/* Xタブと同じ「数値＋ミニ推移グラフ」カード。目標は別軸の破線で描く。 */
+.metric-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.metric-card h3{font-size:14px;margin:0}
+.metric-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.badge{display:inline-block;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:700;white-space:nowrap}
+.badge-good{background:#e8f5ec;color:var(--good)}
+.badge-warn{background:#fff1e5;color:var(--warn)}
+.badge-flat{background:#eef6ff;color:#0b5cad}
+.badge-ref{background:#eef0ff;color:#4f46b8}
+.metric-values{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:10px}
+.metric-values span{display:flex;flex-direction:column;min-width:74px}
+.metric-values small{color:var(--muted);font-size:11px}
+.metric-values b{font-size:16px}
+.metric-values b.target{color:var(--muted);font-size:14px}
+.group-title{font-size:14px;margin:18px 0 8px;color:var(--muted)}
+.chart-box.mini{height:150px}
+details{margin-top:12px}
+summary{cursor:pointer;color:var(--muted);font-size:13px}
 .two{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));margin-bottom:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 1px 2px rgba(0,0,0,.03);min-width:0;overflow-wrap:anywhere}
-.kpi .label{color:var(--muted);font-size:12px}
-.kpi .value{font-size:clamp(20px,5vw,27px);font-weight:700;margin-top:6px}
-.kpi .delta{font-size:12px;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}
+.card.kpi{padding:8px 10px;border-radius:10px}
+.kpi .label{color:var(--muted);font-size:11px;line-height:1.3}
+.kpi .value{font-size:18px;font-weight:700;margin-top:2px;line-height:1.25}
+.kpi .delta{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.35;overflow-wrap:anywhere}
 .table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 table{width:100%;border-collapse:collapse;font-size:13px;table-layout:auto}
 th,td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;overflow-wrap:anywhere;word-break:break-word}
@@ -1079,7 +1190,35 @@ ul{margin:0;padding-left:18px}li{margin:6px 0;overflow-wrap:anywhere}
  table.responsive td::before{content:attr(data-label);display:block;color:var(--muted);font-size:11px;font-weight:600}
  .chart-box{height:220px}
 }
+@media(max-width:420px){
+  .kpis{gap:6px}
+  .card.kpi{padding:6px 8px}
+  .kpi .value{font-size:16px}
+}
 """
+
+
+def _metric_scale(values: list[Any], target: float | None) -> dict[str, Any]:
+    """現在値は観測レンジにズーム、目標は別軸。現在値が潰れない範囲を返す。"""
+    nums = [float(v) for v in values if isinstance(v, (int, float)) and not isinstance(v, bool)]
+    if nums:
+        lo, hi = min(nums), max(nums)
+    else:
+        lo = hi = target if target is not None else 0.0
+    span = hi - lo
+    pad = span * 0.15 if span > 0 else max(abs(lo) * 0.05, 0.01)
+    cfg = {"min": round(lo - pad, 6), "max": round(hi + pad, 6)}
+    if target is None:
+        cfg.update({"targetMin": None, "targetMax": None})
+    else:
+        combined_lo, combined_hi = min(lo, target), max(hi, target)
+        cspan = combined_hi - combined_lo
+        cpad = cspan * 0.08 if cspan > 0 else max(abs(combined_lo) * 0.05, 0.01)
+        cfg.update({
+            "targetMin": round(combined_lo - cpad, 6),
+            "targetMax": round(combined_hi + cpad, 6),
+        })
+    return cfg
 
 
 def render_tab_html(name: str, date: str, result: dict[str, Any],
@@ -1100,6 +1239,16 @@ def render_tab_html(name: str, date: str, result: dict[str, Any],
             f'<div class="delta">前期比 {esc(delta)} / 中央値比 '
             f'{esc(_pct(row["median_change_pct"] if row else None))}</div></div>')
 
+    target_map = PLATFORM_TARGETS.get(name, {})
+
+    def _target_text(key: str) -> str:
+        t = target_map.get(key)
+        if not t:
+            return "N/A"
+        value, direction = t
+        arrow = {"higher": "↑", "lower": "↓", "neutral": "→"}.get(direction, "→")
+        return f"{arrow} {fmt_value(key, value)}"
+
     rel_rows = []
     for r in rows:
         cls = "good" if r["judgment"] == "改善" else ("warn" if r["judgment"] == "悪化" else "muted")
@@ -1109,6 +1258,7 @@ def render_tab_html(name: str, date: str, result: dict[str, Any],
             f"<td data-label='現在値:'>{esc(fmt_value(r['key'], r['current']))}</td>"
             f"<td data-label='前期比:'>{esc(_pct(r['change_pct']))}</td>"
             f"<td data-label='中央値比:'>{esc(_pct(r['median_change_pct']))}</td>"
+            f"<td data-label='目標:'>{esc(_target_text(r['key']))}</td>"
             f"<td data-label='判定:' class='{cls}'>{esc(r['judgment'])}</td>"
             f"<td data-label='内容:'>{esc(r['desc'])}</td></tr>")
 
@@ -1147,33 +1297,82 @@ def render_tab_html(name: str, date: str, result: dict[str, Any],
           "LLMにプロンプト本文の自由記述はさせません。</p></div>")
 
     labels = [h["date"] for h in history]
-    series = {}
-    for chart in spec["charts"]:
-        for key in chart[1]:
-            series[key] = [h["values"].get(key) for h in history]
-    charts_html, scripts = [], []
-    for idx, (title, keys, note) in enumerate(spec["charts"]):
-        cid = f"chart{idx}"
-        datasets = []
-        for j, key in enumerate(keys):
-            label = spec["metrics"][key][0]
-            color = ["#1d9bf0", "#ef4444", "#10b981"][j % 3]
-            datasets.append({"label": label, "data": series.get(key, []),
-                             "borderColor": color, "backgroundColor": color + "55",
-                             "tension": 0.2, "fill": False})
-        charts_html.append(
-            f'<div class="card"><h2>{esc(title)}</h2><div class="chart-box">'
-            f'<canvas id="{cid}"></canvas></div><p class="muted">{esc(note)}</p></div>')
-        config = {"type": "line", "data": {"labels": labels, "datasets": datasets},
-                  "options": {"responsive": True, "maintainAspectRatio": False,
-                              "interaction": {"mode": "index", "intersect": False},
-                              "plugins": {"legend": {"position": "bottom"}}}}
-        scripts.append(f"new Chart(document.getElementById('{cid}'), {json.dumps(config, ensure_ascii=False)});")
+    verdict_colors = {"改善": "#1a7f37", "悪化": "#b54708", "横ばい": "#1d9bf0",
+                      "上昇": "#1d9bf0", "下降": "#64748b", "比較不可": "#64748b"}
+    badge_classes = {"改善": "good", "悪化": "warn", "横ばい": "flat",
+                     "上昇": "flat", "下降": "ref", "比較不可": "ref"}
+    metric_sections, scripts = "", []
+    for group_title, keys in PLATFORM_METRIC_GROUPS.get(name, []):
+        cards = ""
+        for key in keys:
+            row = by_key.get(key)
+            if not row:
+                continue
+            target = target_map.get(key)
+            target_value = float(target[0]) if target else None
+            values = [h.get("values", {}).get(key) for h in history]
+            scale = _metric_scale(values, target_value)
+            color = verdict_colors.get(row["judgment"], "#1d9bf0")
+            cid = "metric-" + key.replace("_", "-")
+            cards += (
+                "<div class='card metric-card'>"
+                "<div class='metric-head'>"
+                f"<h3>{esc(row['label'])}</h3>"
+                f"<span class='badge badge-{badge_classes.get(row['judgment'], 'flat')}'>"
+                f"{esc(row['judgment'])}</span>"
+                "</div>"
+                "<div class='metric-values'>"
+                f"<span><small>現在値</small><b>{esc(fmt_value(key, row['current']))}</b></span>"
+                f"<span><small>前期比</small><b>{esc(_pct(row['change_pct']))}</b></span>"
+                f"<span><small>中央値比</small><b>{esc(_pct(row['median_change_pct']))}</b></span>"
+                f"<span><small>目標</small><b class='target'>{esc(_target_text(key))}</b></span>"
+                "</div>"
+                f"<div class='chart-box mini'><canvas id='{cid}'></canvas></div>"
+                f"<p class='muted'>{esc(row['desc'])} / 観測 {len([v for v in values if v is not None])} 点"
+                " / 破線=目標（別軸）</p>"
+                "</div>"
+            )
+            datasets = [{
+                "label": row["label"], "data": values, "yAxisID": "y",
+                "borderColor": color, "backgroundColor": color, "pointBackgroundColor": color,
+                "tension": 0.2, "spanGaps": False, "pointRadius": 2,
+                "pointHoverRadius": 4, "fill": False,
+            }]
+            scales = {"y": {"min": scale["min"], "max": scale["max"]}}
+            if target_value is not None:
+                datasets.append({
+                    "label": f"目標 {fmt_value(key, target_value)}",
+                    "data": [target_value] * len(labels), "yAxisID": "y1",
+                    "borderColor": "#64748b", "borderDash": [6, 4], "borderWidth": 1.5,
+                    "pointRadius": 0, "pointHoverRadius": 0, "fill": False, "tension": 0,
+                })
+                scales["y1"] = {
+                    "min": scale["targetMin"], "max": scale["targetMax"],
+                    "position": "right", "display": False,
+                    "grid": {"drawOnChartArea": False},
+                }
+            config = {
+                "type": "line", "data": {"labels": labels, "datasets": datasets},
+                "options": {
+                    "responsive": True, "maintainAspectRatio": False,
+                    "interaction": {"mode": "index", "intersect": False},
+                    "plugins": {"legend": {"display": False}},
+                    "scales": scales,
+                },
+            }
+            scripts.append(
+                f"new Chart(document.getElementById('{cid}'), "
+                + json.dumps(config, ensure_ascii=False) + ");")
+        if cards:
+            metric_sections += (
+                f"<h3 class='group-title'>{esc(group_title)}</h3>"
+                f"<div class='grid metric-grid'>{cards}</div>")
 
     # 日時帯（JST）の投稿分布。X のレポートには無い、ブログ特有の「いつ投稿しているか」指標。
     hour_buckets = result["snapshot"].get("hour_buckets")
+    reference_cards = []
     if hour_buckets:
-        charts_html.append(
+        reference_cards.append(
             '<div class="card"><h2>投稿時間帯（JST / 直近30日）</h2>'
             '<div class="chart-box"><canvas id="chartHour"></canvas></div>'
             '<p class="muted">記事/ノートの公開時刻を0-23時に集計。投稿スケジュールの偏りを確認する。</p></div>')
@@ -1202,10 +1401,13 @@ def render_tab_html(name: str, date: str, result: dict[str, Any],
 <div class="sub">{esc(spec['url'])} / 最終更新: {esc(now_jst().strftime('%Y-%m-%d %H:%M JST'))} / 対象日: {esc(date)} / 注力領域: {esc(spec['focus'])}</div>
 <div class="grid kpis">{''.join(kpi_cards)}</div>
 <div class="card" style="margin-bottom:14px"><h2>全パラメータの相対比較（客観判定）</h2>
-<p class="muted">前期比±5%以上で改善/悪化、±5%未満は横ばい。中央値比は直近7観測の中央値との差。判定の向きは指標ごとに設定。</p>
-<div class="table-wrap"><table class="responsive"><thead><tr><th>指標</th><th>現在値</th><th>前期比</th><th>中央値比</th><th>判定</th><th>内容</th></tr></thead>
-<tbody>{''.join(rel_rows)}</tbody></table></div></div>
-<div class="grid charts">{''.join(charts_html)}</div>
+<p class="muted">前期比±5%以上で改善/悪化、±5%未満は横ばい。中央値比は直近7観測の中央値との差。判定の向きは指標ごとに設定。目標の↑/↓/→は望ましい方向、グラフの破線は別軸に置いた目標値です。下の指標カードに同じ指標の数値と推移を並べています。</p>
+<details>
+<summary>数値一覧（早見表）を開く</summary>
+<div class="table-wrap"><table class="responsive"><thead><tr><th>指標</th><th>現在値</th><th>前期比</th><th>中央値比</th><th>目標</th><th>判定</th><th>内容</th></tr></thead>
+<tbody>{''.join(rel_rows)}</tbody></table></div></details></div>
+{metric_sections}
+<div class="grid charts">{''.join(reference_cards)}</div>
 <div class="grid two">
  <div class="card"><h2>LLM診断サマリー</h2><p><b>model:</b> {esc(diagnosis.get('_model', MODEL))} / <b>confidence:</b> {esc(diagnosis.get('confidence', 'n/a'))}</p>
   <p>{esc(diagnosis.get('summary') or 'N/A')}</p><h2>課題</h2><ul>{issues}</ul></div>

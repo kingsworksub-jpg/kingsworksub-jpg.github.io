@@ -1487,7 +1487,8 @@ def render_html_report(date: str, metrics: dict[str, Any], diagnosis: dict[str, 
     .sub{{color:var(--muted);margin-bottom:18px;font-size:13px;overflow-wrap:anywhere}}
     .grid{{display:grid;gap:14px;min-width:0}}
     /* min(100%, Npx) で、スマホの狭い画面では1列に崩れるようにする（従来の minmax(360px,1fr) が横スクロールの原因） */
-    .kpis{{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));margin-bottom:14px}}
+    /* 冒頭のKPIは常に2列。カード内の余白・文字も詰めてコンパクトに並べる。 */
+    .kpis{{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px}}
     .charts{{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));margin-bottom:14px}}
     /* 指標ごとに「数値 + ミニ推移グラフ」を同じカードへまとめる */
     .metric-grid{{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}}
@@ -1509,7 +1510,10 @@ def render_html_report(date: str, metrics: dict[str, Any], diagnosis: dict[str, 
     summary{{cursor:pointer;color:var(--muted);font-size:13px}}
     .two{{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));margin-bottom:14px}}
     .card{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 1px 2px rgba(0,0,0,.03);min-width:0;overflow-wrap:anywhere}}
-    .kpi .label{{color:var(--muted);font-size:12px}} .kpi .value{{font-size:clamp(20px,5vw,28px);font-weight:700;margin-top:6px}} .kpi .delta{{font-size:12px;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}}
+    .card.kpi{{padding:8px 10px;border-radius:10px}}
+    .kpi .label{{color:var(--muted);font-size:11px;line-height:1.3}}
+    .kpi .value{{font-size:18px;font-weight:700;margin-top:2px;line-height:1.25}}
+    .kpi .delta{{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.35;overflow-wrap:anywhere}}
     h2{{font-size:16px;margin:0 0 12px;overflow-wrap:anywhere}}
     .table-wrap{{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
     table{{width:100%;border-collapse:collapse;font-size:13px;table-layout:auto}}
@@ -1532,6 +1536,11 @@ def render_html_report(date: str, metrics: dict[str, Any], diagnosis: dict[str, 
       table.responsive td:last-child{{border-bottom:0}}
       table.responsive td::before{{content:attr(data-label);display:block;color:var(--muted);font-size:11px;font-weight:600}}
       .chart-box{{height:220px}}
+    }}
+    @media(max-width:420px){{
+      .kpis{{gap:6px}}
+      .card.kpi{{padding:6px 8px}}
+      .kpi .value{{font-size:16px}}
     }}
   </style>
 </head>
