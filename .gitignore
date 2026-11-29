@@ -39,3 +39,15 @@ scripts/note-drafts/paid/
 # アフィリエイトタグ一括置換(2026-10-23)の作業用一時ファイル
 scripts/_tmp_*
 scripts/_retag_*
+
+# 自動化・調査の一時成果物（スクラッチ / 失敗スクリーンショット / 診断ログ）
+TMP_BRIEF
+tmp-*
+progress.md
+xaccounting-reports.html
+scripts/test_*
+scripts/_batch*_mapping.json
+scripts/post-platforms.json.bak-*
+data/ameba_delete_fail_*.png
+data/note_delete_fail_*.png
+data/diag*
