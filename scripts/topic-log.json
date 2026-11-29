@@ -4588,6 +4588,15 @@
    "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-11-29T21:30:45+09:00"
+  },
+  {
+   "id": "2026w48-009",
+   "category": "tech",
+   "theme": "Google Pixelのアダプティブ充電を設定する、充電速度とバッテリー寿命の関係",
+   "status": "failed",
+   "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-11-29T23:00:56+09:00"
   }
  ]
 }
