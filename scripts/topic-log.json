@@ -4561,6 +4561,15 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-11-29T12:16:48+09:00"
+  },
+  {
+   "id": "2026w48-054",
+   "category": "sakeware",
+   "theme": "ぐい呑みとおちょこの違い、容量と形から選ぶ日本酒の器",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-11-29T20:00:09+09:00"
   }
  ]
 }
