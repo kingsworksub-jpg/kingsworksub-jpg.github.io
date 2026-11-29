@@ -48,6 +48,15 @@ GENERATE_CHAIN = [
     "google/gemini-3.5-flash-lite",
 ]
 
+# X account daily analysis / consulting: read-only diagnosis, structured JSON preferred.
+# No deploy decisions are made from a failed/invalid output.
+X_CONSULTING_CHAIN = [
+    "google/gemini-3.5-flash-lite",
+    "google/gemini-3.5-flash#high",
+    "opencode/deepseek-v4.1-flash-free",
+    "opencode/longcat-2.5-free",
+]
+
 
 def split_models(value: str | None) -> list[str]:
     """Split a semicolon/comma separated model list, dropping empty entries."""
