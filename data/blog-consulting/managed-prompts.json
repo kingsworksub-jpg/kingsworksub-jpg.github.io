@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-28T00:00:00+09:00",
+  "updated_at": "2026-11-29T07:25:29.624358+09:00",
   "prompts": {
     "github": {
       "BLOG_MIN_BODY_CHARS": 5000,
@@ -23,8 +23,9 @@
     "note": {
       "BLOG_MIN_BODY_CHARS": 5000,
       "BLOG_HEADING_MIN": 7,
-      "BLOG_CTA_LEVEL": "standard",
-      "BLOG_DEPTH_STYLE": "standard"
+      "BLOG_CTA_LEVEL": "strong",
+      "BLOG_DEPTH_STYLE": "comparison"
     }
-  }
+  },
+  "last_deployment_id": "20261129-072529"
 }

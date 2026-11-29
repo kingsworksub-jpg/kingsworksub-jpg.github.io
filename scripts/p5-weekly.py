@@ -28,6 +28,10 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPTS = os.path.join(ROOT, "scripts")
+if SCRIPTS not in sys.path:
+    sys.path.insert(0, SCRIPTS)
+
+import data_freshness  # noqa: E402
 VIEWS_JSON = os.path.join(SCRIPTS, "p0-views.json")
 AMAZON_JSON = os.path.join(SCRIPTS, "p0-amazon.json")
 GA4_JSON = os.path.join(SCRIPTS, "p0-ga4.json")
@@ -116,14 +120,36 @@ def render(views: dict, prev: dict, amazon: dict, now: str, ga4: dict | None = N
         for key in ("screenPageViews", "activeUsers", "eventCount", "sessions", "keyEvents"):
             if key in t:
                 lines.append(f"- {key}: **{t[key]}**")
+        gh = ga4.get("github_totals", {})
+        if gh:
+            lines.append(
+                "- GitHub Pages のみ: pageviews **" + gh.get("screenPageViews", "-")
+                + "** / activeUsers **" + gh.get("activeUsers", "-") + "**"
+            )
+        hosts = ga4.get("host_totals", [])
+        if hosts:
+            lines += ["", "| hostName | pageviews | activeUsers |", "|---|---:|---:|"]
+            for h in hosts:
+                lines.append(
+                    f"| `{h.get('host', '')}` | {h.get('screenPageViews', '-')} | {h.get('activeUsers', '-')} |"
+                )
         pt = ga4.get("posts_totals", {})
         if pt:
             lines.append(
                 "- ブログ記事のみ (`/posts/`): pageviews **" + pt.get("screenPageViews", "-")
                 + "** / activeUsers **" + pt.get("activeUsers", "-") + "**"
             )
-        clicks = ga4.get("affiliate_clicks", [])
-        lines.append(f"- affiliate_click イベント: {sum(int(x.get('count', 0)) for x in clicks):,} 件")
+        events = {e.get("event"): int(e.get("count", 0)) for e in ga4.get("event_totals", [])}
+        if events:
+            watches = ("affiliate_click", "internal_link_click", "site_search",
+                       "article_progress", "article_read", "outbound_click")
+            lines += ["", "主要イベント件数（30日）: " + " / ".join(
+                f"{name} {events.get(name, 0):,}" for name in watches)]
+            if not events.get("affiliate_click") and int(pt.get("screenPageViews", 0) or 0) > 0:
+                lines.append("- ⚠️ `affiliate_click` が0件です。DebugViewでタグ発火を確認してください")
+        else:
+            clicks = ga4.get("affiliate_clicks", [])
+            lines.append(f"- affiliate_click イベント: {sum(int(x.get('count', 0)) for x in clicks):,} 件")
         pages = ga4.get("top_pages", [])[:10]
         if pages:
             lines += ["", "| pagePath | pageviews | activeUsers |", "|---|---:|---:|"]
@@ -131,18 +157,33 @@ def render(views: dict, prev: dict, amazon: dict, now: str, ga4: dict | None = N
                 lines.append(
                     f"| `{p.get('page', '')}` | {p.get('screenPageViews', '-')} | {p.get('activeUsers', '-')} |"
                 )
+        invalid = ga4.get("invalid_page_paths", [])
+        if invalid:
+            lines += ["", "- WARN: 不正なpagePathを除外しました: " + ", ".join(
+                f"`{x['page'][:60]}`" for x in invalid[:3])]
         if ga4.get("errors"):
             lines += ["", "- WARN: " + " / ".join(ga4["errors"][:3])]
     else:
         lines.append("- `scripts/p0-ga4.json` がありません（GA4 Data API が無効の可能性）")
 
+    freshness = data_freshness.check([
+        os.path.join(SCRIPTS, "p0-ga4.json"),
+        os.path.join(SCRIPTS, "p0-sc.csv"),
+        os.path.join(SCRIPTS, "p0-views.json"),
+        os.path.join(SCRIPTS, "p0-amazon.json"),
+    ], max_days=7)
+    lines += ["", "## データ鮮度（7日基準）", ""]
+    lines += data_freshness.markdown(freshness, max_days=7)
+
     lines += [
         "",
         "## P4 計測の確認チェック",
         "",
-        "- [ ] GA4 カスタム定義に `article_slug` / `link_source` / `asin` / `ascsubtag` を登録済みか",
+        "- [ ] GA4 カスタム定義（10個）が登録済みか: `article_slug` / `link_source` / `asin` / `ascsubtag` / `article_group` / `link_type` / `tracking_id` / `link_url` / `progress_percent` / `search_term`（`content_group` は予約語のため非使用）",
+        "- [ ] キーイベント `affiliate_click` / `article_read` が登録済みか",
         "- [ ] 「探索」で `affiliate_click` × `記事Slug` が見えているか",
         "- [ ] Amazonリンクの `ascsubtag=kingsworksub-jpg-<slug>` を1件確認したか",
+        "- [ ] 内部リンク・サイト内検索・読了イベントがリアルタイムで見えるか",
         "",
         "## 先週比で伸びた記事 Top10",
         "",
@@ -196,6 +237,7 @@ def render(views: dict, prev: dict, amazon: dict, now: str, ga4: dict | None = N
         "no_link_high_views": no_link,
         "amazon": amazon,
         "ga4": ga4 or {},
+        "data_freshness": freshness,
     }
     return "\n".join(lines), payload
 

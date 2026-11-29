@@ -20,6 +20,7 @@ defaults:
 env:
   GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
   GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+  SC_SITE_URLS: ${{ secrets.SC_SITE_URLS || 'sc-domain:kingsworksub-jpg.github.io,https://kingsworksub-jpg.github.io/' }}
   SC_SITE_URL: ${{ secrets.SC_SITE_URL || 'https://kingsworksub-jpg.github.io/' }}
   AMAZON_STORAGE_STATE_B64: ${{ secrets.AMAZON_STORAGE_STATE_B64 }}
   GOOGLE_INDEXING_CREDENTIALS_JSON: ${{ secrets.GOOGLE_INDEXING_CREDENTIALS_JSON }}
@@ -45,7 +46,7 @@ jobs:
         if: env.AMAZON_STORAGE_STATE_B64 != ''
         run: python -m playwright install --with-deps chromium
 
-      # 1. GA4カスタム定義4つを登録 + Search Console CSV を取得
+      # 1. GA4カスタム定義10個＋キーイベントを登録 + Search Console CSV を取得（複数プロパティから自動選択）
       - name: Google API (GA4 definitions + Search Console CSV)
         run: python scripts/google-automation.py
 
@@ -83,7 +84,9 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           for f in \
             scripts/p0-sc.csv \
+            scripts/p0-sc.meta.json \
             scripts/p0-sc-queries.csv \
+            scripts/p0-sc-queries.meta.json \
             scripts/p0-amazon.json \
             scripts/p0-ga4.json \
             scripts/p0-metrics.md scripts/p0-metrics.json \

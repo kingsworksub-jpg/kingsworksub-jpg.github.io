@@ -458,6 +458,44 @@ RELATIVE_METRICS: list[dict[str, Any]] = [
      "meaning": "非リンク投稿の平均いいねをリンク投稿の平均いいねで割った値"},
 ]
 
+# HTMLレポートでは「数値（前期比・中央値比・判定）」と「推移グラフ」を同じ指標カードに
+# まとめる。グループ順は RELATIVE_METRICS の並びを崩さない範囲で読みやすさを優先する。
+METRIC_GROUPS: list[tuple[str, list[str]]] = [
+    ("エンゲージメント率（表示あたり）", [
+        "like_rate_pct", "reply_rate_pct", "repost_rate_pct", "engagement_rate_pct",
+    ]),
+    ("リーチ効率（フォロワーあたり）", [
+        "views_per_follower", "likes_per_100_followers",
+    ]),
+    ("フォロワー構造", [
+        "followers_growth_pct", "follow_ratio_pct",
+    ]),
+    ("投稿品質 / リンク影響", [
+        "zero_engagement_ratio", "link_post_ratio",
+        "non_link_views_multiple", "non_link_likes_multiple",
+    ]),
+]
+
+# 判定色（改善=緑 / 悪化=橙 / 横ばい=青 / 参考値=紫）。グラフの線色にも使う。
+VERDICT_COLORS = {"改善": "#1a7f37", "悪化": "#b54708", "横ばい": "#1d9bf0", "参考値": "#6366f1"}
+
+# 各指標の目標値。higher=大きいほど良い / lower=小さいほど良い。
+# 値は「直近の観測レンジの外側」に置き、現在値のプロットを潰さず破線で比較する。
+METRIC_TARGETS: dict[str, dict[str, Any]] = {
+    "like_rate_pct": {"value": 3.0, "direction": "higher"},
+    "reply_rate_pct": {"value": 0.15, "direction": "higher"},
+    "repost_rate_pct": {"value": 0.2, "direction": "higher"},
+    "engagement_rate_pct": {"value": 3.2, "direction": "higher"},
+    "views_per_follower": {"value": 0.5, "direction": "higher"},
+    "likes_per_100_followers": {"value": 1.0, "direction": "higher"},
+    "followers_growth_pct": {"value": 0.5, "direction": "higher"},
+    "follow_ratio_pct": {"value": 30.0, "direction": "higher"},
+    "zero_engagement_ratio": {"value": 0.4, "direction": "lower"},
+    "link_post_ratio": {"value": 0.3, "direction": "lower"},
+    "non_link_views_multiple": {"value": 20.0, "direction": "lower"},
+    "non_link_likes_multiple": {"value": 30.0, "direction": "lower"},
+}
+
 # 推移グラフ・要約で使う相対指標のキー（履歴から計算できるもの）
 RELATIVE_SERIES_KEYS = [
     "like_rate_pct", "reply_rate_pct", "repost_rate_pct", "engagement_rate_pct",
@@ -1185,12 +1223,18 @@ def render_html_report(date: str, metrics: dict[str, Any], diagnosis: dict[str, 
         chg = "N/A" if s["change_pct"] is None else f"{s['change_pct']:+.1f}%"
         base = "N/A" if s["vs_baseline_pct"] is None else f"{s['vs_baseline_pct']:+.1f}%"
         verdict = s["verdict"]
+        target = METRIC_TARGETS.get(key)
+        target_text = (
+            "N/A" if not target else
+            f"{'↑' if target['direction'] == 'higher' else '↓'} {_fmt_metric(target['value'], s['unit'])}"
+        )
         rel_rows += (
             "<tr>"
             + _rcell("指標", s["label"])
             + _rcell("現在値", _fmt_metric(s["current"], s["unit"]))
             + _rcell("前期比", chg)
             + _rcell("中央値比", base)
+            + _rcell("目標", target_text)
             + _rcell("判定", verdict)
             + _rcell("内容", s["meaning"])
             + "</tr>"
@@ -1200,6 +1244,85 @@ def render_html_report(date: str, metrics: dict[str, Any], diagnosis: dict[str, 
         "数日分たまると前期比・中央値比もグラフに反映されます。</p>"
         if len(history) < 2 else ""
     )
+
+    # 数値とグラフを同じ指標カードに同居させる。各カードに 1 本のミニ推移グラフを
+    # 持たせ、旧来の「巨大な比較表 + 複数系列の合同グラフ」を廃止する。
+    # 目標値は現在値の縮尺を変えないため、破線は独立軸(y1)に描く。
+    # 現在値の軸は観測レンジにPaddingを付けただけのズームなので、目標が遠くても
+    # 現在値の起伏は潰れない。y1は「観測レンジ＋目標」の範囲にしてあるため、
+    # 破線は目標が現在値より上/下のどちらにあるかを直感的に示す。
+    def _chart_scale(values: list[Any], target: float | None) -> dict[str, Any]:
+        nums = [float(v) for v in values if _is_num(v)]
+        if nums:
+            lo, hi = min(nums), max(nums)
+        else:
+            lo = hi = target if target is not None else 0.0
+        span = hi - lo
+        pad = span * 0.15 if span > 0 else max(abs(lo) * 0.05, 0.01)
+        cfg: dict[str, Any] = {"min": round(lo - pad, 6), "max": round(hi + pad, 6)}
+        if target is None:
+            cfg.update({"target": None, "targetMin": None, "targetMax": None})
+        else:
+            combined_lo, combined_hi = min(lo, target), max(hi, target)
+            cspan = combined_hi - combined_lo
+            cpad = cspan * 0.08 if cspan > 0 else max(abs(combined_lo) * 0.05, 0.01)
+            cfg.update({
+                "target": target,
+                "targetMin": round(combined_lo - cpad, 6),
+                "targetMax": round(combined_hi + cpad, 6),
+            })
+        return cfg
+
+    metric_charts: dict[str, dict[str, Any]] = {}
+    metric_sections = ""
+    badge_classes = {"改善": "good", "悪化": "warn", "横ばい": "flat", "参考値": "ref"}
+    for group_title, keys in METRIC_GROUPS:
+        cards = ""
+        for key in keys:
+            s = rel_sum.get(key)
+            if not s:
+                continue
+            verdict = s["verdict"]
+            chg = "N/A" if s["change_pct"] is None else f"{s['change_pct']:+.1f}%"
+            base = "N/A" if s["vs_baseline_pct"] is None else f"{s['vs_baseline_pct']:+.1f}%"
+            target = METRIC_TARGETS.get(key)
+            target_value = float(target["value"]) if target else None
+            target_text = (
+                "N/A" if not target else
+                f"{'↑' if target['direction'] == 'higher' else '↓'} {_fmt_metric(target['value'], s['unit'])}"
+            )
+            canvas_id = "chart-" + key.replace("_", "-")
+            cards += (
+                "<div class='card metric-card'>"
+                "<div class='metric-head'>"
+                f"<h3>{html.escape(s['label'])}</h3>"
+                f"<span class='badge badge-{badge_classes.get(verdict, 'flat')}'>{html.escape(verdict)}</span>"
+                "</div>"
+                "<div class='metric-values'>"
+                f"<span><small>現在値</small><b>{html.escape(_fmt_metric(s['current'], s['unit']))}</b></span>"
+                f"<span><small>前期比</small><b>{html.escape(chg)}</b></span>"
+                f"<span><small>中央値比</small><b>{html.escape(base)}</b></span>"
+                f"<span><small>目標</small><b class='target'>{html.escape(target_text)}</b></span>"
+                "</div>"
+                f"<div class='chart-box mini'><canvas id='{canvas_id}'></canvas></div>"
+                f"<p class='muted'>{html.escape(s['meaning'])} / 観測 {s['observations']} 点 / 破線=目標（別軸）</p>"
+                "</div>"
+            )
+            metric_charts[key] = {
+                "label": s["label"],
+                "unit": s["unit"],
+                "color": VERDICT_COLORS.get(verdict, "#1d9bf0"),
+                "data": rel_series.get(key) or [],
+                "targetLabel": (
+                    f"目標 {_fmt_metric(target['value'], s['unit'])}" if target else ""
+                ),
+                **_chart_scale(rel_series.get(key) or [], target_value),
+            }
+        if cards:
+            metric_sections += (
+                f"<h3 class='group-title'>{html.escape(group_title)}</h3>"
+                f"<div class='grid metric-grid'>{cards}</div>"
+            )
 
     labels = [h.get("date") for h in history]
     followers = [((h.get("metrics") or {}).get("profile") or {}).get("followers") for h in history]
@@ -1328,7 +1451,8 @@ def render_html_report(date: str, metrics: dict[str, Any], diagnosis: dict[str, 
         )
 
     data_json = json.dumps({
-        "labels": labels, "followers": followers, "following": following, "ratios": ratios,
+        "labels": labels, "metrics": metric_charts,
+        "followers": followers, "following": following, "ratios": ratios,
         "avg_likes": avg_likes, "avg_replies": avg_replies, "avg_views": avg_views,
         "avg_reposts": [((h.get("metrics") or {}).get("averages") or {}).get("reposts") for h in history],
         "link_ratio": link_ratio, "zero_ratio": zero_ratio,
@@ -1365,6 +1489,24 @@ def render_html_report(date: str, metrics: dict[str, Any], diagnosis: dict[str, 
     /* min(100%, Npx) で、スマホの狭い画面では1列に崩れるようにする（従来の minmax(360px,1fr) が横スクロールの原因） */
     .kpis{{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));margin-bottom:14px}}
     .charts{{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));margin-bottom:14px}}
+    /* 指標ごとに「数値 + ミニ推移グラフ」を同じカードへまとめる */
+    .metric-grid{{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}}
+    .metric-card h3{{font-size:14px;margin:0}}
+    .metric-head{{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}}
+    .badge{{display:inline-block;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:700;white-space:nowrap}}
+    .badge-good{{background:#e8f5ec;color:#1a7f37}}
+    .badge-warn{{background:#fff1e5;color:#b54708}}
+    .badge-flat{{background:#eef6ff;color:#0b5cad}}
+    .badge-ref{{background:#eef0ff;color:#4f46b8}}
+    .metric-values{{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:10px}}
+    .metric-values span{{display:flex;flex-direction:column;min-width:74px}}
+    .metric-values small{{color:var(--muted);font-size:11px}}
+    .metric-values b{{font-size:16px}}
+    .metric-values b.target{{color:var(--muted);font-size:14px}}
+    .group-title{{font-size:14px;margin:18px 0 8px;color:var(--muted)}}
+    .chart-box.mini{{height:150px}}
+    details{{margin-top:12px}}
+    summary{{cursor:pointer;color:var(--muted);font-size:13px}}
     .two{{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));margin-bottom:14px}}
     .card{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 1px 2px rgba(0,0,0,.03);min-width:0;overflow-wrap:anywhere}}
     .kpi .label{{color:var(--muted);font-size:12px}} .kpi .value{{font-size:clamp(20px,5vw,28px);font-weight:700;margin-top:6px}} .kpi .delta{{font-size:12px;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}}
@@ -1411,22 +1553,22 @@ def render_html_report(date: str, metrics: dict[str, Any], diagnosis: dict[str, 
     </div>
 
     <div class="card" style="margin-bottom:14px"><h2>全パラメータの相対比較（客観判定）</h2>
-      <p class="muted">絶対値ではなく、表示あたり/フォロワーあたりの率と倍率で比較しています。判定は前期比±5%以上で改善/悪化、±5%未満は横ばい。中央値比は直近7観測の中央値との差。</p>
-      <div class="table-wrap"><table class="responsive">
-        <thead><tr><th>指標</th><th>現在値</th><th>前期比</th><th>中央値比</th><th>判定</th><th>内容</th></tr></thead>
-        <tbody>{rel_rows}</tbody>
-      </table></div>
+      <p class="muted">絶対値ではなく、表示あたり/フォロワーあたりの率と倍率で比較しています。判定は前期比±5%以上で改善/悪化、±5%未満は横ばい。中央値比は直近7観測の中央値との差。目標の↑/↓は望ましい方向、グラフの破線は別軸に置いた目標値です。下の指標カードに、同じ指標の数値と推移グラフを並べています。</p>
+      <details>
+        <summary>数値一覧（早見表）を開く</summary>
+        <div class="table-wrap"><table class="responsive">
+          <thead><tr><th>指標</th><th>現在値</th><th>前期比</th><th>中央値比</th><th>目標</th><th>判定</th><th>内容</th></tr></thead>
+          <tbody>{rel_rows}</tbody>
+        </table></div>
+      </details>
       {history_note}
     </div>
 
+    {metric_sections}
+
     <div class="grid charts">
-      <div class="card"><h2>いいね分析：件数といいね率</h2><div class="chart-box"><canvas id="c4"></canvas></div><p class="muted">棒=平均いいね件数（左軸）／線=いいね率（右軸）。表示数の桁に潰されないよう独立軸にしています。</p></div>
-      <div class="card"><h2>フォロワー/フォロー中 推移</h2><div class="chart-box"><canvas id="c1"></canvas></div></div>
-      <div class="card"><h2>相対エンゲージメント率の推移</h2><div class="chart-box"><canvas id="c5"></canvas></div><p class="muted">いいね率・返信率・リポスト率・合計（すべて表示あたり%）。</p></div>
-      <div class="card"><h2>平均リアクション数（いいね/返信/RP）</h2><div class="chart-box"><canvas id="c2"></canvas></div><p class="muted">表示数は桁が違うため、このグラフからは除外しています（別途 c4 の率で確認）。</p></div>
-      <div class="card"><h2>フォロワー増加率とフォロー比率</h2><div class="chart-box"><canvas id="c6"></canvas></div><p class="muted">増加率=前回観測比（%）。観測は日次とは限りません。</p></div>
-      <div class="card"><h2>投稿品質比率推移</h2><div class="chart-box"><canvas id="c3"></canvas></div></div>
-      <div class="card"><h2>リンク vs 非リンク（非リンクを1倍とした比較）</h2><div class="chart-box"><canvas id="c7"></canvas></div><p class="muted">2倍なら「非リンク投稿の方が2倍効いている」ことを意味します。サンプルが片方だけなら欠損になります。</p></div>
+      <div class="card"><h2>基礎データ（参考）：フォロワー/フォロー中 推移</h2><div class="chart-box"><canvas id="c1"></canvas></div></div>
+      <div class="card"><h2>基礎データ（参考）：平均リアクション数（いいね/返信/RP）</h2><div class="chart-box"><canvas id="c2"></canvas></div><p class="muted">表示数は桁が違うため、このグラフからは除外しています。表示あたりの率は各指標カードを参照。</p></div>
       <div class="card"><h2>最新運用シグナル（自動化の実績）</h2>
         <div class="table-wrap"><table class="responsive">
           <thead><tr><th>指標</th><th>値</th><th>内容 / 出典</th></tr></thead>
@@ -1484,29 +1626,37 @@ new Chart(document.getElementById('c2'), {{type:'line',data:{{labels:D.labels,da
   {{label:'Avg Replies',data:D.avg_replies,borderColor:'#14b8a6',tension:.2}},
   {{label:'Avg Reposts',data:D.avg_reposts,borderColor:'#8b5cf6',tension:.2}}
 ]}},options:{{...base,scales:{{y:{{beginAtZero:true}}}}}}}});
-new Chart(document.getElementById('c3'), {{type:'line',data:{{labels:D.labels,datasets:[
-  {{label:'Link Post Ratio',data:D.link_ratio,borderColor:'#8b5cf6',tension:.2}},
-  {{label:'Zero Engagement Ratio',data:D.zero_ratio,borderColor:'#f97316',tension:.2}}
-]}},options:{{...base,scales:{{y:{{beginAtZero:true,max:1}}}}}}}});
-// いいねを主役にしたグラフ。件数と率を別軸にして、表示数の桁に潰さない。
-new Chart(document.getElementById('c4'), {{type:'bar',data:{{labels:D.labels,datasets:[
-  {{type:'bar',label:'平均いいね（件）',data:D.avg_likes,backgroundColor:'rgba(239,68,68,.5)',borderColor:'#ef4444',yAxisID:'y',order:2}},
-  {{type:'line',label:'いいね率（%）',data:D.like_rate,borderColor:'#b91c1c',backgroundColor:'#b91c1c',tension:.2,yAxisID:'y1',order:1}}
-]}},options:{{...base,scales:{{y:{{beginAtZero:true,position:'left',title:{{display:true,text:'件'}}}},y1:{{beginAtZero:true,position:'right',grid:{{drawOnChartArea:false}},title:{{display:true,text:'%'}}}}}}}}}});
-new Chart(document.getElementById('c5'), {{type:'line',data:{{labels:D.labels,datasets:[
-  {{label:'いいね率',data:D.like_rate,borderColor:'#ef4444',tension:.2}},
-  {{label:'返信率',data:D.reply_rate,borderColor:'#14b8a6',tension:.2}},
-  {{label:'リポスト率',data:D.repost_rate,borderColor:'#8b5cf6',tension:.2}},
-  {{label:'エンゲージ率',data:D.engagement_rate,borderColor:'#1d9bf0',tension:.2,borderWidth:3}}
-]}},options:{{...base,scales:{{y:{{beginAtZero:true,title:{{display:true,text:'表示あたり %'}}}}}}}}}});
-new Chart(document.getElementById('c6'), {{type:'line',data:{{labels:D.labels,datasets:[
-  {{label:'フォロワー増加率',data:D.followers_growth,borderColor:'#1d9bf0',tension:.2}},
-  {{label:'フォロワー/フォロー比率',data:D.follow_ratio_pct,borderColor:'#10b981',tension:.2}}
-]}},options:{{...base,scales:{{y:{{beginAtZero:false,title:{{display:true,text:'%'}}}}}}}}}});
-new Chart(document.getElementById('c7'), {{type:'bar',data:{{labels:D.labels,datasets:[
-  {{label:'表示 非リンク/リンク',data:D.link_views_multiple,backgroundColor:'rgba(99,102,241,.55)',borderColor:'#6366f1'}},
-  {{label:'いいね 非リンク/リンク',data:D.link_likes_multiple,backgroundColor:'rgba(245,158,11,.55)',borderColor:'#f59e0b'}}
-]}},options:{{...base,scales:{{y:{{beginAtZero:true,title:{{display:true,text:'非リンク=1.0 とした倍率'}}}}}}}}}});
+// 指標カードごとに 1 系列のミニ推移グラフを描く。判定色で線を分け、欠測は繋がない。
+// 現在値は観測レンジに合わせた左軸、目標は別軸の破線。目標が遠くても現在値は潰れない。
+Object.keys(D.metrics).forEach(function(key) {{
+  var cfg = D.metrics[key];
+  var el = document.getElementById('chart-' + key.replace(/_/g, '-'));
+  if (!el) return;
+  var datasets = [{{
+    label: cfg.label, data: cfg.data, yAxisID: 'y', borderColor: cfg.color,
+    backgroundColor: cfg.color, pointBackgroundColor: cfg.color, tension: .2,
+    spanGaps: false, pointRadius: 2, pointHoverRadius: 4, fill: false
+  }}];
+  var scales = {{y: {{min: cfg.min, max: cfg.max,
+    ticks: {{callback: function(v) {{return v + cfg.unit;}}}}}}}};
+  if (cfg.target !== null) {{
+    datasets.push({{
+      label: cfg.targetLabel,
+      data: D.labels.map(function() {{ return cfg.target; }}),
+      yAxisID: 'y1', borderColor: '#64748b', borderDash: [6, 4], borderWidth: 1.5,
+      pointRadius: 0, pointHoverRadius: 0, fill: false, tension: 0
+    }});
+    scales.y1 = {{min: cfg.targetMin, max: cfg.targetMax, position: 'right',
+      display: false, grid: {{drawOnChartArea: false}}}};
+  }}
+  new Chart(el, {{type: 'line', data: {{labels: D.labels, datasets: datasets}},
+    options: {{...base,
+      plugins: {{legend: {{display: false}}, tooltip: {{callbacks: {{label: function(ctx) {{
+        if (ctx.dataset.yAxisID === 'y1') return cfg.targetLabel;
+        return cfg.label + ': ' + ctx.parsed.y + cfg.unit;
+      }}}}}}}},
+      scales: scales}}}});
+}});
 </script>
 </body>
 </html>"""

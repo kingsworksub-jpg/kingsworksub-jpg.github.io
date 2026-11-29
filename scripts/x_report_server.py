@@ -1,4 +1,4 @@
-"""X会計レポートを「Wi-FiのLAN IP」と「Tailscale IP」だけに公開するHTTPサーバー。
+"""X + 4ブログのタブ式レポートを「Wi-FiのLAN IP」と「Tailscale IP」だけに公開するHTTPサーバー。
 
 公開範囲（2026-11-23、ユーザー指示）:
 - バインドするのは PowerShell が選んだ LAN IPv4 と Tailscale IPv4 のみ。
@@ -22,7 +22,8 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
 PUBLISH_DIR = BASE / "data" / "x-report-web"
-SOURCE_HTML = BASE / "xaccounting-reports.html"
+SOURCE_HTML = BASE / "xaccounting-reports.html"  # X + 4ブログのタブ式ダッシュボード
+TABS_SOURCE = BASE / "tabs"
 CONSULTING_DIR = BASE / "data" / "x-consulting"
 CHART_CDN = "https://cdn.jsdelivr.net/npm/chart.js"
 CHART_LOCAL = "vendor/chart.umd.min.js"
@@ -34,11 +35,26 @@ def sync_publish_dir() -> None:
     (PUBLISH_DIR / "reports").mkdir(exist_ok=True)
     (PUBLISH_DIR / "vendor").mkdir(exist_ok=True)
 
+    local_chart = (PUBLISH_DIR / "vendor" / "chart.umd.min.js").is_file()
+
     if SOURCE_HTML.is_file():
         html = SOURCE_HTML.read_text(encoding="utf-8")
-        if (PUBLISH_DIR / "vendor" / "chart.umd.min.js").is_file():
+        if local_chart:
             html = html.replace(CHART_CDN, CHART_LOCAL)
         (PUBLISH_DIR / "index.html").write_text(html, encoding="utf-8")
+        (PUBLISH_DIR / "xaccounting-reports.html").write_text(html, encoding="utf-8")
+
+    # 各タブ（X + GitHub / Hatena / Ameba / note）を同じ公開ディレクトリにコピーする。
+    tabs_dst = PUBLISH_DIR / "tabs"
+    tabs_dst.mkdir(exist_ok=True)
+    if TABS_SOURCE.is_dir():
+        for src in TABS_SOURCE.glob("*.html"):
+            dst = tabs_dst / src.name
+            html = src.read_text(encoding="utf-8")
+            if local_chart:
+                html = html.replace(CHART_CDN, "../" + CHART_LOCAL)
+            if not dst.exists() or dst.read_text(encoding="utf-8") != html:
+                dst.write_text(html, encoding="utf-8")
 
     src_reports = CONSULTING_DIR / "reports"
     if src_reports.is_dir():

@@ -322,11 +322,13 @@ def build_prompt(action: dict[str, Any], link_policy: str, link_pct: int, retry_
         "- ハッシュタグ禁止。絵文字は0〜1個。\n"
         "- 元ネタの言い回しをそのまま引用しない。\n"
         "- 宣伝臭を抑え、話題そのものを具体的に伝える。\n"
+        "- 冒頭は話題そのものの具体的な問いかけか、意外性のある事実から始める（運用や改善の話は絶対に書かない）。\n"
         "- リンクは、この話題と関連し、読者の理解に役立つと判断したときだけ needed=true。\n"
         "- kind=youtube のときは query にYouTube検索語を入れる。kind=blog のときは query に記事タイトルの手がかりを入れる。\n"
         "- link_policy が native_then_first_reply のとき、本文にURLを入れない（URLは最初の返信）。\n"
         "- link_policy が inline のときは placement=inline にし、本文にURLを1つだけ入れてよい。\n"
         "- placement=none のとき reply_text は空文字。\n"
+        "- reply_text は話題の補足を短く添えるだけにし、宣伝や誘導の言い回しは使わない。\n"
         + (f"\n[再生成指示] 前回の出力は禁止トピックに該当しました。連絡/運用/実験の話をやめ、"
            f"focus_article の話題だけを一般読者向けに書き直してください。\n" if retry_note else "")
         + "\n入力:\n```json\n" + json.dumps(ctx, ensure_ascii=False, indent=2) + "\n```\n"
