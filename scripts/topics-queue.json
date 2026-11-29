@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:30:45+09:00",
+ "updated": "2026-11-29T23:00:19+09:00",
  "items": [
   {
    "category": "gear",
@@ -15901,9 +15901,18 @@
     "total": 84
    },
    "id": "2026w48-009",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-11-29T23:00:19+09:00",
+   "channel": "github",
+   "platforms": [
+    "github"
+   ],
+   "canonical_platform": "github",
+   "content_dir": "tech",
+   "slot_time": "23:00",
+   "slot_label": "就寝前: 検証メモ/個人備忘録(隔日)"
   },
   {
    "category": "whisky",
