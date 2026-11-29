@@ -1,18 +1,73 @@
 {{- if hugo.IsProduction }}
+{{- /* content_group はGA4予約語。カスタムディメンション側は article_group を使う。 */ -}}
+{{- $group := "site" -}}
+{{- if .IsPage -}}
+  {{- $group = printf "page:%s" .Type -}}
+  {{- if eq .Type "posts" -}}
+    {{- $cat := "uncategorized" -}}
+    {{- $cats := .Params.categories -}}
+    {{- if and $cats (reflect.IsSlice $cats) -}}
+      {{- $cat = index $cats 0 -}}
+    {{- else if $cats -}}
+      {{- $cat = $cats -}}
+    {{- end -}}
+    {{- $name := "" -}}
+    {{- with .File }}{{ $name = .ContentBaseName }}{{ end -}}
+    {{- $kind := "article" -}}
+    {{- if findRE `(?i)choice|compare` $name }}{{ $kind = "compare" }}{{ end -}}
+    {{- if findRE `(?i)deep-dive` $name }}{{ $kind = "deep_dive" }}{{ end -}}
+    {{- $group = printf "posts:%s:%s" $cat $kind -}}
+  {{- end -}}
+{{- end -}}
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZL0DCF6JXB"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-ZL0DCF6JXB');
+gtag('config', 'G-ZL0DCF6JXB', { content_group: {{ $group | jsonify | safeJS }} });
 
-/* P4: 記事別アフィリエイト計測。リンク先URLに ascsubtag を付け、
-   GA4 へ affiliate_click イベントを送る（既存リンク・本文は変更しない）。 */
+/* 記事別アフィリエイト計測 + 回遊/検索/読了の計測。
+   既存リンク・本文は変更しない（head の1ファイルだけで完結する）。 */
 (function () {
+  'use strict';
+
+  var GROUP = {{ $group | jsonify | safeJS }};
+  var seenProgress = {};
+  var progressQueued = false;
+
   function articleSlug() {
-    var m = location.pathname.match(/\/posts\/([^\/]+)\//);
-    return m ? m[1] : '';
+    var m = location.pathname.match(/\/posts\/([^\/?#]+)\/?/);
+    return m ? decodeURIComponent(m[1]) : '';
   }
+
+  function send(name, params) {
+    if (typeof gtag !== 'function') return;
+    var payload = {
+      article_slug: articleSlug(),
+      article_group: GROUP,
+      page_path: location.pathname
+    };
+    for (var k in params) {
+      if (Object.prototype.hasOwnProperty.call(params, k)) payload[k] = params[k];
+    }
+    gtag('event', name, payload);
+  }
+
+  function linkSource(a) {
+    if (a.closest && a.closest('#searchResults')) return 'search_result';
+    var box = a.closest ? a.closest('.cvr-cta-block, .cvr-text-link, figure, table, .post-nav, .related-posts, nav') : null;
+    if (!box) return 'other';
+    if (box.classList && box.classList.contains('cvr-cta-block')) return 'cta_intro';
+    if (box.classList && box.classList.contains('cvr-text-link')) return 'cvr_text_link';
+    if (box.classList && box.classList.contains('post-nav')) return 'post_nav';
+    if (box.classList && box.classList.contains('related-posts')) return 'related_posts';
+    if (box.tagName === 'FIGURE') return 'figure';
+    if (box.tagName === 'TABLE') return 'summary_table';
+    if (box.tagName === 'NAV') return 'nav';
+    return 'other';
+  }
+
+  /* Amazon リンクに ascsubtag を付与（記事ページのみ）。 */
   function addAscsubtag() {
     var slug = articleSlug();
     if (!slug) return;
@@ -31,38 +86,105 @@ gtag('config', 'G-ZL0DCF6JXB');
       } catch (e) { /* 不正URLはそのまま */ }
     }
   }
-  function linkSource(a) {
-    var box = a.closest ? a.closest('.cvr-cta-block, .cvr-text-link, figure, table') : null;
-    if (!box) return 'other';
-    if (box.classList && box.classList.contains('cvr-cta-block')) return 'cta_intro';
-    if (box.classList && box.classList.contains('cvr-text-link')) return 'cvr_text_link';
-    if (box.tagName === 'FIGURE') return 'figure';
-    if (box.tagName === 'TABLE') return 'summary_table';
-    return 'other';
-  }
-  document.addEventListener('DOMContentLoaded', function () {
-    addAscsubtag();
-    document.addEventListener('click', function (e) {
-      var a = e.target && e.target.closest ? e.target.closest('a[href*="amazon.co.jp"]') : null;
-      if (!a) return;
-      var href = a.href || '';
+
+  /* リンククリック: Amazon / 内部 / 外部を1つのハンドラで振り分ける。 */
+  function onClick(e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.href || '';
+    if (!href) return;
+    var u;
+    try { u = new URL(href, location.href); } catch (err) { return; }
+
+    if (u.hostname.indexOf('amazon.co.jp') !== -1) {
       var asin = (href.match(/amazon\.co\.jp\/(?:dp|gp\/product)\/([A-Z0-9]{10})/) || [])[1] || '';
       var tag = (href.match(/[?&]tag=([^&]+)/) || [])[1] || '';
       var sub = (href.match(/[?&]ascsubtag=([^&]+)/) || [])[1] || '';
-      if (typeof gtag === 'function') {
-        gtag('event', 'affiliate_click', {
-          article_slug: articleSlug(),
-          link_source: linkSource(a),
-          link_type: asin ? 'product' : 'search',
-          asin: asin,
-          tracking_id: tag,
-          ascsubtag: sub,
-          link_url: href.slice(0, 500),
-          page_path: location.pathname,
-          transport_type: 'beacon'
+      send('affiliate_click', {
+        link_source: linkSource(a),
+        link_type: asin ? 'product' : 'search',
+        asin: asin,
+        tracking_id: tag,
+        ascsubtag: sub,
+        link_url: href.slice(0, 500)
+      });
+      return;
+    }
+
+    if (u.hostname === location.hostname) {
+      if (u.pathname === location.pathname && u.hash) return;
+      send('internal_link_click', {
+        destination: u.pathname + u.search,
+        link_text: (a.textContent || '').trim().slice(0, 120),
+        link_source: linkSource(a)
+      });
+      return;
+    }
+
+    send('outbound_click', {
+      link_url: href.slice(0, 500),
+      link_host: u.hostname,
+      link_source: linkSource(a)
+    });
+  }
+
+  /* PaperMod の検索はクライアント側(Fuse)で URL クエリを付けないため、
+     拡張計測では検索語が取れない。独自イベントで送る。 */
+  var lastTerm = '';
+  var searchTimer = null;
+  function trackSearch(raw) {
+    var term = (raw || '').trim().slice(0, 120);
+    if (term.length < 2 || term === lastTerm) return;
+    lastTerm = term;
+    send('site_search', {
+      search_term: term,
+      result_count: document.querySelectorAll('#searchResults li').length,
+      search_location: location.pathname
+    });
+  }
+  function onSearchInput(e) {
+    if (!e.target || e.target.id !== 'searchInput') return;
+    window.clearTimeout(searchTimer);
+    var term = e.target.value;
+    if (!term || term.trim().length < 2) { lastTerm = ''; return; }
+    searchTimer = window.setTimeout(function () { trackSearch(term); }, 600);
+  }
+  function onSearchEnter(e) {
+    if (e.key !== 'Enter' || !e.target || e.target.id !== 'searchInput') return;
+    window.clearTimeout(searchTimer);
+    trackSearch(e.target.value);
+  }
+
+  /* 読了率: 25/50/75/90/100% を1回ずつ送り、90%で article_read(キーイベント)。 */
+  function trackProgress() {
+    var doc = document.documentElement;
+    var range = Math.max(0, doc.scrollHeight - window.innerHeight);
+    if (range < 200) return;
+    var percent = Math.min(100, Math.round((window.scrollY / range) * 100));
+    [25, 50, 75, 90, 100].forEach(function (threshold) {
+      if (percent < threshold || seenProgress[threshold]) return;
+      seenProgress[threshold] = true;
+      send('article_progress', { progress_percent: threshold });
+      if (threshold === 90) send('article_read', { progress_percent: threshold });
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    addAscsubtag();
+    document.addEventListener('click', onClick, true);
+    document.addEventListener('input', onSearchInput, true);
+    document.addEventListener('keydown', onSearchEnter, true);
+    if (articleSlug()) {
+      window.addEventListener('scroll', function () {
+        if (progressQueued) return;
+        progressQueued = true;
+        window.requestAnimationFrame(function () {
+          progressQueued = false;
+          trackProgress();
         });
-      }
-    }, true);
+      }, { passive: true });
+      window.addEventListener('load', trackProgress);
+    }
   });
 })();
 </script>
