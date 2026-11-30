@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-11-30T11:24:37+09:00",
+  "site": "https://kingsworksub-jpg.github.io/",
+  "probes": [
+    {
+      "site": "sc-domain:kingsworksub-jpg.github.io",
+      "error": "<HttpError 403 when requesting https://searchconsole.googleapis.com/webmasters/v3/sites/sc-domain%3Akingsworksub-jpg.github.io/searchAnalytics/query?alt=json re"
+    },
+    {
+      "site": "https://kingsworksub-jpg.github.io/",
+      "rows": 29,
+      "impressions": 609
+    }
+  ],
+  "rows": 29,
+  "impressions": 609,
+  "date_range": "2026-10-30 〜 2026-11-28"
+}
