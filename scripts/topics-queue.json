@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:30:20+09:00",
+ "updated": "2026-12-01T07:30:44+09:00",
  "items": [
   {
    "category": "gear",
@@ -18854,9 +18854,9 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w48-061",
-   "status": "in_progress",
+   "status": "rejected",
    "created": "2026-11-29",
-   "retry": 1,
+   "retry": 2,
    "claimed_at": "2026-12-01T07:30:20+09:00",
    "channel": "github",
    "platforms": [
