@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:00:11+09:00",
+ "updated": "2026-11-30T22:00:23+09:00",
  "queue": {
   "published": 222,
   "rejected": 37,
@@ -12,21 +12,24 @@
  "pending_requests": 0,
  "last_result": "published lmms-first-song-guide-2026",
  "consecutive_failures": 0,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "ppp-reconcile",
   "label": "プラットフォーム同期",
-  "since": "2026-11-30T22:00:11+09:00",
-  "engine": "none"
- },
- "last_run": {
-  "job": "x-reply",
-  "label": "X返信",
   "state": "finished",
-  "at": "2026-11-30T22:00:07+09:00",
-  "engine": "gemini",
-  "detail": "[i] 本日の自動返信上限(2件)に達しました。"
+  "at": "2026-11-30T22:00:23+09:00",
+  "engine": "none",
+  "detail": "{'slugs': 0, 'added': 0, 'removed': 0, 'errors': 0, 'flagged': 0}"
  },
  "recent_runs": [
+  {
+   "job": "ppp-reconcile",
+   "label": "プラットフォーム同期",
+   "state": "finished",
+   "at": "2026-11-30T22:00:23+09:00",
+   "engine": "none",
+   "detail": "{'slugs': 0, 'added': 0, 'removed': 0, 'errors': 0, 'flagged': 0}"
+  },
   {
    "job": "x-reply",
    "label": "X返信",
@@ -98,14 +101,6 @@
    "at": "2026-11-30T20:04:09+09:00",
    "engine": "none",
    "detail": "{'slugs': 0, 'added': 0, 'removed': 0, 'errors': 0, 'flagged': 0}"
-  },
-  {
-   "job": "blog-post",
-   "label": "投稿",
-   "state": "finished",
-   "at": "2026-11-30T20:03:53+09:00",
-   "engine": "gemini",
-   "detail": "stage1 google/gemini-3.5-flash#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=failed: exit code 1 | stage3 opencode/deepseek-v4.1-flash-free=finished: 補足: `git pull --rebase` は未コミットのローカル変更（`scripts/x-high-reach-comment.py` など 2026-11-30 の高リーチコメント機能一式）で拒否されましたが、`main` と `origin/main` "
   }
  ],
  "engine_post": "gemini",
