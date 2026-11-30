@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:30:49+09:00",
+ "updated": "2026-11-30T20:00:29+09:00",
  "items": [
   {
    "category": "gear",
@@ -18370,9 +18370,18 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w48-053",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-29",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-11-30T20:00:29+09:00",
+   "channel": "ameba",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "content_dir": "culture",
+   "slot_time": "20:00",
+   "slot_label": "夜: ファッション/飲料"
   },
   {
    "category": "sakeware",
