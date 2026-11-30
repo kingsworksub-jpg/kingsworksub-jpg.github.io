@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:14:45+09:00",
+ "updated": "2026-12-01T04:07:03+09:00",
  "items": [
   {
    "category": "gear",
@@ -19034,6 +19034,285 @@
    "id": "2026w48-064",
    "status": "approved",
    "created": "2026-11-29",
+   "retry": 0
+  },
+  {
+   "category": "music",
+   "new_category": null,
+   "theme": "ヴィブラフォンがジャズの主役になるまで、ミルト・ジャクソンとボビー・ハッチャーソンの4本マレット",
+   "angle": "1940年代にミルト・ジャクソンがモダン・ジャズ・カルテットで地位を固め、1960年代にボビー・ハッチャーソンが4本マレットで和声を弾いた流れを、金属板と共鳴管が音を作る仕組みから辿る。楽器からジャズに入りたい人向け。",
+   "article_type": "theme",
+   "keywords": [
+    "ヴィブラフォン ジャズ",
+    "ミルト・ジャクソン",
+    "ボビー・ハッチャーソン",
+    "4本マレット"
+   ],
+   "subjects": [
+    {
+     "name": "Milt Jackson",
+     "status": "reference",
+     "amazon_asin": null
+    },
+    {
+     "name": "Bobby Hutcherson",
+     "status": "reference",
+     "amazon_asin": null
+    },
+    {
+     "name": "モダン・ジャズ・カルテット",
+     "status": "reference",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://www.arts.gov/honors/jazz/bobby-hutcherson",
+    "https://syncopatedtimes.com/classic-bobby-hutcherson-blue-note-sessions-1963-1970/",
+    "https://www.jazzempowers.org/bobby-hutcherson",
+    "https://www.britannica.com/art/vibraphone"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Bobby_Hutcherson.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bobby_Hutcherson.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "Brianmcmillen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Vibraphone_%282948788482%29.jpg/960px-Vibraphone_%282948788482%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Vibraphone_(2948788482).jpg",
+     "license": "CC BY 2.0",
+     "author": "Kuba Bożanowski"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Vibes-mallets.jpg/960px-Vibes-mallets.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Vibes-mallets.jpg",
+     "license": "Public domain",
+     "author": "Tpvibes"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Milt-jackson-seattle.jpg/960px-Milt-jackson-seattle.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Milt-jackson-seattle.jpg",
+     "license": "CC BY-SA 2.5",
+     "author": "Steven M. O'Kelly"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 21,
+    "verifiable": 19,
+    "images": 16,
+    "season": 10,
+    "demand": 7,
+    "amazon": 5,
+    "total": 78
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w49-001",
+   "status": "approved",
+   "created": "2026-12-01",
+   "retry": 0
+  },
+  {
+   "category": "film",
+   "new_category": null,
+   "theme": "『タクシードライバー』50年、バーナード・ハーマンが最後に書いたクリスマス・イブのスコア",
+   "angle": "1975年12月の録音を終えた数時間後にハーマンが亡くなった最後の仕事を、ジャズ・サックスと不協和音の使い方から読み解く。1976年の公開から50年目の2026年に、映画音楽の歴史として聴き直す。",
+   "article_type": "deep-dive",
+   "keywords": [
+    "タクシードライバー 50年",
+    "バーナード・ハーマン",
+    "映画音楽 ジャズ",
+    "1976年 映画"
+   ],
+   "subjects": [
+    {
+     "name": "Taxi Driver (1976)",
+     "status": "current",
+     "amazon_asin": null
+    },
+    {
+     "name": "Bernard Herrmann",
+     "status": "reference",
+     "amazon_asin": null
+    },
+    {
+     "name": "Martin Scorsese",
+     "status": "reference",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://faroutmagazine.co.uk/the-taxi-driver-soundtrack-at-50-bernard-herrmanns-unlikely-curtain-call/",
+    "https://www.bbc.co.uk/sounds/play/m002qqp4",
+    "https://filmuforia.com/taxi-driver-1976-50th-anniversary/",
+    "https://bernardherrmann.org/music/taxi-driver"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bernard-Herrmann.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bernard-Herrmann.jpg",
+     "license": "Public domain",
+     "author": "Unknown photographer"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/1976_Checker_A-11_Taxi_at_2015_Macungie_show_1of4.jpg/960px-1976_Checker_A-11_Taxi_at_2015_Macungie_show_1of4.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:1976_Checker_A-11_Taxi_at_2015_Macungie_show_1of4.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "CZmarlin / Christopher Ziemnowicz"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Alfred_Hitchcock_The_Man_Who_Know_Too_Much_1956_trailer.png/960px-Alfred_Hitchcock_The_Man_Who_Know_Too_Much_1956_trailer.png",
+     "page": "https://commons.wikimedia.org/wiki/File:Alfred_Hitchcock_The_Man_Who_Know_Too_Much_1956_trailer.png",
+     "license": "Public domain",
+     "author": "Trailer screenshot"
+    }
+   ],
+   "season": "12月（50周年・クリスマス・イブ）",
+   "score": {
+    "novelty": 23,
+    "verifiable": 20,
+    "images": 15,
+    "season": 13,
+    "demand": 8,
+    "amazon": 8,
+    "total": 87
+   },
+   "source_of_idea": "search",
+   "id": "2026w49-002",
+   "status": "approved",
+   "created": "2026-12-01",
+   "retry": 0
+  },
+  {
+   "category": "gear",
+   "new_category": null,
+   "theme": "Arturia KeyLab Essential mk3、49鍵と61鍵の違いを寸法と画面で見る",
+   "angle": "2023年に出た第3世代を、机に置ける49鍵と61鍵の寸法差、2.5インチ液晶と9本のフェーダー、Analog Lab Vとの連携で整理する。新しいMIDIキーボードを1台に絞りたい人向け。",
+   "article_type": "deep-dive",
+   "keywords": [
+    "KeyLab Essential mk3",
+    "MIDIキーボード 49鍵 61鍵",
+    "Arturia コントローラー",
+    "DTM 機材"
+   ],
+   "subjects": [
+    {
+     "name": "Arturia KeyLab Essential 49 mk3",
+     "status": "current",
+     "amazon_asin": "B0C325NVBQ"
+    },
+    {
+     "name": "Arturia KeyLab Essential 61 mk3",
+     "status": "current",
+     "amazon_asin": "B0C4G6PCQ1"
+    }
+   ],
+   "sources": [
+    "https://www.arturia.com/products/hybrid-synths/keylab-essential-mk3/overview",
+    "https://www.soundonsound.com/reviews/arturia-keylab-essential-mk3",
+    "https://www.bhphotovideo.com/explora/pro-audio/hands-on-review/hands-on-review-keylab-essential-mk3-universal-controller",
+    "https://www.amazon.com/Arturia-KeyLab-Essential-mk3-Controller/dp/B0C325NVBQ"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Arturia_KeyLab_49_-_2014_NAMM_Show_%28by_Matt_Vanacoro%29.jpg/960px-Arturia_KeyLab_49_-_2014_NAMM_Show_%28by_Matt_Vanacoro%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Arturia_KeyLab_49_-_2014_NAMM_Show_(by_Matt_Vanacoro).jpg",
+     "license": "CC BY 2.0",
+     "author": "Matt Vanacoro"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Keyboards_and_computer.jpg/960px-Keyboards_and_computer.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Keyboards_and_computer.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Mitchschneider88"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ujiie_Katsunori_demonstrating_on_Arturia_booth_0_-_2015_NAMM_Show.jpg/960px-Ujiie_Katsunori_demonstrating_on_Arturia_booth_0_-_2015_NAMM_Show.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ujiie_Katsunori_demonstrating_on_Arturia_booth_0_-_2015_NAMM_Show.jpg",
+     "license": "CC BY 2.0",
+     "author": "Pete Brown"
+    }
+   ],
+   "season": "冬（年末セール・来年の制作環境）",
+   "score": {
+    "novelty": 19,
+    "verifiable": 20,
+    "images": 14,
+    "season": 12,
+    "demand": 9,
+    "amazon": 10,
+    "total": 84
+   },
+   "source_of_idea": "gap",
+   "id": "2026w49-003",
+   "status": "approved",
+   "created": "2026-12-01",
+   "retry": 0
+  },
+  {
+   "category": "learning",
+   "new_category": null,
+   "theme": "DTMを1年で一周する年間プラン、12か月を4クールに分ける",
+   "angle": "機材を揃える月、音とコードを覚える月、1曲を仕上げる月、配信して振り返る月に分け、無料のAbleton Learning MusicとBerklee Onlineの講座をどこで使うかを示す。1月から始めたい人向け。",
+   "article_type": "guide",
+   "keywords": [
+    "DTM 独学 年間計画",
+    "DTM 初心者 スケジュール",
+    "Ableton Learning Music",
+    "音楽制作 学習"
+   ],
+   "subjects": [
+    {
+     "name": "Ableton Learning Music",
+     "status": "current",
+     "amazon_asin": null
+    },
+    {
+     "name": "Berklee Online",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://learningmusic.ableton.com/",
+    "https://online.berklee.edu/music-production",
+    "https://online.berklee.edu/courses/ableton-live-fundamentals"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Digital_audio_workstation_classroom.webp/960px-Digital_audio_workstation_classroom.webp",
+     "page": "https://commons.wikimedia.org/wiki/File:Digital_audio_workstation_classroom.webp",
+     "license": "CC0",
+     "author": "Wikideas1"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Clapton_Bedroom_Studio_Mark_I_%28by_Gerald_Moore%2C_3975519483%29.jpg/960px-Clapton_Bedroom_Studio_Mark_I_%28by_Gerald_Moore%2C_3975519483%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Clapton_Bedroom_Studio_Mark_I_(by_Gerald_Moore,_3975519483).jpg",
+     "license": "CC BY 2.0",
+     "author": "Gerald Moore"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Dai_Stanton%27s_home_studio.jpg/960px-Dai_Stanton%27s_home_studio.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dai_Stanton%27s_home_studio.jpg",
+     "license": "CC BY-SA 2.0",
+     "author": "Dai Stanton"
+    }
+   ],
+   "season": "1月（新年の学習計画）",
+   "score": {
+    "novelty": 18,
+    "verifiable": 18,
+    "images": 14,
+    "season": 15,
+    "demand": 9,
+    "amazon": 3,
+    "total": 77
+   },
+   "source_of_idea": "calendar",
+   "id": "2026w49-004",
+   "status": "approved",
+   "created": "2026-12-01",
    "retry": 0
   }
  ]
