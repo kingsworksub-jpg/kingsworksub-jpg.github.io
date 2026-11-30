@@ -4633,6 +4633,15 @@
    "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-11-30T20:02:44+09:00"
+  },
+  {
+   "id": "2026w48-057",
+   "category": "music",
+   "theme": "Sunoの集団訴訟に著名アーティストが加わった意味",
+   "status": "failed",
+   "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-11-30T21:33:06+09:00"
   }
  ]
 }
