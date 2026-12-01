@@ -821,6 +821,7 @@ LINK_LINE_RE = re.compile(r"^(Amazonで見る): (https://www\.amazon\.co\.jp/\S+
 # 「ラベル: URL」行と、手書きドラフトの [ラベル](URL) 行を HTML リンクとして貼る。
 LABEL_URL_RE = re.compile(r"^(.{1,120}?): (https?://\S+)$")
 MD_LINK_RE = re.compile(r"^\[([^\]]+)\]\((https?://\S+)\)$")
+INLINE_LINK_RE = re.compile(r"\[([^\]\n]+)\]\((https?://[^)\s]+)\)")
 # 冒頭の「オリジナル記事」と末尾の「元記事（ブログ）」。ラベルは文字で、URL はリンクで貼る
 ORIGINAL_LINE_RE = re.compile(
     r"^(オリジナル記事|元記事（ブログ）)[:：]\s*(https://kingsworksub-jpg\.github\.io/\S+)$")
@@ -897,7 +898,34 @@ def type_text(page, text, fast=False, delay=8):
     page.wait_for_timeout(120)
 
 
-def type_markdown_line(page, text, fast=False):
+def type_plain_text(page, text, fast=False):
+    """太字などのマークダウン記号を note が解釈できる形で入力する。"""
+    t = convert_italics(text)
+    if t.startswith("**") or "__" in t:
+        page.keyboard.type(t, delay=8)  # 変換記号は実キー入力が必要
+    elif fast:
+        page.keyboard.insert_text(t)
+    else:
+        page.keyboard.type(t, delay=8)
+
+
+def type_text_with_links(page, text, fast=False):
+    """文中の Markdown リンクを、ラベルを保ったまま実リンクとして貼る。"""
+    pos = 0
+    for m in INLINE_LINK_RE.finditer(text):
+        before = text[pos:m.start()]
+        if before:
+            type_plain_text(page, before, fast)
+        label, url = m.group(1), m.group(2)
+        if not paste_link(page, label, url):
+            type_plain_text(page, label, fast)
+        pos = m.end()
+    rest = text[pos:]
+    if rest:
+        type_plain_text(page, rest, fast)
+
+
+def type_markdown_line(page, text, fast=False, skip_marker=False):
     """マークダウン行を入力する。
 
     note が理解する記法（2026-09-28 実測）:
@@ -919,6 +947,17 @@ def type_markdown_line(page, text, fast=False):
     if LIST_RE.match(s):
         m2 = re.match(r"^(\s*)([-*+]|\d+\.)\s+(.*)$", s)
         indent, marker, rest = m2.group(1), m2.group(2), m2.group(3)
+        # Enter で作られた空の <li> にはすでに記号があるため、記号を打たない
+        # （打つと "- " が本文に残る。2026-12-02 実測）。
+        if skip_marker:
+            lm = MD_LINK_RE.match(rest) or LABEL_URL_RE.match(rest)
+            if lm:
+                paste_link(page, lm.group(1), lm.group(2))
+            elif INLINE_LINK_RE.search(rest):
+                type_text_with_links(page, rest, fast)
+            else:
+                type_plain_text(page, rest, fast)
+            return
         # 箇条書きの中のリンクも実リンクとして貼る（単に type すると文字列のままになる）
         lm = MD_LINK_RE.match(rest) or LABEL_URL_RE.match(rest)
         if lm:
@@ -932,7 +971,10 @@ def type_markdown_line(page, text, fast=False):
                 page.wait_for_timeout(150)
         page.keyboard.type(marker + " ", delay=90)
         page.wait_for_timeout(600)
-        page.keyboard.type(convert_italics(rest), delay=8)
+        if INLINE_LINK_RE.search(rest):
+            type_text_with_links(page, rest, fast)
+        else:
+            type_plain_text(page, rest, fast)
         return
 
     m = ORIGINAL_LINE_RE.match(s)
@@ -951,13 +993,10 @@ def type_markdown_line(page, text, fast=False):
     if m and paste_link(page, m.group(1), m.group(2)):
         return
 
-    t = convert_italics(s)
-    if t.startswith("**") or "__" in t:
-        page.keyboard.type(t, delay=8)  # 変換記号は実キー入力が必要
-    elif fast:
-        page.keyboard.insert_text(t)
-    else:
-        page.keyboard.type(t, delay=8)
+    if INLINE_LINK_RE.search(s):
+        type_text_with_links(page, s, fast)
+        return
+    type_plain_text(page, s, fast)
 
 
 def type_block(page, text, fast=False, enter=True):
@@ -1024,6 +1063,7 @@ def fill_body(page, body, tags, use_images, fast, img_scale=0):
         prev_line = ""
         for j, line in enumerate(lines):
             is_item = bool(LIST_RE.match(line.strip()))
+            continuing_item = False
 
             if j == 0:
                 if not at_line_start:
@@ -1031,6 +1071,7 @@ def fill_body(page, body, tags, use_images, fast, img_scale=0):
             elif prev_item and is_item:
                 page.keyboard.press("Enter")      # リストは Enter 1回で次の <li>
                 page.wait_for_timeout(250)
+                continuing_item = True
             else:
                 new_paragraph(page, 2)
 
@@ -1040,7 +1081,7 @@ def fill_body(page, body, tags, use_images, fast, img_scale=0):
                 page.keyboard.press("Backspace")
                 page.wait_for_timeout(250)
 
-            type_markdown_line(page, line, fast)
+            type_markdown_line(page, line, fast, skip_marker=continuing_item)
             prev_item = is_item
             prev_line = line
             at_line_start = False

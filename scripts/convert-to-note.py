@@ -79,11 +79,15 @@ def convert_figures(body):
             src = SITE + src
         caption = re.sub(r"\s+", " ", caption).strip()
         credit = re.sub(r"\s+", " ", credit).strip()
+        # note は斜体（*...*）を解釈せず、post-to-note.py が太字へ変換した際に
+        # 記号が本文へ残ることがある。キャプションは装飾なしの通常段落にする。
+        if caption and credit:
+            caption = "%s（出典: %s）" % (caption, credit)
+        elif credit:
+            caption = "（出典: %s）" % credit
         out = "![%s](%s)\n" % (alt, src)
         if caption:
-            out += "\n*%s*\n" % caption
-        if credit:
-            out += "\n（出典: %s）\n" % credit
+            out += "\n%s\n" % caption
         if href and "amazon." in href:
             out += "\nAmazonで見る: %s\n" % href
         return out
@@ -134,10 +138,14 @@ def convert_links(body):
             r'<img\s+src="([^"]+)"[^>]*alt="([^"]*)"[^>]*>',
             bare_img, part)
 
-        # ![alt](url) は画像のまま残し、それ以外の [ラベル](url) をリンク行にする
+        # 行全体がリンクのものだけ「ラベル: URL」にする。
+        # 文中に埋め込まれたリンク（…[ラベル](URL)ような…）は Markdown のまま残し、
+        # post-to-note.py が文中リンクとして貼れるようにする。
         part = re.sub(
-            r'(?<!!)\[([^\]\n]+)\]\((https?://[^)\s]+)\)',
-            r'\1: \2', part)
+            r"(?m)^([ \t]*(?:[-*+][ \t]+|\d+\.[ \t]+)?)\[([^\]\n]+)\]"
+            r"\((https?://[^)\s]+)\)[ \t]*$",
+            lambda m: "%s%s: %s" % (m.group(1), m.group(2), m.group(3)),
+            part)
         parts[i] = part
     return "".join(parts)
 
@@ -184,12 +192,37 @@ def convert_tables(body):
 def clean_body(body):
     body = convert_figures(body)
     body = convert_tables(body)
+    # note は "> "（引用）を解釈しない。記号を残すと本文に混ざるため外す。
+    body = re.sub(r"(?m)^>[ \t]?", "", body)
     body = clean_html(body)
     body = absolutize_links(body)   # 相対URLを絶対URLにしてからリンクを変換する
     body = convert_links(body)
+    body = dedupe_amazon_ctas(body)
     # 連続する空行を 1 行に
     body = re.sub(r"\n{3,}", "\n\n", body)
     return body.strip()
+
+
+def dedupe_amazon_ctas(body):
+    """同じURLの Amazon CTA が連続している場合、最初の1つだけ残す。
+
+    <figure> の Amazon リンク・直後の CTA 段落・記事内リンクが重なると、
+    同じ遷移先のボタンが3つ並ぶことがある（2026-12-02 実測）。
+    """
+    out = []
+    last_url = None
+    for block in body.split("\n\n"):
+        m = re.match(
+            r"^\s*[^\n]+?:\s*(https://www\.amazon\.co\.jp/\S+)\s*$", block)
+        if m:
+            url = m.group(1)
+            if last_url == url:
+                continue
+            last_url = url
+        else:
+            last_url = None
+        out.append(block)
+    return "\n\n".join(out)
 
 
 def absolutize_links(body):
