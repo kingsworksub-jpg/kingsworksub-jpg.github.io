@@ -4696,6 +4696,15 @@
    "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-01T21:30:49+09:00"
+  },
+  {
+   "id": "2026w45-007",
+   "category": "dev",
+   "theme": "Gitで失敗を取り消す、reset・revert・restoreの使い分け",
+   "status": "failed",
+   "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-01T23:01:13+09:00"
   }
  ]
 }
