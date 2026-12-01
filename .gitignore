@@ -12,6 +12,7 @@ scripts/indexing/credentials*.json
 
 # note.com 自動投稿用の Chromium プロファイル（cookie / セッションが含まれる）
 data/note_user_data/
+data/hatena_user_data/
 data/ameba_user_data/
 data/x_user_data/
 data/amazon_search_profile/
@@ -63,6 +64,8 @@ data/x-consulting/
 data/x-report-web/
 data/ameba-all-entries.json
 data/ameba-engage-state.json
+data/note-engage-state.json
+data/hatena-engage-state.json
 data/ameba_*.png
 data/x-*.png
 data/x-*.json

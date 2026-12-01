@@ -443,6 +443,34 @@ X公式APIは無料枠では投稿できないため使わない。note/amebaと
   4. 候補のプロフィールで最終確認 → 「フォロー中」ボタン → 確認ダイアログ → 「フォロー」に戻ったことを検証
   5. ログに記録。失敗が5回連続したらレート制限とみなして中断
 
+### note / はてな のフォロー自動化（2026-11-30 追加）
+
+Ameba の `ameba-auto-engage.py` と同じ方式を note / はてなにも追加した。**キーワード検索で見つけた投稿にリアクションし、投稿者・ブログをフォローする**。LLM は呼ばず、検索結果に出たこと自体を関連度判定とする。両スクリプトとも X / Ameba と同じ `Local\kingsworksub-blog-x-jobs` ミューテックスを1サイクルごとに取得する。
+
+| 項目 | note | はてなブログ |
+|---|---|---|
+| スクリプト | `scripts/note-auto-engage.py` | `scripts/hatena-auto-engage.py` |
+| プロファイル | 既存の `data/note_user_data/`（`post-to-note.py` と共有） | 新規 `data/hatena_user_data/`（gitignore済み）。初回は `--login` で手動ログイン必須 |
+| 検索 | `https://note.com/search?q=<キーワード>` の記事リンク | はてなブックマークのテキスト検索(`/search/text?q=...&sort=recent`)から Hatena Blog 記事 |
+| リアクション | 「スキ」 | 「スター」（ログインしていないとボタンが出ず `not_found` になる） |
+| フォロー | 投稿者のプロフィールで「フォロー」 | `https://blog.hatena.ne.jp/<id>/<blog>/subscribe` で「読者になる」 |
+| 上限 | スキ30件/日・フォロー30件/日 | スター30件/日・読者30件/日 |
+| 状態 | `data/note-engage-state.json`（git管理外） | `data/hatena-engage-state.json`（git管理外） |
+| 自分の除外 | `OWN_USERNAME = "shining_finger01"` | `OWN_BLOG_HOST = "kinbro.hatenablog.com"` |
+
+- 使い方（共通）:
+  ```powershell
+  python scripts/note-auto-engage.py --once                    # ドライラン(何も押さない)
+  python scripts/note-auto-engage.py --once --publish           # 1サイクルだけ実行
+  python scripts/hatena-auto-engage.py --login                  # はてなは初回だけ手動ログイン
+  python scripts/hatena-auto-engage.py --once --publish
+  ```
+  `--loop --publish` で無人継続（60〜120秒間隔、1時間ごとに18〜22分休憩）。`--publish` を付けなければフォローもリアクションも押さない。
+- ランナーは `scripts/scheduled/run-note-auto-engage.ps1` / `scripts/scheduled/run-hatena-auto-engage.ps1`、ログは `scripts/scheduled/logs/note-auto-engage.log` / `hatena-auto-engage.log`。
+- **タスク登録スクリプト `scripts/schedule-blog-engage.ps1` を作成済みだが、2026-11-30時点では未実行**（ユーザー指示で「スクリプト作成まで」）。実行すると `blog-note-engage-task` / `blog-hatena-engage-task` がログオン時常駐で登録される。登録前に必ずドライランと1サイクル本番をログ確認すること。
+- 検証状況: 両スクリプトとも `--once` ドライランで検索→候補抽出→判定まで動作確認済み。**本番のスキ/スター/フォロー押下は未検証**（特に hatena はログイン後のボタン文言 `読者です` / `スターを取り消す` を確認してから有効化する）。
+- ⚠️ 自動スキ・自動フォロー・自動読者登録は各サービスのスパム検知/規約と相性が悪い可能性がある。Xで2026-11-19に仮ラベルが付いた経緯もあるため、上限は控えめに維持し、上げる場合も段階的に行う。
+
 ### X (Twitter) フォロー中タイムラインへの自動返信（2026-11-16 新規実装）
 
 **機能**: 自分がフォローしているアカウントの新着投稿を巡回し、内容を理解した上でシンプル・丁寧・爽やかな返信を自動投稿する。
@@ -519,6 +547,100 @@ X公式APIは無料枠では投稿できないため使わない。note/amebaと
   会話の続き検出・文脈付き生成・引用禁止チェック（実際に1件破棄）も実データで動作確認済み。
   メディア付きツイートはタイムスタンプがリンクにならず `_status_id` が空になるため、パーマリンクからの
   フォールバックを実装済み（これが無いと「対象ツイートの要素が見つからない」で投稿に失敗する）。
+
+### X 高インプレッション・高返信率ポストへの一言コメント（2026-11-30 新規実装）
+
+**機能**: ブログ拡散用の新規投稿（`x_auto_improve.py`）とは**別タスク**で、検索キーワードで見つけた
+他人のポストのうち表示数と返信率が高いものに、一言コメントだけを付ける。会話を延ばさず、1投稿1コメントで終える。
+
+- **スクリプト**: `scripts/x-high-reach-comment.py`（検索・ランキング・投稿・状態管理）/ `scripts/x_llm.py`（`generate_high_reach_comments()`）。
+- **タスク**: `blog-x-high-reach-comment-task`、登録スクリプト `scripts/schedule-high-reach-comment.ps1`、
+  ランナー `scripts/scheduled/run-high-reach-comment.ps1`、ログ `scripts/scheduled/logs/x-high-reach-comment.log`。
+  タスクは**1日1回（06:25）＋ログオン時に常駐プロセスを起動するだけ**で、実間隔はPython側が決める。
+  - 日中（07:00-22:59）: 35〜65分のランダム／深夜（23:00-06:59）: 100〜170分のランダム
+    （上限20件/日を消化できるよう、実質 1日約21〜22サイクルになるペースに調整）
+  - 8%の確率で1.4〜1.9倍に延長。`MultipleInstances=IgnoreNew` で二重起動しない。
+- **候補の探し方**: `x-auto-like.py` と同じ `SEARCH_QUERIES`（ウイスキー／DTM／映画／自宅サーバー等）から
+  1サイクルにつきランダム2語を選び、X検索（`f=top`＝人気順）を最大3回スクロールして収集。
+  表示数は `/analytics` リンク、返信数は `[data-testid="reply"]` の `aria-label` からパースする。
+- **上位N件ランキング**: スキャンした候補の中で表示数と返信率をそれぞれ正規化し、
+  `score = sqrt(view_score * rate_score)` の上位3件（`X_HRC_TOP_N`）だけをLLMに渡す。
+  片方だけ極端に高い投稿を避けるためgeometric meanを使う。最低ラインは
+  views≧150・返信≧2・返信率≧0.01%（`X_HRC_MIN_VIEWS` / `X_HRC_MIN_REPLIES` / `X_HRC_MIN_REPLY_RATE_PCT`）。
+  返信率のフロアは極端に反応のない投稿を除くための緩い値で、実測の人気投稿は 0.01〜0.3% 程度。
+  表示数が読めない投稿は順位付けできないので候補外。広告・宣伝・スパム・URL/メンションのみも除外。
+- **上限は専用枠**: `X_MAX_HIGH_REACH_COMMENTS_PER_DAY`（既定20、cap20、step1）を
+  `data/x-consulting/managed-limits.json` に追加。既存の返信枠（`X_MAX_REPLIES_PER_DAY` /
+  `X_MAX_AUTO_REPLIES_PER_DAY`）は消費しない。キーは `x_automation_config.py` / `x_deploy.py` /
+  `x_consultant.py` のallowlistにも登録済みで、自動調整対象。1サイクル最大1件。
+- **LLMへの入力制限**: 表示数・返信率・ランキング情報はプロンプトに渡さない（`build_high_reach_comment_prompt()`）。
+  内部の指標や運用施策がコメント文に漏れるのを防ぐため。モデルは `x_llm.py` の無料opencodeチェーンのみ
+  （gemini-3.5-flash-lite → longcat → iceman → flint、Claude不使用）。宣伝・荒らし等はLLMが `null` を返してスキップ。
+- **コメント文の質（2026-11-30 改善）**: 最初の運用で「ウイスキーの投稿へスモーキー一般論だけの返信」が
+  生成された反省から、プロンプトを強化した。
+  - 質問・相談には自分なりの答え方を短く示し、具体名を知らないなら「何を重視するか」という判断軸を書く。
+  - 「〜がありますね」「〜ですね」だけの一般論・中身のない相槌は禁止。具体性が思いつかなければ `null` でスキップ。
+  - 相手が書いていない好み・経験を断定しない（例: スモーキー好きではないのにスモーキーと決めつける）。
+  - **語尾の分布（2026-12-01）**: 丁寧語ばかりの単調さを避けるため、生成全体の約8割を「つぶやき調」
+    （体言止め／「〜だね」「〜かも」「〜よね」「〜すぎる」「〜気がする」「〜そう」「〜だと思う」等、
+    丁寧語を使わない軽い終わり方）、約2割だけ「ですよね」「ますよね」で締める丁寧調にする。
+    「〜ですね」「〜ますね」は多用せず、同じ語尾の連発を避ける。つぶやき調でも相手に失礼のない一言にする。
+  - 2026-11-30 の読書ポストで「読み終えた瞬間に生涯これを超える作品に出会えないと思った本は？」
+    という具体名を募る質問に一般論だけの返信を送ってしまった反省から、以下を追加した。
+- **Web検索による具体情報（2026-11-30 追加）**: `scripts/x_web_context.py` が、
+  投稿が「教えて／おすすめ／一冊／銘柄」等の具体名を求める質問かを判定し（`needs_concrete_context()`）、
+  該当すれば DuckDuckGo Lite（失敗時は Wikipedia API）で外部Webを検索して見出し・スニペットを取得する。
+  APIキー不要で、失敗しても空リストで生成を続ける。元投稿の文をなぞった結果（Xの転載など）は除外。
+  取得した参考情報は `build_high_reach_comment_prompt()` に `context` として渡し、
+  「具体名を1つ選び短い理由を添える／知らないものをでっち上げない／文を写さない」よう指示する。
+  内部の表示数・返信率などの指標は一切渡さない。
+- **ガード**: `x_content_guard.find_unsafe_reasons(strict=False)`、`x_weighted_len()` 140字以下、
+  `quotes_source()` による元投稿の表現なぞりチェック（6文字以上の共通部分で破棄）、
+  `topic_matches()` による話題逸れチェック（検索語の語彙が元投稿にあるのにコメントに無い場合は破棄）を通過した文だけ投稿。
+  語彙は「名作／読後／余韻」など小説側、「レビュー／買い物／価格」など機材側も追加済み（2026-11-30）。
+  最初は語彙不足で正しいコメントまで3件連続で破棄されたため、映画と小説で共用される「作品／名作／ホラー」は両方に含めるようにした。
+- **二重投稿防止**: 専用状態 `data/x-high-reach-comment-state.json` の `commented_ids` / `seen_ids` に加え、
+  `data/x-replies-state.json` の `handled_ids` を共有（日次カウンタは共有しない）。投稿は
+  `post-to-x.py::reply_to_tweet()` を利用し、1サイクルごとに `Local\kingsworksub-blog-x-jobs`
+  ミューテックスを取得して他Xジョブと `data/x_user_data` の使用を排他する。
+  state の `url` / `status_id` は**返信自身**のもの、`target_url` が返信先のポスト（`reply_to_tweet()` が
+  トーストから `reply_status_id` を拾えるようにした。取れなければ従来どおり返信先IDをフォールバック）。
+- **使い方**:
+  ```bash
+  python scripts/x-high-reach-comment.py --once --ignore-lock   # 1サイクルだけドライラン（投稿せず状態も書かない）
+  python scripts/x-high-reach-comment.py --once --publish        # 1サイクルだけ実際にコメント
+  python scripts/x-high-reach-comment.py --loop --publish        # 常駐実行
+  ```
+  ```powershell
+  & 'scripts/schedule-high-reach-comment.ps1'                       # 登録/更新
+  & 'scripts/scheduled/run-high-reach-comment.ps1' -DryRun          # 手動ドライラン（--publish なし）
+  Stop-ScheduledTask    -TaskName blog-x-high-reach-comment-task    # ループを今すぐ止める
+  Disable-ScheduledTask -TaskName blog-x-high-reach-comment-task    # 恒久的に止める
+  ```
+
+### X 通常のつぶやきポスト（2026-12-01 新規実装）
+
+**機能**: ブログ紹介ポスト（blog-post パイプライン）と自動改善ポスト（`x_auto_improve.py`）とは**別枠**で、アカウントの趣味の範囲の短いつぶやきを自動投稿する。記事紹介・URL・ハッシュタグは付けない。
+
+- **スクリプト**: `scripts/x-normal-post.py`（話題ローテーション・生成・ガード・状態管理・投稿）。本文生成は `x_llm.py::generate_normal_posts()`（無料opencodeチェーンのみ、Claude不使用）。外部Webの手がかりは `x_web_context.py`（失敗しても生成続行、`X_NORMAL_POST_WEB_CONTEXT=0` で停止可）。
+- **話題**: ウイスキー／ハイボール／カクテル／酒器／DTM／DAW／ジャズ／レコード／映画／読書／自宅サーバー／自作PC／ヘッドホン／オーディオ／プログラミング。直近12投稿で使った話題は避け、3候補を1回のLLM呼び出しで作って1本だけ投稿する。
+- **安全策**: `x_content_guard.find_unsafe_reasons(strict=True)`（内部設計・SNS運用実験の漏洩を止める）、直近投稿との類似度チェック（`difflib` 0.72以上／部分文字列一致で破棄）、50〜110字・加重270字以内・絵文字1個までの正規化を通過した文だけ送信。3回ガードに落ちたら投稿せず `data/x-consulting/normal-post-guard.jsonl` に理由だけ記録する（監査用・git管理外）。
+- **頻度（2026-12-01 変更）**: 1日 **15〜30件**。起動時に当日の目標件数を `X_NORMAL_POSTS_PER_DAY_MIN`〜`X_MAX_NORMAL_POSTS_PER_DAY`（既定15〜30）からランダムに1つ決め、`data/x-normal-post-state.json` の `daily_targets` に日付ごとに保存する。投稿間隔は「残り時間 ÷ 残り件数」を基準に 0.65〜1.35 倍で揺らし、`X_NORMAL_POST_INTERVAL_MIN`／`MAX`（既定25〜90分）にクランプする。投稿時間帯は既定 07:00〜23:59。連続実行で同じ分に重ならないよう最低間隔 `X_NORMAL_POST_MIN_GAP_MIN`（既定10分、環境変数のみ）を設ける。キーは `x_automation_config.py` に追加し、`x_deploy.py` / `x_consultant.py` のallowlistにも登録済み。
+- **排他**: `Local\kingsworksub-blog-x-jobs` ミューテックスを他Xジョブと共有。**常駐ループは1サイクルごとに自分でミューテックスを取得・解放する**ため、ランナー側で `Invoke-WithJobLock` に包んではいけない（1日中ロックを保持して他Xジョブを止めてしまう）。状態は `data/x-normal-post-state.json`（git管理外、日次カウンタ・日次目標・直近120件の履歴）。
+- **タスク**: `blog-x-normal-post-task`、登録スクリプト `scripts/schedule-normal-post.ps1`、ランナー `scripts/scheduled/run-normal-post.ps1`。`--loop --publish` の常駐プロセスを**ログオン時**と毎日**06:55**の保険トリガーで起動する。`MultipleInstances=IgnoreNew` で二重起動を防ぎ、`ExecutionTimeLimit` は無制限（1日中動かすため）。夜間や当日目標達成後はスクリプト自身が翌朝 07:00 まで待機する。
+- **使い方**:
+  ```bash
+  python scripts/x-normal-post.py --once --ignore-lock    # ドライラン（投稿せず状態も書かない）
+  python scripts/x-normal-post.py --once --publish         # 1本だけ実際に投稿
+  python scripts/x-normal-post.py --loop --publish         # 常駐してランダム周期で投稿
+  python scripts/x-normal-post.py --once --publish --force # 目標件数・時間帯を無視（テスト用）
+  ```
+  ```powershell
+  & 'scripts/schedule-normal-post.ps1'                            # 登録/更新
+  & 'scripts/scheduled/run-normal-post.ps1' -DryRun              # 手動ドライラン（--publish なし）
+  Stop-ScheduledTask    -TaskName blog-x-normal-post-task         # ループを今すぐ止める
+  Disable-ScheduledTask -TaskName blog-x-normal-post-task         # 恒久的に止める
+  ```
 
 ### X会計レポートのLAN＋Tailscale公開（2026-11-23構築）
 
