@@ -4687,6 +4687,15 @@
    "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-01T20:01:44+09:00"
+  },
+  {
+   "id": "2026w49-001",
+   "category": "music",
+   "theme": "ヴィブラフォンがジャズの主役になるまで、ミルト・ジャクソンとボビー・ハッチャーソンの4本マレット",
+   "status": "failed",
+   "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-01T21:30:49+09:00"
   }
  ]
 }

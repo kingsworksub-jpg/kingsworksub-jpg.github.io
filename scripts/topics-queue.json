@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:30:22+09:00",
+ "updated": "2026-12-01T21:30:49+09:00",
  "items": [
   {
    "category": "gear",
@@ -19119,9 +19119,9 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w49-001",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-12-01",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-01T21:30:22+09:00",
    "channel": "note",
    "platforms": [
@@ -19130,7 +19130,8 @@
    "canonical_platform": "note",
    "content_dir": "culture",
    "slot_time": "21:30",
-   "slot_label": "夜ピーク: ウイスキー/音楽/酒器"
+   "slot_label": "夜ピーク: ウイスキー/音楽/酒器",
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
   },
   {
    "category": "film",
