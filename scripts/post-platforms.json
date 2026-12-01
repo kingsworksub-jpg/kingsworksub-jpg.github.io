@@ -3745,14 +3745,16 @@
  },
  "tubbutec-tr-8oh8-upgrade": {
   "title": "TR-808の鼓動を残して広がる、Tubbutec TR-8oh8という選択",
-  "platforms": [],
+  "platforms": [
+   "note"
+  ],
   "hatena_entry": null,
   "hatena_series": null,
   "hatena_series_no": null,
-  "note_key": null,
+  "note_key": "n667468ee2e46",
   "ameba_entry": null,
   "needs_manual_review": null,
-  "updated_at": "2026-11-29T00:06:14+09:00"
+  "updated_at": "2026-12-02T12:00:00+09:00"
  },
  "fugaku-supercomputer-security-incident-2026": {
   "title": "富岳への不正アクセス報道が問い直す、研究基盤としてのスパコン運用",
