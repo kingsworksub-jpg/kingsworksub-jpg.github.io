@@ -45,7 +45,7 @@ scheduled_time: "21:30"
 鍵盤の設計は、指先のコントロール性や長時間の練習における疲労感に直結します。上位機種になるほどアコースティックピアノに近い支点距離や素材の質感が追求され、エントリー機種になるほど省スペース性や軽量化と両立できるコンパクトなアクションが選ばれます。
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=Kawai+ES920&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/kawai-casio-digital-piano-2026/digital-piano-hammer-action.jpg" alt="デジタルピアノのハンマーアクション構造図" width="220" height="150" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/dp/B08KS8528L?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/kawai-casio-digital-piano-2026/digital-piano-hammer-action.jpg" alt="デジタルピアノのハンマーアクション構造図" width="220" height="150" loading="lazy"></a>
 <figcaption>デジタルピアノにおけるハンマーアクションの動作イメージ<span class="credit">Image: Digital piano hammer action diagram.svg / CC BY-SA 4.0</span></figcaption>
 </figure>
 
@@ -79,7 +79,7 @@ scheduled_time: "21:30"
 
 ここまで整理してきた「鍵盤・音源・スピーカー」の3軸をもとに、今回のセールで話題となった3つのモデルを比較すると、それぞれの役割がはっきりと浮かび上がります。価格差には明確な設計上の理由があり、どれか1つが万能というよりも、求める演奏環境に対する最適解が異なります。
 
-以下の表は、確認されている仕様上の特徴と各モデルの立ち位置を整理したものです。検討の際は、自分が最も妥協したくない項目がどこにあるかを照らし合わせてみてください。
+以下の比較は、確認されている仕様上の特徴と各モデルの立ち位置を整理したものです。検討の際は、自分が最も妥協したくない項目がどこにあるかを照らし合わせてみてください。
 
 | モデル名 | クラス | 鍵盤アクション | 音源・音響の主な特徴 | 向いている設置スタイル |
 | :--- | :--- | :--- | :--- | :--- |

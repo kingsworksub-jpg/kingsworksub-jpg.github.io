@@ -204,23 +204,30 @@ def clean_body(body):
 
 
 def dedupe_amazon_ctas(body):
-    """同じURLの Amazon CTA が連続している場合、最初の1つだけ残す。
+    """同じURLの Amazon CTA が連続している場合、1つだけ残す。
 
     <figure> の Amazon リンク・直後の CTA 段落・記事内リンクが重なると、
     同じ遷移先のボタンが3つ並ぶことがある（2026-12-02 実測）。
+    残すのはラベルが最も長い（説明が具体的な）1つ。
     """
     out = []
     last_url = None
+    last_idx = None
     for block in body.split("\n\n"):
         m = re.match(
-            r"^\s*[^\n]+?:\s*(https://www\.amazon\.co\.jp/\S+)\s*$", block)
+            r"^\s*([^\n]+?):\s*(https://www\.amazon\.co\.jp/\S+)\s*$", block)
         if m:
-            url = m.group(1)
-            if last_url == url:
+            label, url = m.group(1), m.group(2)
+            if last_url == url and last_idx is not None:
+                prev = re.match(r"^\s*([^\n]+?):\s*", out[last_idx])
+                if prev and len(label) > len(prev.group(1)):
+                    out[last_idx] = block
                 continue
             last_url = url
+            last_idx = len(out)
         else:
             last_url = None
+            last_idx = None
         out.append(block)
     return "\n\n".join(out)
 
@@ -352,10 +359,8 @@ def main():
         lines.append("")
     lines.append("# 本文（ここから貼り付け）")
     lines.append("")
-    # 冒頭の「オリジナル記事」は canonical_platform のURL（旧フローでは GitHub Pages）。
-    if show_original:
-        lines.append("オリジナル記事: %s" % url)
-        lines.append("")
+    # 記事末尾の「元記事（ブログ）」だけを残す。冒頭にも同じURLを置くと
+    # note が外部記事カードを2枚生成し、タイトルの重複したカードが先頭に出る。
     if desc:
         lines.append(desc)
         lines.append("")

@@ -318,6 +318,15 @@ def validate_body(page, max_caption=60):
         if (emptyP > 2) {
             problems.push(`空段落が ${emptyP} 個ある（画像と文字の間隔が広い）`);
         }
+        let emptyLi = 0;
+        for (const li of pm.querySelectorAll('li')) {
+            if (li.querySelector('img, figure')) continue;
+            const t = (li.innerText || '').replace(/[\\s\\u3000]/g, '');
+            if (!t) emptyLi++;
+        }
+        if (emptyLi) {
+            problems.push(`空のリスト項目が ${emptyLi} 個ある`);
+        }
         return {
             figure: pm.querySelectorAll('figure').length,
             figcaption: caps.length,
@@ -325,6 +334,7 @@ def validate_body(page, max_caption=60):
             h3: pm.querySelectorAll('h3').length,
             p: pm.querySelectorAll('p').length,
             emptyP: emptyP,
+            emptyLi: emptyLi,
             alignTally: alignTally,
             problems: problems,
         };
@@ -337,7 +347,8 @@ def print_validation(page):
         print(f"  [検証] エラー: {v['error']}", flush=True)
         return v
     print(f"  [検証] figure={v['figure']} figcaption={v['figcaption']} "
-          f"h2={v['h2']} h3={v['h3']} p={v['p']} 空段落={v.get('emptyP', '?')}", flush=True)
+          f"h2={v['h2']} h3={v['h3']} p={v['p']} 空段落={v.get('emptyP', '?')} "
+          f"空リスト={v.get('emptyLi', '?')}", flush=True)
     print(f"  [検証] text-align 内訳: {v['alignTally']}", flush=True)
     if v["problems"]:
         for p in v["problems"]:
@@ -384,6 +395,46 @@ def remove_empty_paragraphs(page, max_iter=80):
             break
     if removed:
         print(f"    空段落を {removed} 個削除", flush=True)
+    return removed
+
+
+def remove_empty_list_items(page, max_iter=20):
+    """本文中の空 <li> を削除する。
+
+    リストの直後が画像など非リストのブロックだと、リストを抜ける Enter が
+    空の <li> を 1 つ残す（2026-12-02 実測: 比較リストの末尾に空行が残った）。
+    空の <li> をクリックして Backspace を押すと段落に戻るので、
+    その後の remove_empty_paragraphs() で消える。
+    """
+    removed = 0
+    for _ in range(max_iter):
+        idx = page.evaluate("""() => {
+            const pm = document.querySelector('.ProseMirror');
+            const items = [...pm.querySelectorAll('li')];
+            for (let i = 0; i < items.length; i++) {
+                const li = items[i];
+                if (li.querySelector('img, figure')) continue;
+                const t = (li.innerText || '').replace(/[\\s\\u3000]/g, '');
+                if (!t) return i;
+            }
+            return -1;
+        }""")
+        if idx is None or idx < 0:
+            break
+        li = page.locator('.ProseMirror li').nth(idx)
+        try:
+            li.scroll_into_view_if_needed(timeout=4000)
+            page.wait_for_timeout(150)
+            li.click(timeout=4000)
+            page.wait_for_timeout(200)
+            page.keyboard.press("Backspace")
+            page.wait_for_timeout(320)
+            removed += 1
+        except Exception as e:  # noqa: BLE001
+            print(f"    [warn] 空リスト項目の削除を中断: {e}")
+            break
+    if removed:
+        print(f"    空リスト項目を {removed} 個削除", flush=True)
     return removed
 
 
@@ -1091,7 +1142,9 @@ def fill_body(page, body, tags, use_images, fast, img_scale=0):
         page.keyboard.type(tags, delay=30)   # #tag をチップ化させるため実キー入力
         page.wait_for_timeout(500)
 
-    # 空段落を掃除して、画像と文字の間隔を詰める
+    # 空段落と空リスト項目を掃除して、画像と文字の間隔を詰める
+    print("  [仕上げ] 空リスト項目を削除", flush=True)
+    remove_empty_list_items(page)
     print("  [仕上げ] 空段落を削除（間隔を詰める）", flush=True)
     remove_empty_paragraphs(page)
 
