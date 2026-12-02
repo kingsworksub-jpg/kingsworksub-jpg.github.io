@@ -1191,6 +1191,7 @@ note.com には投稿用の公開 API がなく（はてなブログは AtomPub 
 
 | 記事 | note 公開URL | 下書きkey | 状態 |
 |---|---|---|---|
+| 冬の朝、かじかむ手で木製のトグルを紐に通す。海軍の防寒着が街の日常着になるまで | https://note.com/shining_finger01/n/n6e9215c401a0 | `n6e9215c401a0` | **公開済(2026-12-02)** |
 | ハードバップとブルー・ノート黄金時代 | https://note.com/shining_finger01/n/n4551a5b4bb6d | `n4551a5b4bb6d` | **公開済(2026-09-29)** |
 | ビバップの夜明け — Charlie Parker | https://note.com/shining_finger01/n/n3c57c2555f9a | `n3c57c2555f9a` | **公開済(2026-09-29)** |
 | クール・ジャズの時代とChet Bakerの西海岸 | https://note.com/shining_finger01/n/n5cb685647f38 | `n5cb685647f38` | **公開済(2026-09-29)** |
