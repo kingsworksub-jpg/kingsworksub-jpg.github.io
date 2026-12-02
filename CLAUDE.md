@@ -801,6 +801,7 @@ Ameba の `ameba-auto-engage.py` と同じ方式を note / はてなにも追加
 
 | 記事 | はてなブログURL | Entry ID(更新に必要) |
 |---|---|---|
+| M5 MacBook AirとUSB-Cハブ・Thunderbolt 4/5の互換性整理：既存機器の流用ポイント | https://kinbro.hatenablog.com/entry/2026/12/02/212239 | 14729835035347606061 |
 | 家庭用ルーターのセキュリティを見直す3つの必須設定と古い機器の判断基準 | https://kinbro.hatenablog.com/entry/2026/11/26/120000 | 6802418398322645607 |
 | MIDIキーボードのデスク寸法整理 | https://kinbro.hatenablog.com/entry/2026/11/23/202550 | 14729835035342969784 |
 | Pi-hole導入ガイド | https://kinbro.hatenablog.com/entry/2026/11/22/074209 | 14729835035342026442 |
@@ -1057,6 +1058,8 @@ Ameba の `ameba-auto-engage.py` と同じ方式を note / はてなにも追加
 
 | 記事 | Ameba公開URL | entry_id |
 |---|---|---|
+| ブラッドオレンジはなぜ酸っぱくないのか、冬のカクテルを3通りに割る | https://ameblo.jp/sfd0501/entry-12986346763.html | 12986346763 |
+| 国産糖から生まれるPEFボトル、PETリサイクルに10%まで混ぜられる理由 | https://ameblo.jp/sfd0501/entry-12986347026.html | 12986347026 |
 | ソニーECM-AX10は、スマホを空間オーディオの録音機にできるか | https://ameblo.jp/sfd0501/entry-12981292027.html | 12981292027 |
 | ノンアルコールビール5本、ゼロカロリーをうたうのは2本だけだった | https://ameblo.jp/sfd0501/entry-12981311163.html | 12981311163 |
 | ウィルキンソン ジンジャエール辛口が1904年から守る、生姜の辛さの出し方 | https://ameblo.jp/sfd0501/entry-12981373235.html | 12981373235 |
@@ -1249,6 +1252,7 @@ note.com には投稿用の公開 API がなく（はてなブログは AtomPub 
 | フリージャズの聴き方、オーネット・コールマンが手放した和音と拍のあとに残るもの | https://note.com/shining_finger01/n/nb598edf8f0df | `nb598edf8f0df` | **公開済(2026-11-14・note専用)** |
 | 銀幕に息づく即興の輪郭――『Round Midnight』『Bird』『Whiplash』に見る実録と創作の境界 | https://note.com/shining_finger01/n/n129c69a8a1ad | `n129c69a8a1ad` | **公開済(2026-11-18・note専用)** |
 | 12月に第九が鳴るまで、1918年の徳島から1万人の合唱へ | https://note.com/shining_finger01/n/na48ef4b73c19 | `na48ef4b73c19` | **公開済(2026-11-16・note専用)** |
+| 冬の朝、かじかむ手で木製のトグルを紐に通す。海軍の防寒着が街の日常着になるまで | https://note.com/shining_finger01/n/n6e9215c401a0 | `n6e9215c401a0` | **公開済(2026-12-02・note専用)** |
 
 **変換・投稿の追加仕様(2026-10-01)**:
 - `convert-to-note.py` は figure のクレジットが `<figcaption>` の内側・直後どちらでも画像を拾う(以前は直後にある形式の図版を丸ごと削除していた)。画像を `<a href="https://www.amazon...">` で包んだ図版は、画像の後に `Amazonで見る: URL` の行を足す(note は画像にリンクを付けられないため)。
