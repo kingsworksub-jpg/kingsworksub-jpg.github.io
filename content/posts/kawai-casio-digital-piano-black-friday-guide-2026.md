@@ -18,13 +18,9 @@ scheduled_time: "21:30"
 だからこそセールの時期は、自分の用途に見合った「鍵盤・音源・スピーカー」の3つの軸を改めて整理する好機と言えます。本記事では、今回のセールで注目された3つのモデルを手がかりに、後悔しないデジタルピアノ選びの基準を体系的に解説します。
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/dp/B0BP1Y8L6Y?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/kawai-casio-digital-piano-2026/digital-piano-423.jpg" alt="据え置き型デジタルピアノの鍵盤と本体外観" width="220" height="150" loading="lazy"></a>
+<img src="/images/kawai-casio-digital-piano-2026/digital-piano-423.jpg" alt="据え置き型デジタルピアノの鍵盤と本体外観" width="220" height="150" loading="lazy">
 <figcaption>据え置き型デジタルピアノの外観イメージ<span class="credit">Photo: Pianomangeorge / CC BY-SA 4.0</span></figcaption>
 </figure>
-
-[Kawai CA901をAmazonで見る →](https://www.amazon.co.jp/dp/B0BP1Y8L6Y?tag=nakimoto1-22)
-
-[Kawai CA901のAmazonで価格とレビューを見る](https://www.amazon.co.jp/dp/B0BP1Y8L6Y?tag=nakimoto1-22)
 
 ## 1. ブラックフライデーの大型値引きから見るデジタルピアノの価格構造
 
@@ -45,11 +41,9 @@ scheduled_time: "21:30"
 鍵盤の設計は、指先のコントロール性や長時間の練習における疲労感に直結します。上位機種になるほどアコースティックピアノに近い支点距離や素材の質感が追求され、エントリー機種になるほど省スペース性や軽量化と両立できるコンパクトなアクションが選ばれます。
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/dp/B08KS8528L?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/kawai-casio-digital-piano-2026/digital-piano-hammer-action.jpg" alt="デジタルピアノのハンマーアクション構造図" width="220" height="150" loading="lazy"></a>
+<img src="/images/kawai-casio-digital-piano-2026/digital-piano-hammer-action.jpg" alt="デジタルピアノのハンマーアクション構造図" width="220" height="150" loading="lazy">
 <figcaption>デジタルピアノにおけるハンマーアクションの動作イメージ<span class="credit">Image: Digital piano hammer action diagram.svg / CC BY-SA 4.0</span></figcaption>
 </figure>
-
-[Kawai ES920のAmazonで価格とレビューを見る](https://www.amazon.co.jp/dp/B08KS8528L?tag=nakimoto1-22)
 
 具体的に今回の3モデルを見ると、CA901には88鍵の木製鍵盤アクションである「グランドフィールIII」が搭載されており、木製ならではの質量感と本格的な打鍵感を重視した作りになっています。これに対し、ポータブル型のES920では「レスポンシブハンマーIII」鍵盤アクションが採用され、持ち運びやすさを保ちながらしっかりとした手応えを確保する方向性が取られています。
 
@@ -92,8 +86,6 @@ scheduled_time: "21:30"
 <figcaption>ポータブル型デジタルピアノの設置イメージ<span class="credit">Photo: Morn / CC BY-SA 4.0</span></figcaption>
 </figure>
 
-[Casio CDP-S110のAmazonで価格とレビューを見る](https://www.amazon.co.jp/dp/B0948VKR5L?tag=nakimoto1-22)
-
 まずKawai CA901は、88鍵木製鍵盤のグランドフィールIIIと木製響板スピーカーシステムを組み合わせた据え置き型の頂点に位置するモデルです。アコースティックピアノに近い演奏体験を自宅で完結させたい場合に有力な選択肢となります。
 
 [Kawai CA901をAmazonで詳しく確認する](https://www.amazon.co.jp/dp/B0BP1Y8L6Y?tag=nakimoto1-22)
@@ -127,8 +119,6 @@ Casio CDP-S110が向いているのは、これからピアノを始めたい初
 また、デジタルピアノは購入して終わりではなく、日々の運用の中で周辺用品やメンテナンスへの配慮が必要になります。特に集合住宅や夜間の練習ではモニター用ヘッドホンの用意が重要になり、ポータブル機の場合は安定した高さで演奏するための専用スタンドや椅子、ペダル類の有無を事前に確認しておくと安心です。
 
 使い続けるうちに鍵盤表面の手垢やホコリが蓄積していくため、専用のクロスや鍵盤クリーナーを使った定期的な手入れもコンディションを保つうえで役立ちます。電子楽器である以上、定期的な調律は不要なものの、物理的に触れる鍵盤や可動部を清潔に保つ習慣が快適な演奏感の維持につながります。
-
-[デジタルピアノ用ヘッドホン・メンテナンス用品をAmazonで探す](https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%94%E3%82%A2%E3%83%8E+%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9+%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3&tag=nakimoto1-22)
 
 なお、購入前に気になりやすいサイズや設置スペース、保証条件、維持費の面についても、デジタルピアノはアコースティックピアノのような定期調律費用がかからないため維持管理の負担を抑えやすく、設置サイズや保証の詳細は各販売ページの仕様欄と保証規定を事前に確認しておけば安心して導入できます。
 
