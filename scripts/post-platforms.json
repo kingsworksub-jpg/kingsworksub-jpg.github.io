@@ -3822,5 +3822,18 @@
   "needs_manual_review": null,
   "updated_at": "2026-12-02T21:49:54+09:00",
   "title": "国産糖から生まれるPEFボトル、PETリサイクルに10%まで混ぜられる理由"
+ },
+ "git-reset-revert-restore-guide": {
+  "title": "Gitの取り消しは層で選ぶ、reset・revert・restoreの場面別ガイド",
+  "platforms": [
+   "github"
+  ],
+  "hatena_entry": null,
+  "hatena_series": null,
+  "hatena_series_no": null,
+  "note_key": null,
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-02T22:00:07+09:00"
  }
 }
