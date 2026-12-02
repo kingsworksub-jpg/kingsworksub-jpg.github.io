@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:33:02+09:00",
+ "updated": "2026-12-02T21:35:02+09:00",
  "queue": {
   "published": 223,
   "rejected": 43,
@@ -14,9 +14,9 @@
  "last_result": "published m5-macbook-air-usb-c-hub-compatibility",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-02T21:31:13+09:00",
+  "job": "x-follow-dm",
+  "label": "Xフォローお礼DM",
+  "since": "2026-12-02T21:35:02+09:00",
   "engine": "gemini"
  },
  "last_run": {
