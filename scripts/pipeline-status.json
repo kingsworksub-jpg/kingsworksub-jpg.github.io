@@ -1,18 +1,23 @@
 {
- "updated": "2026-12-02T21:15:07+09:00",
+ "updated": "2026-12-02T21:31:13+09:00",
  "queue": {
-  "published": 222,
+  "published": 223,
   "rejected": 42,
-  "approved": 59,
+  "approved": 58,
   "deleted": 2
  },
- "today_posts": 1,
+ "today_posts": 2,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "published lmms-first-song-guide-2026",
+ "last_result": "published m5-macbook-air-usb-c-hub-compatibility",
  "consecutive_failures": 0,
- "current_job": null,
+ "current_job": {
+  "job": "blog-post",
+  "label": "投稿",
+  "since": "2026-12-02T21:31:13+09:00",
+  "engine": "gemini"
+ },
  "last_run": {
   "job": "x-reply",
   "label": "X返信",
