@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:01:10+09:00",
+ "updated": "2026-12-02T21:29:19+09:00",
  "items": [
   {
    "category": "gear",
@@ -17458,7 +17458,7 @@
     "total": 100
    },
    "id": "2026w48-036",
-   "status": "approved",
+   "status": "published",
    "created": "2026-11-27",
    "retry": 1,
    "claimed_at": "2026-12-02T12:00:35+09:00",
@@ -17470,7 +17470,9 @@
    "content_dir": "tech",
    "slot_time": "12:00",
    "slot_label": "昼: テック/ソフト/制作環境",
-   "last_error": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up"
+   "last_error": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
+   "slug": "m5-macbook-air-usb-c-hub-compatibility",
+   "published_at": "2026-12-02T21:29:19+09:00"
   },
   {
    "category": "pc",

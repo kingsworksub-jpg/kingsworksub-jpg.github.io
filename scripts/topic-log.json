@@ -4741,6 +4741,24 @@
    "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-02T20:01:10+09:00"
+  },
+  {
+   "id": "2026w48-036",
+   "category": "pc",
+   "theme": "M5搭載MacBook AirとUSB-Cハブ、Thunderbolt 4/5の互換性を整理",
+   "slug": "m5-macbook-air-usb-c-hub-compatibility",
+   "status": "published",
+   "url": "https://kinbro.hatenablog.com/entry/14729835035347606061",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "canonical_url": "https://kinbro.hatenablog.com/entry/14729835035347606061",
+   "hatena_entry": "14729835035347606061",
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-02T21:29:19+09:00"
   }
  ]
 }
