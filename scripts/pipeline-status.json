@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:45:02+09:00",
+ "updated": "2026-12-03T07:45:08+09:00",
  "queue": {
   "published": 227,
   "rejected": 41,
@@ -12,21 +12,24 @@
  "pending_requests": 0,
  "last_result": "published duffle-coat-military-origin",
  "consecutive_failures": 0,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "x-reply",
   "label": "X返信",
-  "since": "2026-12-03T07:45:02+09:00",
-  "engine": "gemini"
- },
- "last_run": {
-  "job": "blog-consulting",
-  "label": "blog-consulting",
   "state": "finished",
-  "at": "2026-12-03T07:25:17+09:00",
+  "at": "2026-12-03T07:45:08+09:00",
   "engine": "gemini",
-  "detail": "[ok] dashboard: C:\\Users\\norio\\my-github-blog\\xaccounting-reports.html | deploy: } | verify: }"
+  "detail": "[i] 本日の自動返信上限(0件)に達しました。"
  },
  "recent_runs": [
+  {
+   "job": "x-reply",
+   "label": "X返信",
+   "state": "finished",
+   "at": "2026-12-03T07:45:08+09:00",
+   "engine": "gemini",
+   "detail": "[i] 本日の自動返信上限(0件)に達しました。"
+  },
   {
    "job": "blog-consulting",
    "label": "blog-consulting",
@@ -98,14 +101,6 @@
    "at": "2026-12-03T05:50:53+09:00",
    "engine": "gemini",
    "detail": "[done] フォロバのみ: 3件 / 見送り: 0件"
-  },
-  {
-   "job": "x-reply",
-   "label": "X返信",
-   "state": "finished",
-   "at": "2026-12-03T05:30:07+09:00",
-   "engine": "gemini",
-   "detail": "[i] 本日の自動返信上限(0件)に達しました。"
   }
  ],
  "engine_post": "gemini",
