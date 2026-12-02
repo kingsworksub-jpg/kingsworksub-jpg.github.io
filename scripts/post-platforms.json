@@ -3778,5 +3778,16 @@
   "hatena_series": "参考に残したこれ",
   "hatena_series_no": 1,
   "title": "LMMSで作曲を始めるための初心者向け完全ガイド、ドラム制作から1曲完成までの全手順"
+ },
+ "m5-macbook-air-usb-c-hub-compatibility": {
+  "platforms": [
+   "hatena"
+  ],
+  "hatena_entry": 14729835035347606061,
+  "note_key": null,
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-02T21:33:02+09:00",
+  "title": "M5 MacBook AirとUSB-Cハブ・Thunderbolt 4/5の互換性整理：既存機器の流用ポイント"
  }
 }
