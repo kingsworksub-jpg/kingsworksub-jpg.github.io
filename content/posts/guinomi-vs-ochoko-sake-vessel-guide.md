@@ -6,7 +6,7 @@ ogImageWidth: 1200
 ogImageHeight: 630
 date: "2026-11-29T17:33:04+09:00"
 categories: ["sakeware"]
-tags: ["drink-lab", "日本酒", "ぐい呑み", "おちょこ", "酒器"]
+tags: ["日本酒", "ぐい呑み", "おちょこ", "酒器"]
 draft: false
 scheduled_time: "17:30"
 platforms: ["ameba"]
