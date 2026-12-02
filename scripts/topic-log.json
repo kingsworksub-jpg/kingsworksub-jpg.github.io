@@ -4714,6 +4714,15 @@
    "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-02T07:30:53+09:00"
+  },
+  {
+   "id": "2026w48-036",
+   "category": "pc",
+   "theme": "M5搭載MacBook AirとUSB-Cハブ、Thunderbolt 4/5の互換性を整理",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-02T17:30:11+09:00"
   }
  ]
 }
