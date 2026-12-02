@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:33:02+09:00",
+ "updated": "2026-12-02T21:49:55+09:00",
  "items": [
   {
    "category": "gear",
@@ -11395,7 +11395,7 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w45-007",
-   "status": "rejected",
+   "status": "published",
    "created": "2026-11-08",
    "retry": 2,
    "claimed_at": "2026-12-02T07:30:21+09:00",
@@ -11407,7 +11407,9 @@
    "content_dir": "tech",
    "slot_time": "07:30",
    "slot_label": "朝: 検証メモ/個人備忘録",
-   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "slug": "git-reset-revert-restore-guide",
+   "published_at": "2026-12-02T21:49:55+09:00"
   },
   {
    "category": "dev",
@@ -15745,7 +15747,7 @@
     "total": 93
    },
    "id": "2026w48-006",
-   "status": "approved",
+   "status": "published",
    "created": "2026-11-27",
    "retry": 1,
    "claimed_at": "2026-12-02T17:30:27+09:00",
@@ -15757,7 +15759,9 @@
    "content_dir": "culture",
    "slot_time": "17:30",
    "slot_label": "夕: 機材レビュー/学習体験談",
-   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "slug": "blood-orange-cocktail-winter-recipes",
+   "published_at": "2026-12-02T21:49:54+09:00"
   },
   {
    "category": "drink-recipe",
@@ -18431,7 +18435,7 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w48-053",
-   "status": "rejected",
+   "status": "published",
    "created": "2026-11-29",
    "retry": 2,
    "claimed_at": "2026-12-02T20:00:34+09:00",
@@ -18443,7 +18447,9 @@
    "content_dir": "culture",
    "slot_time": "20:00",
    "slot_label": "夜: ファッション/飲料",
-   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "slug": "pef-bottle-japan-recycling-2026",
+   "published_at": "2026-12-02T21:49:54+09:00"
   },
   {
    "category": "sakeware",
