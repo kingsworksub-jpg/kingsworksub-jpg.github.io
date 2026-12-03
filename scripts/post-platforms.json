@@ -3868,5 +3868,16 @@
   "ameba_entry": null,
   "needs_manual_review": null,
   "updated_at": "2026-12-03T12:36:16+09:00"
+ },
+ "geekom-a9-max-daw-load-test": {
+  "title": "GEEKOM A9 Maxでソフトシンセ200基は鳴るか、実測値から宅録の可否を読む",
+  "platforms": [
+   "hatena"
+  ],
+  "hatena_entry": 14729835035347867080,
+  "note_key": null,
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-03T12:49:10+09:00"
  }
 }

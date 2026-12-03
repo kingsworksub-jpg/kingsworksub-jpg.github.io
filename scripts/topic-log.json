@@ -4912,6 +4912,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-03T12:36:20+09:00"
+  },
+  {
+   "id": "2026w48-004",
+   "category": "setup",
+   "theme": "GEEKOM A9 Maxでソフトシンセ200基は本当に鳴るのか、小型PCのDAW負荷を測る",
+   "slug": "geekom-a9-max-daw-load-test",
+   "status": "published",
+   "url": "https://kinbro.hatenablog.com/entry/14729835035347867080",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "canonical_url": "https://kinbro.hatenablog.com/entry/14729835035347867080",
+   "hatena_entry": "14729835035347867080",
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-03T12:49:10+09:00"
   }
  ]
 }
