@@ -4858,6 +4858,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-02T21:50:57+09:00"
+  },
+  {
+   "id": "2026w48-054",
+   "category": "sakeware",
+   "theme": "ぐい呑みとおちょこの違い、容量と形から選ぶ日本酒の器",
+   "slug": "guinomi-vs-ochoko-sake-vessel-guide",
+   "status": "published",
+   "url": "https://ameblo.jp/sfd0501/entry-12986400604.html",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "canonical_url": "https://ameblo.jp/sfd0501/entry-12986400604.html",
+   "hatena_entry": null,
+   "note_key": null,
+   "ameba_entry": "12986400604",
+   "engine": "gemini",
+   "at": "2026-12-03T12:20:42+09:00"
   }
  ]
 }

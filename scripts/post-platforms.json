@@ -3835,5 +3835,16 @@
   "ameba_entry": null,
   "needs_manual_review": null,
   "updated_at": "2026-12-02T22:00:07+09:00"
+ },
+ "guinomi-vs-ochoko-sake-vessel-guide": {
+  "title": "ぐい呑みとおちょこの違いを容量・素材で整理、数値に基づく日本酒の器選び",
+  "platforms": [
+   "ameba"
+  ],
+  "hatena_entry": null,
+  "note_key": null,
+  "ameba_entry": 12986400604,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-03T12:20:42+09:00"
  }
 }

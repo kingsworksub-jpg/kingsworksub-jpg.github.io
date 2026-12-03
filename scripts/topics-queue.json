@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:01:25+09:00",
+ "updated": "2026-12-03T12:20:42+09:00",
  "items": [
   {
    "category": "gear",
@@ -18505,7 +18505,7 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w48-054",
-   "status": "approved",
+   "status": "published",
    "created": "2026-11-29",
    "retry": 1,
    "claimed_at": "2026-11-29T17:31:20+09:00",
@@ -18517,7 +18517,9 @@
    "content_dir": "culture",
    "slot_time": "17:30",
    "slot_label": "夕: 機材レビュー/学習体験談",
-   "last_error": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up"
+   "last_error": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
+   "slug": "guinomi-vs-ochoko-sake-vessel-guide",
+   "published_at": "2026-12-03T12:20:42+09:00"
   },
   {
    "category": "fashion",
