@@ -3846,5 +3846,16 @@
   "ameba_entry": 12986400604,
   "needs_manual_review": null,
   "updated_at": "2026-12-03T12:20:42+09:00"
+ },
+ "rsync-differential-backup-guide": {
+  "title": "外付けSSDを毎回コピーしない、rsync差分バックアップの組み立て方",
+  "platforms": [
+   "github"
+  ],
+  "hatena_entry": null,
+  "note_key": null,
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-03T12:31:08+09:00"
  }
 }

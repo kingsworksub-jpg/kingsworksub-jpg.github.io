@@ -1,0 +1,23 @@
+{
+ "/images/rsync-backup/grsync-captura-de-pantalla.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Grsync_captura_de_pantalla.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Grsync_captura_de_pantalla.png",
+  "license": "Public domain",
+  "author": "",
+  "title": ""
+ },
+ "/images/rsync-backup/output-of-the-rsync-command-running-from-grsync.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/3/32/Output_of_the_rsync_command_running_from_Grsync.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Output_of_the_rsync_command_running_from_Grsync.png",
+  "license": "Public domain",
+  "author": "Software author or developer teamm",
+  "title": ""
+ },
+ "/images/rsync-backup/rsync-backup-with-s3ql.jpg": {
+  "download": "https://live.staticflickr.com/3873/14998096829_d3a64749d0.jpg",
+  "page": "https://www.flickr.com/photos/91795203@N02/14998096829",
+  "license": "BY 2.0",
+  "author": "xmodulo",
+  "title": ""
+ }
+}
