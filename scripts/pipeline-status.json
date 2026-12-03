@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03T12:31:08+09:00",
+ "updated": "2026-12-03T12:36:20+09:00",
  "queue": {
-  "published": 229,
+  "published": 230,
   "rejected": 40,
-  "approved": 54,
+  "approved": 53,
   "deleted": 2
  },
- "today_posts": 1,
+ "today_posts": 2,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "published rsync-differential-backup-guide",
+ "last_result": "published pixel-adaptive-charging-guide",
  "consecutive_failures": 0,
  "current_job": null,
  "last_run": {
