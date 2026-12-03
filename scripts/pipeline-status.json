@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03T12:49:10+09:00",
+ "updated": "2026-12-03T12:55:19+09:00",
  "queue": {
-  "published": 231,
-  "rejected": 39,
+  "published": 232,
+  "rejected": 38,
   "approved": 53,
   "deleted": 2
  },
- "today_posts": 3,
+ "today_posts": 4,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "published geekom-a9-max-daw-load-test",
+ "last_result": "published headphone-stand-desk-organization",
  "consecutive_failures": 0,
  "current_job": null,
  "last_run": {
