@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:55:19+09:00",
+ "updated": "2026-12-05T04:09:38+09:00",
  "items": [
   {
    "category": "gear",
@@ -19392,6 +19392,610 @@
    "id": "2026w49-004",
    "status": "approved",
    "created": "2026-12-01",
+   "retry": 0
+  },
+  {
+   "category": "drink-lab",
+   "new_category": null,
+   "theme": "紅茶の渋みはミルクで和らぐのか、タンニンとカゼインの結合",
+   "angle": "ミルクを入れると紅茶の渋みが減る理由を、茶ポリフェノールと乳タンパク質の結合から確かめる。植物性ミルクとの差も整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "紅茶 ミルク 渋み",
+    "カゼイン タンニン 結合"
+   ],
+   "subjects": [
+    {
+     "name": "紅茶",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12240890/",
+    "https://www.rheologylab.com/astringency-of-tea-and-the-impact-of-plant-based-milk/",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0021967301809535"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Fresh_Milk_Tea_1.jpg/960px-Fresh_Milk_Tea_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Fresh_Milk_Tea_1.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Gaurav Dhwaj Khadka",
+     "title": "Fresh Milk Tea 1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Fresh_Milk_Tea_2.jpg/960px-Fresh_Milk_Tea_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Fresh_Milk_Tea_2.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Gaurav Dhwaj Khadka",
+     "title": "Fresh Milk Tea 2.jpg"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 22,
+    "verifiable": 19,
+    "images": 18,
+    "season": 12,
+    "demand": 7,
+    "amazon": 4,
+    "total": 82
+   },
+   "source_of_idea": "search",
+   "id": "2026w49-005",
+   "status": "approved",
+   "created": "2026-12-05",
+   "retry": 0
+  },
+  {
+   "category": "software",
+   "new_category": null,
+   "theme": "Logic ProのSmart Tempoでテンポの揺れを揃える手順",
+   "angle": "生演奏のテンポ揺れをSmart Tempoで解析し、編集してグリッドに合わせる手順を、設定ごとの挙動とあわせて解説する。",
+   "article_type": "guide",
+   "keywords": [
+    "Logic Pro Smart Tempo 使い方",
+    "テンポ 揺れ 修正"
+   ],
+   "subjects": [
+    {
+     "name": "Logic Pro",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://support.apple.com/en-ca/guide/logicpro/lgcpb7abb9cc/mac",
+    "https://support.apple.com/en-nz/guide/logicpro/lgcp9281e70c/mac",
+    "https://support.apple.com/ar-om/guide/logicpro/lgcp2a428fed/mac"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Control_room%2C_Enrolling_Stones_in_the_Studio%2C_Studio_A%2C_Downtown_Recording_Studio.jpg/960px-Control_room%2C_Enrolling_Stones_in_the_Studio%2C_Studio_A%2C_Downtown_Recording_Studio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Control_room,_Enrolling_Stones_in_the_Studio,_Studio_A,_Downtown_Recording_Studio.jpg",
+     "license": "CC BY 2.0",
+     "author": "Jason Meredith",
+     "title": "Control room, Studio A, Downtown Recording Studio"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Music_Studio_Music_Studio_Sound_Edited_2020_%28taken_on_2016-03-23_15.01.29%2C_edited_on_2019-12-25_18.04.44_by_Mic_JohnsonLP%29.jpg/960px-Music_Studio_Music_Studio_Sound_Edited_2020_%28taken_on_2016-03-23_15.01.29%2C_edited_on_2019-12-25_18.04.44_by_Mic_JohnsonLP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Music_Studio_Music_Studio_Sound_Edited_2020_(taken_on_2016-03-23_15.01.29,_edited_on_2019-12-25_18.04.44_by_Mic_JohnsonLP).jpg",
+     "license": "CC BY 2.0",
+     "author": "Mic JohnsonLP",
+     "title": "Music Studio"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 20,
+    "verifiable": 19,
+    "images": 16,
+    "season": 10,
+    "demand": 8,
+    "amazon": 3,
+    "total": 76
+   },
+   "source_of_idea": "gap",
+   "id": "2026w49-006",
+   "status": "approved",
+   "created": "2026-12-05",
+   "retry": 0
+  },
+  {
+   "category": "setup",
+   "new_category": null,
+   "theme": "PCの熱と排気を机の下でどう逃がすか、冬の暖房とファンの向き",
+   "angle": "机下に置いたPCの排気がこもる条件を整理し、壁との距離・ファンの向き・冬の暖房との兼ね合いを実測前提でまとめる。",
+   "article_type": "guide",
+   "keywords": [
+    "PC 排気 机の下",
+    "PC ファン 向き 冬"
+   ],
+   "subjects": [
+    {
+     "name": "デスクトップPC",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://www.tomshardware.com/how-to/set-up-pc-case-fans-for-airflow-and-performance",
+    "https://www.acegeek.com/article/pc-exhaust-air-desk-placement-wall-clearance",
+    "https://legacy.coolermaster.com/en-us/guide-and-resources/best-pc-fan-setups-and-case-cooling/"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Desk_Setup_%28Unsplash%29.jpg/960px-Desk_Setup_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Desk_Setup_(Unsplash).jpg",
+     "license": "CC0",
+     "author": "Luke Chesser",
+     "title": "Desk Setup"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/2023_Corsair_LL120_RGB_%281%29.jpg/960px-2023_Corsair_LL120_RGB_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:2023_Corsair_LL120_RGB_(1).jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Jacek Halicki",
+     "title": "Corsair LL120 RGB fan"
+    }
+   ],
+   "season": "冬",
+   "score": {
+    "novelty": 19,
+    "verifiable": 18,
+    "images": 18,
+    "season": 14,
+    "demand": 8,
+    "amazon": 7,
+    "total": 84
+   },
+   "source_of_idea": "gap",
+   "id": "2026w49-007",
+   "status": "approved",
+   "created": "2026-12-05",
+   "retry": 0
+  },
+  {
+   "category": "tech",
+   "new_category": null,
+   "theme": "NPU搭載ノートPCの実力、CPU・GPU・NPUでAI処理はどう変わるか",
+   "angle": "同じAI処理をCPU・GPU・NPUで動かしたときの速度と電力を、TOPSの数字だけでなく実用の差として比較する。",
+   "article_type": "comparison",
+   "keywords": [
+    "NPU ノートPC 比較",
+    "CPU GPU NPU AI処理"
+   ],
+   "subjects": [
+    {
+     "name": "Intel Core Ultra",
+     "status": "current",
+     "amazon_asin": null
+    },
+    {
+     "name": "AMD Ryzen AI",
+     "status": "current",
+     "amazon_asin": null
+    },
+    {
+     "name": "Snapdragon X Elite",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://www.hp.com/us-en/tech-takes/components/explainer/what-is-npu-neural-processing-unit-explained.html",
+    "https://www.ibm.com/think/topics/npu-vs-gpu",
+    "https://www.microsoft.com/en-us/windows/business/knowledge-center/comparing-cpu-gpu-and-npu-for-business-decision-makers"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/AI_Accelerator_card.webp/960px-AI_Accelerator_card.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:AI_Accelerator_card.webp",
+     "license": "CC0",
+     "author": "Wikideas1",
+     "title": "AI Accelerator card"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Apple_M5_birimleri_tr.svg/960px-Apple_M5_birimleri_tr.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Apple_M5_birimleri_tr.svg",
+     "license": "CC BY-SA 4.0",
+     "author": "Oğuz Ergin",
+     "title": "Apple M5 block diagram"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 21,
+    "verifiable": 18,
+    "images": 17,
+    "season": 10,
+    "demand": 9,
+    "amazon": 6,
+    "total": 81
+   },
+   "source_of_idea": "news",
+   "id": "2026w49-008",
+   "status": "approved",
+   "created": "2026-12-05",
+   "retry": 0
+  },
+  {
+   "category": "whisky",
+   "new_category": null,
+   "theme": "ウイスキーのテイスティンググラス、形で香りはどう変わるか",
+   "angle": "グラスの広がりと縁の窄まりが香りの立ち方に与える差を、グレンケアン・スニフター・ワイングラスで比べる。",
+   "article_type": "comparison",
+   "keywords": [
+    "ウイスキー グラス 香り",
+    "テイスティンググラス 違い"
+   ],
+   "subjects": [
+    {
+     "name": "グレンケアン グラス",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://whiskyglass.com/the-glass/why-it-works/",
+    "https://www.whiskeymasters.org/scotch-whisky-glass",
+    "https://whiskyedu.org/whisky-tasting-glass/"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Grant%27s_12_year_old_whisky.jpg/960px-Grant%27s_12_year_old_whisky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Grant%27s_12_year_old_whisky.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "JIP",
+     "title": "Grant's 12 year old whisky"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/My_favorite_Single_Malt_whisky_with_tasted_in_Red_wine_glass_in_Melbourne.JPG/960px-My_favorite_Single_Malt_whisky_with_tasted_in_Red_wine_glass_in_Melbourne.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:My_favorite_Single_Malt_whisky_with_tasted_in_Red_wine_glass_in_Melbourne.JPG",
+     "license": "CC BY-SA 4.0",
+     "author": "Pradeepraajkumar1981",
+     "title": "Single malt in a red wine glass"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 18,
+    "verifiable": 18,
+    "images": 17,
+    "season": 11,
+    "demand": 7,
+    "amazon": 8,
+    "total": 79
+   },
+   "source_of_idea": "search",
+   "id": "2026w49-009",
+   "status": "approved",
+   "created": "2026-12-05",
+   "retry": 0
+  },
+  {
+   "category": "drink",
+   "new_category": null,
+   "theme": "冬の自販機、ホットとコールドはいつどう切り替わるのか",
+   "angle": "自販機のホット/コールド切り替えが気温予測とどう結びついているかを、業界資料と販売データから追う。",
+   "article_type": "theme",
+   "keywords": [
+    "自販機 ホット コールド 切り替え",
+    "自動販売機 冬"
+   ],
+   "subjects": [
+    {
+     "name": "自動販売機",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://jvma.or.jp/",
+    "https://j-sda.or.jp/about/comprehensive_measures/weather/kekka08.php",
+    "https://www.enecho.meti.go.jp/category/saving_and_new/saving/enterprise/equipment/council/pdf/070618vending_machines.pdf"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sanyo_SVM-GSP203-E04-24_beverage_vending_machine_of_AGV_in_Taiwan_%28edited%2C_no_background%29.jpg/960px-Sanyo_SVM-GSP203-E04-24_beverage_vending_machine_of_AGV_in_Taiwan_%28edited%2C_no_background%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sanyo_SVM-GSP203-E04-24_beverage_vending_machine_of_AGV_in_Taiwan_(edited,_no_background).jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "Solomon203",
+     "title": "Sanyo beverage vending machine"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Vending_machine%2C_Rostock_%28LRM_20201205_124620%29.jpg/960px-Vending_machine%2C_Rostock_%28LRM_20201205_124620%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Vending_machine,_Rostock_(LRM_20201205_124620).jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Matti Blume",
+     "title": "Vending machine, Rostock"
+    }
+   ],
+   "season": "冬",
+   "score": {
+    "novelty": 21,
+    "verifiable": 17,
+    "images": 18,
+    "season": 14,
+    "demand": 7,
+    "amazon": 2,
+    "total": 79
+   },
+   "source_of_idea": "calendar",
+   "id": "2026w49-010",
+   "status": "approved",
+   "created": "2026-12-05",
+   "retry": 0
+  },
+  {
+   "category": "sakeware",
+   "new_category": null,
+   "theme": "九谷焼のぐい呑み、五彩と金襴手の違い",
+   "angle": "九谷五彩の色使いと、金彩を重ねる金襴手の違いを、ぐい呑み選びの視点から整理する。",
+   "article_type": "comparison",
+   "keywords": [
+    "九谷焼 ぐい呑み",
+    "九谷五彩 金襴手 違い"
+   ],
+   "subjects": [
+    {
+     "name": "九谷焼",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E4%B9%9D%E8%B0%B7%E7%84%BC",
+    "https://kutani-ware.jp/ja/blogs/kutani-ware-magazine/how-to-identify-kutani-features-history-and-appraisal-points",
+    "https://itowocashi.com/blogs/utsuwa-how-to/kutani-ware-dishes"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Charger_with_a_design_of_landscape_and_figures_%28Kutani_ware%29_-_Vanderbilt_Fine_Arts_Gallery_-_1986.052.jpg/960px-Charger_with_a_design_of_landscape_and_figures_%28Kutani_ware%29_-_Vanderbilt_Fine_Arts_Gallery_-_1986.052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Charger_with_a_design_of_landscape_and_figures_(Kutani_ware)_-_Vanderbilt_Fine_Arts_Gallery_-_1986.052.jpg",
+     "license": "Public domain",
+     "author": "Vanderbilt University",
+     "title": "Kutani ware charger"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Hanazume_Japanese_Teacup_by_MUSUBI_KILN_-_51501763966.jpg/960px-Hanazume_Japanese_Teacup_by_MUSUBI_KILN_-_51501763966.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Hanazume_Japanese_Teacup_by_MUSUBI_KILN_-_51501763966.jpg",
+     "license": "CC BY-SA 2.0",
+     "author": "MUSUBI KILN",
+     "title": "Hanazume Kutani teacup"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 18,
+    "verifiable": 17,
+    "images": 18,
+    "season": 12,
+    "demand": 6,
+    "amazon": 7,
+    "total": 78
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w49-011",
+   "status": "approved",
+   "created": "2026-12-05",
+   "retry": 0
+  },
+  {
+   "category": "music",
+   "new_category": null,
+   "theme": "マセオ・パーカーが残したファンクのサックス、JBからプリンスまで",
+   "angle": "2026年12月に死去したマセオ・パーカーの足跡を、ジェームス・ブラウン、パーラメント/ファンカデリック、プリンスとの仕事からたどる。",
+   "article_type": "deep-dive",
+   "keywords": [
+    "マセオ・パーカー ファンク",
+    "ファンク サックス 名演"
+   ],
+   "subjects": [
+    {
+     "name": "Maceo Parker",
+     "status": "reference",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://www.theguardian.com/music/2026/dec/02/maceo-parker-funk-saxophonist-for-james-brown-prince-funkadelic-and-more-dies-aged-83",
+    "https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-dead.html",
+    "https://www.thecurrent.org/feature/2026/12/02/saxophonist-maceo-parker-obituary-played-with-james-brown-parliament-prince"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Maceo_Parker_Saxophone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Maceo_Parker_Saxophone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "MikaV",
+     "title": "Maceo Parker with saxophone"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Maceo_Parker_at_the_Jazz_Caf%C3%A9.jpg/960px-Maceo_Parker_at_the_Jazz_Caf%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Maceo_Parker_at_the_Jazz_Caf%C3%A9.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "FunkyCanute",
+     "title": "Maceo Parker at the Jazz Cafe"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 23,
+    "verifiable": 19,
+    "images": 17,
+    "season": 10,
+    "demand": 7,
+    "amazon": 5,
+    "total": 81
+   },
+   "source_of_idea": "news",
+   "id": "2026w49-012",
+   "status": "approved",
+   "created": "2026-12-05",
+   "retry": 0
+  },
+  {
+   "category": "dev",
+   "new_category": null,
+   "theme": "Gitのrebase --autostash、作業中の変更を退避して取り込む",
+   "angle": "--autostashが何を退避し、rebase後にどう戻すのかを、コンフリクト時を含む手順で整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "git rebase autostash",
+    "git 作業中 変更 退避"
+   ],
+   "subjects": [
+    {
+     "name": "Git",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://git-scm.com/docs/git-rebase",
+    "https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning",
+    "https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/960px-Git-logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Git-logo.svg",
+     "license": "CC BY 3.0",
+     "author": "Jason Long",
+     "title": "Git logo"
+    },
+    {
+     "url": "https://live.staticflickr.com/5110/5571391880_2d4df61cd6_b.jpg",
+     "page": "https://www.flickr.com/photos/52095154@N00/5571391880",
+     "license": "BY-SA 2.0",
+     "author": "txenoo",
+     "title": "Xornadas Libres GPUL 2011 Git"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 19,
+    "verifiable": 19,
+    "images": 16,
+    "season": 9,
+    "demand": 8,
+    "amazon": 2,
+    "total": 73
+   },
+   "source_of_idea": "gap",
+   "id": "2026w49-013",
+   "status": "approved",
+   "created": "2026-12-05",
+   "retry": 0
+  },
+  {
+   "category": "net",
+   "new_category": null,
+   "theme": "Tailscaleで自宅サーバーにつなぐ、ポート開放なしのメッシュVPN",
+   "angle": "ポート開放なしで自宅サーバーへ到達する仕組みを、TailscaleのNAT越えとACLの基本から組み立てる。",
+   "article_type": "guide",
+   "keywords": [
+    "Tailscale 自宅サーバー",
+    "メッシュVPN ポート開放"
+   ],
+   "subjects": [
+    {
+     "name": "Tailscale",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://tailscale.com/kb/1017/install",
+    "https://tailscale.com/blog/how-nat-traversal-works",
+    "https://tailscale.com/kb/1151/what-is-tailscale"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/802.11s_Meshed_Network_Architecture.svg/960px-802.11s_Meshed_Network_Architecture.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:802.11s_Meshed_Network_Architecture.svg",
+     "license": "CC BY-SA 4.0",
+     "author": "Superspritz",
+     "title": "802.11s meshed network architecture"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Einsteinathome_Server_01.jpg/960px-Einsteinathome_Server_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Einsteinathome_Server_01.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Ehrobod01",
+     "title": "Home server"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 20,
+    "verifiable": 19,
+    "images": 16,
+    "season": 9,
+    "demand": 8,
+    "amazon": 4,
+    "total": 76
+   },
+   "source_of_idea": "gap",
+   "id": "2026w49-014",
+   "status": "approved",
+   "created": "2026-12-05",
+   "retry": 0
+  },
+  {
+   "category": "drink-hack",
+   "new_category": null,
+   "theme": "レモンは常温と冷蔵どちらが果汁が多い、絞り方の比較",
+   "angle": "常温に戻す・冷蔵のまま・軽く温めるの3条件で果汁量を比べ、絞り方と保存の注意点までまとめる。",
+   "article_type": "theme",
+   "keywords": [
+    "レモン 常温 冷蔵 果汁",
+    "レモン 絞り方 コツ"
+   ],
+   "subjects": [
+    {
+     "name": "レモン",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ucanr.edu/sites/default/files/2020-08/333872.pdf",
+    "https://www.americastestkitchen.com/articles/8278-get-more-juice-from-lemons",
+    "https://www.townandcountrymag.com/leisure/dining/a12499692/lemon-water-study/"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Juicing_the_lemons_%286027988479%29.jpg/960px-Juicing_the_lemons_%286027988479%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Juicing_the_lemons_(6027988479).jpg",
+     "license": "CC BY 2.0",
+     "author": "Leslie Seaton",
+     "title": "Juicing the lemons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lemon_-_whole_and_split.jpg/960px-Lemon_-_whole_and_split.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lemon_-_whole_and_split.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Ivar Leidus",
+     "title": "Lemon whole and split"
+    }
+   ],
+   "season": "冬",
+   "score": {
+    "novelty": 19,
+    "verifiable": 17,
+    "images": 17,
+    "season": 13,
+    "demand": 7,
+    "amazon": 2,
+    "total": 75
+   },
+   "source_of_idea": "search",
+   "id": "2026w49-015",
+   "status": "approved",
+   "created": "2026-12-05",
    "retry": 0
   }
  ]
