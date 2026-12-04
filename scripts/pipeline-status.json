@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:09:38+09:00",
+ "updated": "2026-12-05T04:10:04+09:00",
  "queue": {
   "published": 232,
   "rejected": 38,
@@ -12,21 +12,24 @@
  "pending_requests": 0,
  "last_result": "published headphone-stand-desk-organization",
  "consecutive_failures": 0,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "topic-topup",
   "label": "ネタ補充",
-  "since": "2026-12-05T04:00:12+09:00",
-  "engine": "big-pickle"
- },
- "last_run": {
-  "job": "x-reply",
-  "label": "X返信",
   "state": "finished",
-  "at": "2026-12-05T04:00:08+09:00",
-  "engine": "gemini",
-  "detail": "[i] 本日の自動返信上限(0件)に達しました。"
+  "at": "2026-12-05T04:10:04+09:00",
+  "engine": "big-pickle",
+  "detail": "stage1 opencode/big-pickle=finished: 内訳: drink-lab / software / setup / tech / whisky / drink / sakeware / music / dev / net / drink-hack 各1件。"
  },
  "recent_runs": [
+  {
+   "job": "topic-topup",
+   "label": "ネタ補充",
+   "state": "finished",
+   "at": "2026-12-05T04:10:04+09:00",
+   "engine": "big-pickle",
+   "detail": "stage1 opencode/big-pickle=finished: 内訳: drink-lab / software / setup / tech / whisky / drink / sakeware / music / dev / net / drink-hack 各1件。"
+  },
   {
    "job": "x-reply",
    "label": "X返信",
@@ -98,14 +101,6 @@
    "at": "2026-12-05T01:45:07+09:00",
    "engine": "gemini",
    "detail": "[i] 本日の自動返信上限(0件)に達しました。"
-  },
-  {
-   "job": "x-follow-dm",
-   "label": "Xフォローお礼DM",
-   "state": "finished",
-   "at": "2026-12-05T01:20:35+09:00",
-   "engine": "gemini",
-   "detail": "[done] フォロバのみ: 3件 / 見送り: 0件"
   }
  ],
  "engine_post": "gemini",
