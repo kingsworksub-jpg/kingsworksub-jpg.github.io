@@ -4948,6 +4948,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-03T12:55:19+09:00"
+  },
+  {
+   "id": "2026w48-026",
+   "category": "essay",
+   "theme": "新雪の朝は音が消える、積雪が街の音を変える仕組み",
+   "slug": "new-snow-sound-absorption",
+   "status": "published",
+   "url": "https://note.com/shining_finger01/n/n7c8b0f5b0a47",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "canonical_url": "https://note.com/shining_finger01/n/n7c8b0f5b0a47",
+   "hatena_entry": null,
+   "note_key": "n7c8b0f5b0a47",
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-05T11:25:00+09:00"
   }
  ]
 }
