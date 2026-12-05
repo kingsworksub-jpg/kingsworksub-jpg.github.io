@@ -117,7 +117,7 @@ canonical_platform: "ameba"
 
 酒を抜きたい日は、トニックを120mlから150mlに増やし、ライムを12mlにすると、甘みの薄い仕上がりになる。色はそのままなので、卓の見た目も揃う。
 
-[Amazonで価格とレビューを見る](https://www.amazon.co.jp/s?k=トニックウォーター&tag=nakimoto1-22)
+[三ツ矢サイダーの価格とレビューをAmazonで見る](https://www.amazon.co.jp/dp/B004P6HUNA?tag=nakimoto1-22)
 
 ## 3本の使い分けは、人数と時間と皿で決める
 

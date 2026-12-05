@@ -19,11 +19,9 @@ canonical_platform: "ameba"
 自分の飲むペースや好む酒質に合わせて器を選べるようになれば、自宅での晩酌はより計画的で心地よい時間になります。手持ちの酒器を見直す際にも、まずは数値を基準に整理しておくと迷いが減ります。それでは、両者の基本データと決定的な違いから確認していきましょう。
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/dp/B079V94X9Q?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/guinomi-vs-ochoko/img1.jpg" alt="陶器製の酒器" width="220" height="150" loading="lazy"></a>
+<img src="/images/guinomi-vs-ochoko/img1.jpg" alt="陶器製の酒器" width="220" height="150" loading="lazy">
 <figcaption>陶器ならではの厚みと存在感を持つ酒器のイメージ<span class="credit">Photo: Ken from Lisle, IL, USA / CC BY 2.0</span></figcaption>
 </figure>
-
-[有田焼 ぐい呑み 青き明星をAmazonで見る →](https://www.amazon.co.jp/dp/B079V94X9Q?tag=nakimoto1-22)
 
 ## 結論と基本データの比較一覧
 
@@ -94,9 +92,7 @@ canonical_platform: "ameba"
 
 また、茶碗よりやや小さいサイズ帯に収まるため、卓上に置いたときの収まりが良く、口径7.3センチメートルの広さによって安定して手に取りやすい点も特徴的です。普段使いの酒器としてだけでなく、見栄えのする有田焼として贈り物や予算に応じたグレードアップの候補にもなります。
 
-※現在の実売価格やセール状況は下のリンクからご確認ください。
-
-[有田焼 ぐい呑み 青き明星のAmazonで価格とレビューを見る](https://www.amazon.co.jp/dp/B079V94X9Q?tag=nakimoto1-22)
+※実売価格やセール状況は、有田焼の窯元や通販サイトで探すと確認しやすくなります。
 
 ## 容量と飲み口で組み立てる実践的な器選びの手順
 

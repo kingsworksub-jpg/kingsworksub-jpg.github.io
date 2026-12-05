@@ -20,11 +20,11 @@ canonical_platform: "ameba"
 本記事では、PEFとPETの数値差、10%という上限の意味、飲料メーカーの実務への影響を順に整理する。専門用語はその都度かみくだくので、容器の話が初めてでも読み進められる。
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=ミネラルウォーター+500ml&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/pef-bottle/pet-bottle-bcrs.jpg" alt="回収マークが付いたペットボトル" width="220" height="150" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/dp/B004P6HUNA?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/pef-bottle/pet-bottle-bcrs.jpg" alt="回収マークが付いたペットボトル" width="220" height="150" loading="lazy"></a>
 <figcaption>回収表示はリサイクル設計の入口<span class="credit">Photo: Robert Sim / CC BY-SA 4.0</span></figcaption>
 </figure>
 
-[Amazonで見る →](https://www.amazon.co.jp/s?k=ミネラルウォーター+500ml&tag=nakimoto1-22)
+[三ツ矢サイダーをAmazonで見る →](https://www.amazon.co.jp/dp/B004P6HUNA?tag=nakimoto1-22)
 
 ## CPBR承認で何が変わったのか
 
@@ -66,11 +66,9 @@ FDCAは植物由来の糖を出発点に合成される。ブリーフが示す�
 もう一つの論点がリサイクル適性だ。バリア性の高さと回収のしやすさは別の話であり、だからこそCPBRの評価が判断材料として効いてくる。
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=ペットボトル+回収ボックス&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/pef-bottle/pet-recycling-container.jpg" alt="ペットボトル回収用の容器" width="220" height="150" loading="lazy"></a>
+<img src="/images/pef-bottle/pet-recycling-container.jpg" alt="ペットボトル回収用の容器" width="220" height="150" loading="lazy">
 <figcaption>回収網に受け入れられるかが普及の分かれ目<span class="credit">Photo: Dafadllyn / CC0</span></figcaption>
 </figure>
-
-[Amazonで価格とレビューを見る](https://www.amazon.co.jp/s?k=ペットボトル+回収ボックス&tag=nakimoto1-22)
 
 ## 混合上限10%という数字の読み方
 
@@ -106,7 +104,7 @@ PEFがこの評価を得たことで、飲料メーカーは「PEFを含むボ�
 
 中身の飲料を選ぶなら、定番の強炭酸水やミネラルウォーターを箱で備えておくと、容器の違いを意識する機会になる。日常の買い物の延長で、素材表示を眺めてみるのも一つの入り口だ。
 
-[強炭酸水をAmazonで探す](https://www.amazon.co.jp/s?k=強炭酸水+500ml+24本&tag=nakimoto1-22)
+[三ツ矢サイダーをAmazonで見る](https://www.amazon.co.jp/dp/B004P6HUNA?tag=nakimoto1-22)
 
 ## よくある誤解と回避策
 
@@ -119,11 +117,11 @@ PEFがこの評価を得たことで、飲料メーカーは「PEFを含むボ�
 回避策はシンプルで、数値の定義と適用条件をセットで確認することに尽きる。「10%」「A」「約10倍」が何を指すのかを押さえれば、誇張された情報に振り回されにくくなる。
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=ミネラルウォーター+箱買い&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/pef-bottle/suntory-natural-water.jpg" alt="国産ミネラルウォーターのペットボトル" width="220" height="150" loading="lazy"></a>
+<img src="/images/pef-bottle/suntory-natural-water.jpg" alt="国産ミネラルウォーターのペットボトル" width="220" height="150" loading="lazy">
 <figcaption>国内の飲料容器はPETが主流で、切り替えは段階的に進む<span class="credit">Photo: HiLens Image Works / CC0</span></figcaption>
 </figure>
 
-[Amazonで価格とレビューを見る](https://www.amazon.co.jp/s?k=ミネラルウォーター+箱買い&tag=nakimoto1-22)
+[三ツ矢サイダーの価格とレビューをAmazonで見る](https://www.amazon.co.jp/dp/B004P6HUNA?tag=nakimoto1-22)
 
 ## どんな飲料・どんな人に向くか
 
