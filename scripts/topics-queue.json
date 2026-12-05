@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:03:10+09:00",
+ "updated": "2026-12-06T04:00:41+09:00",
  "items": [
   {
    "category": "gear",
@@ -20044,6 +20044,59 @@
    "id": "2026w49-015",
    "status": "approved",
    "created": "2026-12-05",
+   "retry": 0
+  },
+  {
+   "category": "sakeware",
+   "new_category": null,
+   "theme": "冬の晩酌を彩る錫器のぐい呑み選び、熱伝導の速さと口当たりの丸さ",
+   "angle": "冬の冷え込む季節に燗酒やぬる燗を美味しく楽しむための錫製ぐい呑みの選び方と特徴を解説する",
+   "article_type": "guide",
+   "keywords": [
+    "錫器 ぐい呑み 選び方",
+    "錫 ぐい呑み 熱伝導",
+    "燗酒 器 おすすめ"
+   ],
+   "subjects": [
+    {
+     "name": "大阪錫器 ぐい呑み",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E9%8C%abal",
+    "https://ja.wikipedia.org/wiki/%E3%81%90%E3%81%84%E9%A3%n",
+    "https://www.osakasuzuki.co.jp/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Bday_sake_set.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bday_sake_set.jpg",
+     "license": "CC BY-SA 2.0",
+     "author": "Matt K from NYMFC"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Blue_stream_sake-set_4cups.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Blue_stream_sake-set_4cups.jpg",
+     "license": "CC BY 2.0",
+     "author": "Ken from Lisle, IL, USA"
+    }
+   ],
+   "season": "冬",
+   "score": {
+    "novelty": 25,
+    "verifiable": 20,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 95
+   },
+   "source_of_idea": "calendar",
+   "id": "2026w49-016",
+   "status": "approved",
+   "created": "2026-12-06",
    "retry": 0
   }
  ]
