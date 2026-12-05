@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:49:33+09:00",
+ "updated": "2026-12-05T11:53:28+09:00",
  "queue": {
   "published": 234,
   "rejected": 37,
@@ -12,7 +12,12 @@
  "pending_requests": 0,
  "last_result": "published suno-class-action-artists-2026",
  "consecutive_failures": 0,
- "current_job": null,
+ "current_job": {
+  "job": "x-follow-dm",
+  "label": "Xフォローお礼DM",
+  "since": "2026-12-05T11:53:28+09:00",
+  "engine": "gemini"
+ },
  "last_run": {
   "job": "x-reply",
   "label": "X返信",
