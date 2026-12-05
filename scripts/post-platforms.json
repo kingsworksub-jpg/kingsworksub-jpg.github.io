@@ -3890,5 +3890,16 @@
   "ameba_entry": null,
   "needs_manual_review": null,
   "updated_at": "2026-12-03T12:55:19+09:00"
+ },
+ "new-snow-sound-absorption": {
+  "title": "新雪が音を飲み込む朝、雪面と気温が静けさを作る仕組み",
+  "platforms": [
+   "note"
+  ],
+  "hatena_entry": null,
+  "note_key": "n7c8b0f5b0a47",
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-05T11:25:27+09:00"
  }
 }
