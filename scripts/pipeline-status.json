@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-05T12:00:16+09:00",
+ "updated": "2026-12-05T12:09:06+09:00",
  "queue": {
-  "published": 235,
-  "rejected": 36,
+  "published": 236,
+  "rejected": 35,
   "approved": 63,
   "deleted": 2
  },
- "today_posts": 2,
+ "today_posts": 3,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "published vibraphone-jazz-four-mallets",
+ "last_result": "published hot-wine-blend-design",
  "consecutive_failures": 0,
  "current_job": null,
  "last_run": {

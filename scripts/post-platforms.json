@@ -3923,5 +3923,16 @@
   "ameba_entry": null,
   "needs_manual_review": null,
   "updated_at": "2026-12-05T11:59:46+09:00"
+ },
+ "hot-wine-blend-design": {
+  "title": "赤ワイン750mlに香辛料は何粒、ホットワインの配合を数字で組み立てる",
+  "platforms": [
+   "hatena"
+  ],
+  "hatena_entry": 14729835035348879106,
+  "note_key": null,
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-05T12:09:06+09:00"
  }
 }

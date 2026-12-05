@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:59:46+09:00",
+ "updated": "2026-12-05T12:09:06+09:00",
  "items": [
   {
    "category": "gear",
@@ -15814,19 +15814,21 @@
     "total": 94
    },
    "id": "2026w48-007",
-   "status": "rejected",
+   "status": "published",
    "created": "2026-11-27",
    "retry": 2,
    "claimed_at": "2026-12-01T17:30:32+09:00",
    "channel": "ameba",
    "platforms": [
-    "ameba"
+    "hatena"
    ],
-   "canonical_platform": "ameba",
+   "canonical_platform": "hatena",
    "content_dir": "culture",
    "slot_time": "17:30",
    "slot_label": "夕: 機材レビュー/学習体験談",
-   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "slug": "hot-wine-blend-design",
+   "published_at": "2026-12-05T12:09:06+09:00"
   },
   {
    "category": "tech",
