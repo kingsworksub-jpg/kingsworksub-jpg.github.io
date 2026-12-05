@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:59:46+09:00",
+ "updated": "2026-12-05T12:00:03+09:00",
  "queue": {
   "published": 235,
   "rejected": 36,
@@ -12,7 +12,12 @@
  "pending_requests": 0,
  "last_result": "published vibraphone-jazz-four-mallets",
  "consecutive_failures": 0,
- "current_job": null,
+ "current_job": {
+  "job": "ppp-reconcile",
+  "label": "プラットフォーム同期",
+  "since": "2026-12-05T12:00:03+09:00",
+  "engine": "none"
+ },
  "last_run": {
   "job": "x-follow-dm",
   "label": "Xフォローお礼DM",
