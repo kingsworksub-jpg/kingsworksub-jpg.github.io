@@ -5020,6 +5020,15 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-05T12:09:06+09:00"
+  },
+  {
+   "id": "2026w48-041",
+   "category": "drink-hack",
+   "theme": "透明な氷は家庭で作れるか、一方向凍結の手順と失敗",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-05T20:00:26+09:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:30:50+09:00",
+ "updated": "2026-12-05T20:00:26+09:00",
  "items": [
   {
    "category": "gear",
@@ -17766,9 +17766,9 @@
     "total": 99
    },
    "id": "2026w48-041",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-11-27",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-05T17:30:50+09:00",
    "channel": "ameba",
    "platforms": [
@@ -17777,7 +17777,8 @@
    "canonical_platform": "ameba",
    "content_dir": "culture",
    "slot_time": "17:30",
-   "slot_label": "夕: 機材レビュー/学習体験談"
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "last_error": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up"
   },
   {
    "category": "drink-hack",
