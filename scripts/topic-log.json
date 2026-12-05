@@ -5056,6 +5056,15 @@
    "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-05T23:03:10+09:00"
+  },
+  {
+   "id": "2026w49-008",
+   "category": "tech",
+   "theme": "NPU搭載ノートPCの実力、CPU・GPU・NPUでAI処理はどう変わるか",
+   "status": "failed",
+   "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-06T07:30:46+09:00"
   }
  ]
 }
