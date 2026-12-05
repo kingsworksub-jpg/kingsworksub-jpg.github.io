@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:00:23+09:00",
+ "updated": "2026-12-05T23:03:10+09:00",
  "items": [
   {
    "category": "gear",
@@ -19644,9 +19644,9 @@
    },
    "source_of_idea": "news",
    "id": "2026w49-008",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-12-05",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-05T23:00:23+09:00",
    "channel": "github",
    "platforms": [
@@ -19655,7 +19655,8 @@
    "canonical_platform": "github",
    "content_dir": "tech",
    "slot_time": "23:00",
-   "slot_label": "就寝前: 検証メモ/個人備忘録(隔日)"
+   "slot_label": "就寝前: 検証メモ/個人備忘録(隔日)",
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
   },
   {
    "category": "whisky",
