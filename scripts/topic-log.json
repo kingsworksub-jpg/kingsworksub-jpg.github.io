@@ -5038,6 +5038,15 @@
    "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-05T21:30:10+09:00"
+  },
+  {
+   "id": "2026w49-012",
+   "category": "music",
+   "theme": "マセオ・パーカーが残したファンクのサックス、JBからプリンスまで",
+   "status": "failed",
+   "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-05T21:31:03+09:00"
   }
  ]
 }
