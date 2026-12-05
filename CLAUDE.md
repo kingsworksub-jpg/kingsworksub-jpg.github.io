@@ -801,6 +801,11 @@ Ameba の `ameba-auto-engage.py` と同じ方式を note / はてなにも追加
 
 | 記事 | はてなブログURL | Entry ID(更新に必要) |
 |---|---|---|
+| 赤ワイン750mlに香辛料は何粒、ホットワインの配合を数字で組み立てる | https://kinbro.hatenablog.com/entry/2026/12/05/120900 | 14729835035348879106 |
+| 金属板の響きから4本マレットへ、ヴィブラフォンがジャズの主役になるまで | https://kinbro.hatenablog.com/entry/2026/12/05/115938 | 14729835035348875209 |
+| Sunoの集団訴訟にThe Chicksら16人、AI音楽の争点は著作権の外へ広がった | https://kinbro.hatenablog.com/entry/2026/12/05/114924 | 14729835035348861556 |
+| ヘッドホンスタンドで机に定位置をつくる、埃とケーブルの絡まりを減らす置き方 | https://kinbro.hatenablog.com/entry/2026/12/03/125512 | 14729835035347868839 |
+| GEEKOM A9 Maxでソフトシンセ200基は鳴るか、実測値から宅録の可否を読む | https://kinbro.hatenablog.com/entry/2026/12/03/124857 | 14729835035347867080 |
 | M5 MacBook AirとUSB-Cハブ・Thunderbolt 4/5の互換性整理：既存機器の流用ポイント | https://kinbro.hatenablog.com/entry/2026/12/02/212239 | 14729835035347606061 |
 | 家庭用ルーターのセキュリティを見直す3つの必須設定と古い機器の判断基準 | https://kinbro.hatenablog.com/entry/2026/11/26/120000 | 6802418398322645607 |
 | MIDIキーボードのデスク寸法整理 | https://kinbro.hatenablog.com/entry/2026/11/23/202550 | 14729835035342969784 |
@@ -1058,6 +1063,7 @@ Ameba の `ameba-auto-engage.py` と同じ方式を note / はてなにも追加
 
 | 記事 | Ameba公開URL | entry_id |
 |---|---|---|
+| ぐい呑みとおちょこの違いを容量・素材で整理、数値に基づく日本酒の器選び | https://ameblo.jp/sfd0501/entry-12986400604.html | 12986400604 |
 | ブラッドオレンジはなぜ酸っぱくないのか、冬のカクテルを3通りに割る | https://ameblo.jp/sfd0501/entry-12986346763.html | 12986346763 |
 | 国産糖から生まれるPEFボトル、PETリサイクルに10%まで混ぜられる理由 | https://ameblo.jp/sfd0501/entry-12986347026.html | 12986347026 |
 | ソニーECM-AX10は、スマホを空間オーディオの録音機にできるか | https://ameblo.jp/sfd0501/entry-12981292027.html | 12981292027 |
@@ -1191,6 +1197,7 @@ note.com には投稿用の公開 API がなく（はてなブログは AtomPub 
 
 | 記事 | note 公開URL | 下書きkey | 状態 |
 |---|---|---|---|
+| 新雪が音を飲み込む朝、雪面と気温が静けさを作る仕組み | https://note.com/shining_finger01/n/n7c8b0f5b0a47 | `n7c8b0f5b0a47` | **公開済(2026-12-05)** |
 | 冬の朝、かじかむ手で木製のトグルを紐に通す。海軍の防寒着が街の日常着になるまで | https://note.com/shining_finger01/n/n6e9215c401a0 | `n6e9215c401a0` | **公開済(2026-12-02)** |
 | ハードバップとブルー・ノート黄金時代 | https://note.com/shining_finger01/n/n4551a5b4bb6d | `n4551a5b4bb6d` | **公開済(2026-09-29)** |
 | ビバップの夜明け — Charlie Parker | https://note.com/shining_finger01/n/n3c57c2555f9a | `n3c57c2555f9a` | **公開済(2026-09-29)** |
