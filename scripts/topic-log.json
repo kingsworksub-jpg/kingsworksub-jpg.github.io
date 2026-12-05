@@ -4984,6 +4984,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-05T11:49:33+09:00"
+  },
+  {
+   "id": "2026w49-001",
+   "category": "music",
+   "theme": "ヴィブラフォンがジャズの主役になるまで、ミルト・ジャクソンとボビー・ハッチャーソンの4本マレット",
+   "slug": "vibraphone-jazz-four-mallets",
+   "status": "published",
+   "url": "https://kinbro.hatenablog.com/entry/14729835035348875209",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "canonical_url": "https://kinbro.hatenablog.com/entry/14729835035348875209",
+   "hatena_entry": "14729835035348875209",
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-05T11:59:46+09:00"
   }
  ]
 }
