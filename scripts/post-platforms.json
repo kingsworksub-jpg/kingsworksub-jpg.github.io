@@ -1124,22 +1124,23 @@
    "ameba"
   ],
   "hatena_entry": "14945776032085501583",
-  "note_key": "nc416005d7ac6",
+  "note_key": "nffe37970fda2",
   "ameba_entry": 12982393451,
   "needs_manual_review": null,
-  "updated_at": "2026-11-24T22:13:27+09:00",
+  "updated_at": "2026-12-05T18:01:41.076730+09:00",
   "title": "アイラの南北で変わる煙の色、5つのピート体験"
  },
  "condenser-mic-5choice-2026": {
   "platforms": [
    "github",
-   "hatena"
+   "hatena",
+   "note"
   ],
   "hatena_entry": "14945776032085534809",
-  "note_key": null,
+  "note_key": "n55f68699b7c6",
   "ameba_entry": null,
-  "needs_manual_review": "カテゴリー上はnoteが想定されますが、entry_idが未記録のため確認できていません。実際にnoteに投稿済みなら、該当IDをpost-platforms.jsonに手動で追記してください。",
-  "updated_at": "2026-11-25T21:14:06+09:00",
+  "needs_manual_review": null,
+  "updated_at": "2026-12-05T18:01:41.076730+09:00",
   "title": "コンデンサーマイク5本比較 — 指向性と電源から選ぶ、宅録の最初の一本"
  },
  "audacity-4-guide-2026": {
@@ -1189,10 +1190,10 @@
    "ameba"
   ],
   "hatena_entry": "14945776032086182149",
-  "note_key": "n5c8b9915d1c1",
+  "note_key": "ncc2afa6c5723",
   "ameba_entry": 12982393102,
   "needs_manual_review": null,
-  "updated_at": "2026-11-24T22:13:27+09:00",
+  "updated_at": "2026-12-05T18:01:41.076730+09:00",
   "title": "シェリー樽のスコッチを5本選ぶなら、オロロソとペドロヒメネスの違いから"
  },
  "headphone-hydrolysis-parts": {
@@ -1268,10 +1269,10 @@
    "ameba"
   ],
   "hatena_entry": "14945776032086463961",
-  "note_key": "n798ebde966de",
+  "note_key": "n75e1f522c110",
   "ameba_entry": 12982392326,
   "needs_manual_review": null,
-  "updated_at": "2026-11-24T22:13:27+09:00",
+  "updated_at": "2026-12-05T18:01:41.076730+09:00",
   "title": "バーボン5本、甘さを決めるのはライ麦の比率と樽の焼き方"
  },
  "launchkey-mk4-key-range": {
@@ -1333,10 +1334,10 @@
    "ameba"
   ],
   "hatena_entry": null,
-  "note_key": "n497b40b8ae89",
+  "note_key": "n6af5308aaedf",
   "ameba_entry": 12982217511,
   "needs_manual_review": null,
-  "updated_at": "2026-11-24T22:13:27+09:00",
+  "updated_at": "2026-12-05T18:01:41.076730+09:00",
   "title": "台湾とインドのウイスキー、熱い土地で樽は速く働く"
  },
  "logic-pro-mac-songwriting-2026": {
@@ -1404,10 +1405,10 @@
    "ameba"
   ],
   "hatena_entry": null,
-  "note_key": "nab5ccca204af",
+  "note_key": "n22cf50279421",
   "ameba_entry": 12982217438,
   "needs_manual_review": null,
-  "updated_at": "2026-11-24T22:13:27+09:00",
+  "updated_at": "2026-12-05T18:01:41.076730+09:00",
   "title": "クラフトコーラの原液は、割る人が最後の調合を担う"
  },
  "nanbu-tetsubin-kanzake-yusen": {
@@ -1417,10 +1418,10 @@
    "ameba"
   ],
   "hatena_entry": null,
-  "note_key": "nb82062a6c3ce",
+  "note_key": "nbcac192ceacb",
   "ameba_entry": 12982392252,
   "needs_manual_review": null,
-  "updated_at": "2026-11-24T22:13:27+09:00",
+  "updated_at": "2026-12-05T18:01:41.076730+09:00",
   "title": "南部鉄器の鉄瓶を燗の湯煎に使うと、なぜ温度が落ちにくいのか"
  },
  "nearfield-monitors-5choice-2026": {
@@ -1487,10 +1488,10 @@
    "ameba"
   ],
   "hatena_entry": null,
-  "note_key": "nd9ffa91f6394",
+  "note_key": "n5887c8779355",
   "ameba_entry": 12982392866,
   "needs_manual_review": null,
-  "updated_at": "2026-11-24T22:13:27+09:00",
+  "updated_at": "2026-12-05T18:01:41.076730+09:00",
   "title": "ウイスキーを年末に贈るなら、化粧箱の1本とアドベントカレンダーは別の買い物"
  },
  "urushi-sakazuki-shu-kuro": {
@@ -1500,10 +1501,10 @@
    "ameba"
   ],
   "hatena_entry": null,
-  "note_key": "n0a6293f2fc7d",
+  "note_key": "naab01558e7b8",
   "ameba_entry": 12982392138,
   "needs_manual_review": null,
-  "updated_at": "2026-11-24T22:13:27+09:00",
+  "updated_at": "2026-12-05T18:01:41.076730+09:00",
   "title": "漆の盃で燗を飲む夜、輪島塗の朱と黒が口当たりを変える"
  },
  "streaming-loudness-normalization-lufs": {
@@ -1844,10 +1845,10 @@
    "ameba"
   ],
   "hatena_entry": null,
-  "note_key": "n693fb248a69a",
+  "note_key": "n9543dd7655b0",
   "ameba_entry": 12982391957,
   "needs_manual_review": null,
-  "updated_at": "2026-11-24T22:13:27+09:00",
+  "updated_at": "2026-12-05T18:01:41.076730+09:00",
   "title": "信楽焼のぐい呑みは、なぜ土のざらつきを残したまま焼かれるのか"
  },
  "demucs-stem-separation-htdemucs-ft-2026": {
@@ -1966,10 +1967,10 @@
    "ameba"
   ],
   "hatena_entry": null,
-  "note_key": "na2cafc0c076f",
+  "note_key": "na2b904073231",
   "ameba_entry": 12982217341,
   "needs_manual_review": null,
-  "updated_at": "2026-11-24T22:13:27+09:00"
+  "updated_at": "2026-12-05T18:01:41.076730+09:00"
  },
  "dither-16bit-noise-shaping-test": {
   "title": "16bit化のディザを3通りで検証、ノイズシェーピングは総量で12dB増えて耳では9dB減る",
@@ -2062,10 +2063,10 @@
    "ameba"
   ],
   "hatena_entry": null,
-  "note_key": "nc19d1427034a",
+  "note_key": "nae7a9a214fb6",
   "ameba_entry": 12982217087,
   "needs_manual_review": null,
-  "updated_at": "2026-11-24T22:13:27+09:00"
+  "updated_at": "2026-12-05T18:01:41.076730+09:00"
  },
  "angels-share-evaporation-essay-2026": {
   "title": "エンジェルズシェアで毎年2%ずつ減る樽、熟成は失う時間でもある",
@@ -2075,10 +2076,10 @@
    "ameba"
   ],
   "hatena_entry": null,
-  "note_key": "nba1ef8ce9ae5",
+  "note_key": "ne1f84727102e",
   "ameba_entry": 12982368887,
   "needs_manual_review": null,
-  "updated_at": "2026-11-24T22:13:27+09:00"
+  "updated_at": "2026-12-05T18:01:41.076730+09:00"
  },
  "new-scotch-distilleries-young-whisky-2026": {
   "title": "新しいスコッチ蒸溜所は12年を待たずに何を売るのか、ハリス島とウルフバーンの答え",
@@ -2088,10 +2089,10 @@
    "ameba"
   ],
   "hatena_entry": null,
-  "note_key": "n9eb0336ae6c3",
+  "note_key": "nf2aee12c01f3",
   "ameba_entry": 12982216971,
   "needs_manual_review": null,
-  "updated_at": "2026-11-24T22:13:27+09:00"
+  "updated_at": "2026-12-05T18:01:41.076730+09:00"
  },
  "video-music-shared-desk-2026": {
   "title": "映像編集とDTMを1つの机で兼ねるなら、画面は縦に積んでスピーカーを外へ逃がす",
@@ -2253,10 +2254,10 @@
    "note"
   ],
   "hatena_entry": null,
-  "note_key": "n09e7f3f9cf03",
+  "note_key": "n364c07211f3b",
   "ameba_entry": null,
   "needs_manual_review": "カテゴリー上はアメブロが想定されますが、entry_idが未記録のため確認できていません。実際にアメブロに投稿済みなら、該当IDをpost-platforms.jsonに手動で追記してください。",
-  "updated_at": "2026-11-05T19:00:10+09:00"
+  "updated_at": "2026-12-05T19:00:21+09:00"
  },
  "python-perceptual-hash-image-compare": {
   "title": "画像の知覚ハッシュをPythonで比べた記録、縮小では動かず左右反転で30ビット変わる",
