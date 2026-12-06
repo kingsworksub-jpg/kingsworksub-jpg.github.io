@@ -107,7 +107,11 @@ STYLE = {
         "display:block;font-weight:700;font-size:0.95rem;line-height:1.4;"
         "color:#222;margin:0 0 6px"
     ),
-    "cta": "display:block;color:#E8590C;font-weight:700;font-size:0.95rem",
+    "cta": (
+        "display:inline-block;background:linear-gradient(135deg,#FF9900,#E8590C);"
+        "color:#fff;font-weight:700;font-size:0.85rem;padding:7px 16px;"
+        "border-radius:999px;margin-top:2px;box-shadow:0 2px 6px rgba(232,89,12,0.3)"
+    ),
     "text_link": "margin:0.6em 0 1.3em;font-size:0.95rem;line-height:1.6",
     "text_anchor": (
         "color:#c2410c;font-weight:600;text-decoration:none;"

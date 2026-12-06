@@ -46,7 +46,7 @@ scheduled_time: "21:30"
 ## 30℃から55℃まで、温度で呼び名が変わる六つの燗
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=%E7%87%97%E5%BE%B3%E5%88%A9&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/kanzake-temp/tokkuri.jpg" alt="竹の葉を藍で描いた白い陶器の徳利が、すだれ状の敷物の上に置かれている" width="750" height="1000" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/dp/B0B11XM7G8?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/kanzake-temp/tokkuri.jpg" alt="竹の葉を藍で描いた白い陶器の徳利が、すだれ状の敷物の上に置かれている" width="750" height="1000" loading="lazy"></a>
 <figcaption>竹の葉を藍で描いた陶器の徳利。首がくびれた形は、湯に沈めたときに口元が湯から出て扱いやすい<span class="credit">Photo: User:Kentin / CC BY-SA 3.0</span></figcaption>
 </figure>
 

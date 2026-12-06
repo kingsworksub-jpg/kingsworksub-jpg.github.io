@@ -73,7 +73,7 @@ scheduled_time: "23:00"
 ## ありまサイダー てっぽう水、毒水と恐れられた炭酸泉から
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=%E3%81%82%E3%82%8A%E3%81%BE%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC+%E3%81%A6%E3%81%A3%E3%81%BD%E3%81%86%E6%B0%B4&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/cider-5/arima-teppo.jpg" alt="ありまサイダー てっぽう水のびん。大砲の絵が描かれたラベルに原材料名と330mlの表示がある" width="562" height="1000" loading="lazy"></a>
+<a href="https://item.rakuten.co.jp/nakae/10003171/" target="_blank" rel="noopener"><img src="/images/cider-5/arima-teppo.jpg" alt="ありまサイダー てっぽう水のびん。大砲の絵が描かれたラベルに原材料名と330mlの表示がある" width="562" height="1000" loading="lazy"></a>
 <figcaption>ありまサイダー てっぽう水。ラベルには大砲の絵と、原材料の「砂糖、酸味料、香料」が見える<span class="credit">Photo: ながいの / <a href="https://www.flickr.com/photos/98189432@N07/29570432286" target="_blank" rel="noopener">CC BY-SA 2.0</a></span></figcaption>
 </figure>
 
@@ -111,7 +111,7 @@ scheduled_time: "23:00"
 ## 奥能登 しおサイダー、ひとつまみの塩が甘さを丸くする
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=%E5%A5%A5%E8%83%BD%E7%99%BB+%E3%81%97%E3%81%8A%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/cider-5/shio-cider.jpg" alt="奥能登地サイダー しおサイダーの青みがかったびん。ねじ蓋で、生成り色のラベルに魚の模様がある" width="750" height="1000" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/dp/B00MHL4EGQ?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/cider-5/shio-cider.jpg" alt="奥能登地サイダー しおサイダーの青みがかったびん。ねじ蓋で、生成り色のラベルに魚の模様がある" width="750" height="1000" loading="lazy"></a>
 <figcaption>奥能登地サイダー しおサイダー。青みがかったびんに、ねじ蓋と生成り色のラベル<span class="credit">Photo: inazakira / <a href="https://www.flickr.com/photos/47573122@N05/15090952022" target="_blank" rel="noopener">CC BY-SA 2.0</a></span></figcaption>
 </figure>
 

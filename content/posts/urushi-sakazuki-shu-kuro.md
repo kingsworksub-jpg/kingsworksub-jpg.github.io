@@ -20,7 +20,7 @@ scheduled_time: "23:00"
 ## 木と漆と布、輪島塗の盃ができるまで
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=%E8%BC%AA%E5%B3%B6%E5%A1%97+%E7%9B%83&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/urushi-sakazuki/wajima-red-bowl.jpg" alt="朱の漆で仕上げた輪島塗の高台付きの椀" width="1000" height="750" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/dp/B0GXG8NKGZ?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/urushi-sakazuki/wajima-red-bowl.jpg" alt="朱の漆で仕上げた輪島塗の高台付きの椀" width="1000" height="750" loading="lazy"></a>
 <figcaption>朱の漆で塗り上げた輪島塗の椀。塗り重ねた面は鏡のようになめらかで、縁の丸みもやわらかい<span class="credit">Photo: yuuki ゆうき(金野裕希) / CC BY-SA 4.0</span></figcaption>
 </figure>
 

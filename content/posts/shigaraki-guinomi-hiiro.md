@@ -45,7 +45,7 @@ scheduled_time: "21:30"
 ## 火色、ビードロ、石はぜ、窯の中で生まれる景色
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=%E4%BF%A1%E6%A5%BD%E7%84%BC+%E3%81%90%E3%81%84%E5%91%91%E3%81%BF&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/shigaraki-guinomi/tea-bowl-edo.jpg" alt="江戸時代の信楽焼の筒形の茶碗。赤褐色の地に白い粒が点々と散っている" width="1000" height="854" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/dp/B087LZCM9X?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/shigaraki-guinomi/tea-bowl-edo.jpg" alt="江戸時代の信楽焼の筒形の茶碗。赤褐色の地に白い粒が点々と散っている" width="1000" height="854" loading="lazy"></a>
 <figcaption>江戸時代の信楽焼の茶碗。右下に向かって赤みが濃くなる火色と、表面に散る長石の白い粒がよく見える<span class="credit">CC0</span></figcaption>
 </figure>
 

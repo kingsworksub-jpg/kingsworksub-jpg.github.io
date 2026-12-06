@@ -47,7 +47,7 @@ OpenColaのレシピは、こうして作ったシロップを炭酸水で5倍�
 ## 伊良コーラ、漢方の工房から始まった原液
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=%E4%BC%8A%E8%89%AF%E3%82%B3%E3%83%BC%E3%83%A9&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
+<a href="https://www.amazon.co.jp/dp/B08MF93RLN?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
 <img src="/images/craft-cola/iyoshi-syrup.jpg" alt="伊良コーラの原液ボトル。100mlと250mlの瓶が並ぶ" width="1000" height="750" loading="lazy">
 </a>
 <figcaption>伊良コーラの原液。カワセミのラベルに「SINCE 1954」とある<span class="credit">Photo: 漱石の猫 / CC BY-SA 4.0</span></figcaption>
@@ -74,7 +74,7 @@ UMAMI COLAは、さらに大胆に甘みの出どころを変えた。砂糖の�
 ## 原液とボトル、割り方を自分で決めるということ
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=%E4%BC%8A%E8%89%AF%E3%82%B3%E3%83%BC%E3%83%A9&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
+<a href="https://www.amazon.co.jp/dp/B08MF93RLN?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
 <img src="/images/craft-cola/iyoshi-cola.jpg" alt="伊良コーラの淡い色の原液ボトル" width="562" height="1000" loading="lazy">
 </a>
 <figcaption>白いラベルの伊良コーラ。季節や限定の原液は色も香りも変わる<span class="credit">Photo: スロッさん / CC BY-SA 4.0</span></figcaption>

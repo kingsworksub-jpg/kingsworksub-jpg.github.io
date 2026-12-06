@@ -63,7 +63,7 @@ scheduled_time: "07:30"
 ## 鉄瓶の湯は、なぜ燗に向くのか
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=%E5%8D%97%E9%83%A8%E9%89%84%E5%99%A8+%E9%89%84%E7%93%B6&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/nanbu-kan/tetsubin-hibachi.jpg" alt="火鉢の炭火にかけられた霰文様の鉄瓶" width="1000" height="750" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/dp/B091BS9VMM?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/nanbu-kan/tetsubin-hibachi.jpg" alt="火鉢の炭火にかけられた霰文様の鉄瓶" width="1000" height="750" loading="lazy"></a>
 <figcaption>火鉢の炭火にかけた霰文様の鉄瓶。弱い火でも湯の温度を保ちやすい<span class="credit">Photo: サフィル / CC BY-SA 4.0</span></figcaption>
 </figure>
 
@@ -80,7 +80,7 @@ scheduled_time: "07:30"
 ## 錆と湯垢、鉄の道具と付き合うということ
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=%E5%8D%97%E9%83%A8%E9%89%84%E5%99%A8+%E9%89%84%E7%93%B6&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/nanbu-kan/nambu-tetsubin.jpg" alt="畳の上に置かれた霰文様の小ぶりな南部鉄器" width="1000" height="750" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/dp/B091BS9VMM?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/nanbu-kan/nambu-tetsubin.jpg" alt="畳の上に置かれた霰文様の小ぶりな南部鉄器" width="1000" height="750" loading="lazy"></a>
 <figcaption>ふたを少しずらした霰文様の南部鉄器。黒い表面は鉄を錆から守るための仕上げだ<span class="credit">Photo: Misakubo / CC BY-SA 3.0</span></figcaption>
 </figure>
 

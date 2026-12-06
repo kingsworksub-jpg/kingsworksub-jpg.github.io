@@ -302,6 +302,24 @@ AMEBA_PICK_DISCLAIMER = "（※画像からAmazonの詳細・購入ページへ�
 AMAZON_CATEGORY_ID = "AZ000001"  # Ameba Pick's fixed id for the Amazon "shop"
 ASIN_RE = re.compile(r"amazon\.co\.jp/dp/([A-Z0-9]{10})")
 
+# 2026-12-06: Amazon誘導(とfigure内の公式サイト誘導)をタップしたくなる「バッジ」の見た目にする。
+# Ameba にはサイトCSSが効かないため、この色・形はすべてインラインstyleで埋め込む。
+BADGE_IMAGE_STYLE = (
+    "display:block;width:100%;box-sizing:border-box;text-align:center;"
+    "background:linear-gradient(135deg,#FF9900,#E8590C);color:#fff;"
+    "font-weight:700;font-size:0.95rem;padding:11px 0;border-radius:8px;"
+    "text-decoration:none;box-shadow:0 3px 10px rgba(232,89,12,0.35);"
+    "margin:0.7em 0 0.2em;letter-spacing:0.02em"
+)
+BADGE_TEXT_STYLE = (
+    "display:inline-block;background:linear-gradient(135deg,#FF9900,#E8590C);"
+    "color:#fff;font-weight:700;font-size:0.95rem;padding:10px 22px;"
+    "border-radius:999px;text-decoration:none;box-shadow:0 3px 10px rgba(232,89,12,0.35);"
+    "letter-spacing:0.02em"
+)
+BADGE_AMAZON_LABEL = "\U0001F6D2 Amazonで見る"
+BADGE_OFFICIAL_LABEL = "\U0001F517 公式サイトで見る"
+
 
 def convert_amazon_links_to_pick(page):
     """Ameba refuses to publish (see publish-time error) any entry whose body contains a plain
@@ -327,12 +345,49 @@ def convert_amazon_links_to_pick(page):
     *text* links (`pickCreative` + `href=""` + data attributes) instead of being stripped.
     That is the same hydration mechanism as the image cards; verify one click on a live
     page after changing this.
+
+    2026-12-06: every image card and "stand-alone" text CTA (a link that is the sole
+    content of its own `<p>`, as opposed to a product-name link inside a summary table
+    or an inline link in running prose) gets a visible button-style badge
+    (BADGE_IMAGE_STYLE / BADGE_TEXT_STYLE) instead of plain colored text or a tiny gray
+    disclaimer line — the plain-text/underline version didn't read as tappable. A
+    `figure.photo` whose link points somewhere other than amazon.co.jp (the "Amazonに
+    商品が無い場合は公式サイトへ" cases) gets the same badge treatment with a
+    "公式サイトで見る" label instead, so every product figure gets a consistent,
+    obviously-tappable call to action.
     """
     counts = page.evaluate(
-        """(disclaimer) => {
+        """({disclaimer, imgBadgeStyle, textBadgeStyle, amazonLabel, officialLabel}) => {
             const ed = window.CKEDITOR.instances['amebloeditor'];
             const doc = ed.document.$;
-            let picked = 0, textPicked = 0, stripped = 0;
+            let picked = 0, textPicked = 0, stripped = 0, officialBadged = 0;
+            // 同じ商品(同じASIN)に対する目立つバッジは記事内で1個だけに抑える。
+            // 画像の回り込み直後にcvr_optimizeのテキストリンクが付く記事では、
+            // さらに手書きのCTA文まで重なって同じ商品のバッジが3連続することがあるため。
+            const badgedAsins = new Set();
+
+            function addDisclaimer(afterNode, parent) {
+                const p = doc.createElement('p');
+                p.setAttribute('style', 'font-size:0.7em;color:#999;margin:0.3em 0 0;text-align:center');
+                p.textContent = disclaimer;
+                if (!afterNode.nextSibling || afterNode.nextSibling.textContent !== disclaimer) {
+                    parent.insertBefore(p, afterNode.nextSibling);
+                }
+            }
+
+            function makeImageBadge(asin, label) {
+                const badge = doc.createElement('a');
+                badge.setAttribute('class', 'pickCreative');
+                badge.setAttribute('data-df-item-id', asin);
+                badge.setAttribute('data-item-id', 'AZ000001');
+                badge.setAttribute('href', '');
+                badge.setAttribute('target', '_blank');
+                badge.setAttribute('rel', 'noopener');
+                badge.setAttribute('style', imgBadgeStyle);
+                badge.textContent = label;
+                return badge;
+            }
+
             doc.querySelectorAll('a[href*="amazon.co.jp"]').forEach(a => {
                 const m = a.href.match(/amazon\\.co\\.jp\\/dp\\/([A-Z0-9]{10})/);
                 const img = a.querySelector('img');
@@ -347,11 +402,23 @@ def convert_amazon_links_to_pick(page):
                     a.removeAttribute('sponsored');
                     const existing = a.style.cssText || '';
                     a.setAttribute('style', existing + ';display:block');
-                    const p = doc.createElement('p');
-                    p.setAttribute('style', 'font-size:0.7em;color:#999;margin:0.2em 0 0;text-align:left');
-                    p.textContent = disclaimer;
-                    if (!a.nextSibling || a.nextSibling.textContent !== disclaimer) {
-                        a.parentNode.insertBefore(p, a.nextSibling);
+                    const fig = a.closest('figure');
+                    // cvr-cta-block のカードは内側に既にバッジ付きCTAを持っている。
+                    // また、同じ商品(同じASIN)のバッジを記事内で既に出した場合も、
+                    // 2個目以降は目立たせず、従来どおりの小さな注記だけに留める。
+                    if (!a.classList.contains('cvr-cta-link') && !badgedAsins.has(m[1])) {
+                        const already = a.nextSibling && a.nextSibling.tagName === 'A' &&
+                            a.nextSibling.getAttribute('data-df-item-id') === m[1];
+                        let badge = already ? a.nextSibling : makeImageBadge(m[1], amazonLabel);
+                        if (!already) a.parentNode.insertBefore(badge, a.nextSibling);
+                        addDisclaimer(badge, a.parentNode);
+                        badgedAsins.add(m[1]);
+                    } else if (!a.classList.contains('cvr-cta-link')) {
+                        // バッジの代わりに、従来どおりの小さな注記だけ付ける
+                        // (この商品は既に別の場所でバッジ化されているため)。
+                        addDisclaimer(a, a.parentNode);
+                    } else {
+                        badgedAsins.add(m[1]);
                     }
                     picked++;
                 } else if (m) {
@@ -365,6 +432,17 @@ def convert_amazon_links_to_pick(page):
                     a.setAttribute('target', '_blank');
                     a.setAttribute('rel', 'noopener');
                     a.removeAttribute('sponsored');
+                    // 単独のCTA段落(段落の中身がこのリンクだけ)だけをバッジ化する。
+                    // まとめ表のセルや、文中の一部としてのリンクはバッジにすると崩れるため素通しする。
+                    // 同じ商品のバッジが既に別の場所にある場合は、2個目以降を目立たせない。
+                    const parentP = a.parentElement;
+                    const isStandaloneCta = parentP && parentP.tagName === 'P' &&
+                        parentP.textContent.trim() === a.textContent.trim();
+                    if (isStandaloneCta && !badgedAsins.has(m[1])) {
+                        a.setAttribute('style', textBadgeStyle);
+                        parentP.style.textAlign = 'center';
+                        badgedAsins.add(m[1]);
+                    }
                     textPicked++;
                 } else {
                     // ASINの無いAmazonリンク(検索フォールバックの /s?k= など)は
@@ -405,30 +483,65 @@ def convert_amazon_links_to_pick(page):
                         a.setAttribute('href', '');
                         a.setAttribute('target', '_blank');
                         a.setAttribute('style', 'display:block');
-                        
+
                         img.parentNode.insertBefore(a, img);
                         a.appendChild(img);
 
-                        const p = doc.createElement('p');
-                        p.setAttribute('style', 'font-size:0.7em;color:#999;margin:0.2em 0 0;text-align:left');
-                        p.textContent = disclaimer;
-                        fig.appendChild(p);
+                        if (!badgedAsins.has(asin)) {
+                            const badge = makeImageBadge(asin, amazonLabel);
+                            fig.appendChild(badge);
+                            addDisclaimer(badge, fig);
+                            badgedAsins.add(asin);
+                        } else {
+                            const p = doc.createElement('p');
+                            p.setAttribute('style', 'font-size:0.7em;color:#999;margin:0.3em 0 0;text-align:center');
+                            p.textContent = disclaimer;
+                            fig.appendChild(p);
+                        }
                         picked++;
                     }
                 });
             }
 
+            // 商品がAmazonに無く、figure の画像が公式サイト等へ(amazon.co.jp以外へ)
+            // リンクしているケースにも、同じ見た目のバッジを付けて一貫性を持たせる。
+            doc.querySelectorAll('figure.photo').forEach(fig => {
+                if (fig.getAttribute('data-pick-skip') === '1') return;
+                const a = fig.querySelector('a');
+                if (!a || a.hasAttribute('data-df-item-id')) return;
+                if (!a.getAttribute('href') || a.href.includes('amazon.co.jp')) return;
+                if (a.getAttribute('data-official-badged') === '1') return;
+                if (!a.querySelector('img')) return;
+                a.setAttribute('data-official-badged', '1');
+                const badge = doc.createElement('a');
+                badge.setAttribute('href', a.getAttribute('href'));
+                badge.setAttribute('target', '_blank');
+                badge.setAttribute('rel', a.getAttribute('rel') || 'noopener');
+                badge.setAttribute('style', imgBadgeStyle);
+                badge.textContent = officialLabel;
+                a.parentNode.insertBefore(badge, a.nextSibling);
+                officialBadged++;
+            });
+
             ed.updateElement();
-            return {picked, textPicked, stripped};
+            return {picked, textPicked, stripped, officialBadged};
         }""",
-        AMEBA_PICK_DISCLAIMER,
+        {
+            "disclaimer": AMEBA_PICK_DISCLAIMER,
+            "imgBadgeStyle": BADGE_IMAGE_STYLE,
+            "textBadgeStyle": BADGE_TEXT_STYLE,
+            "amazonLabel": BADGE_AMAZON_LABEL,
+            "officialLabel": BADGE_OFFICIAL_LABEL,
+        },
     )
     if counts["picked"]:
-        print(f"Amazon画像リンクを{counts['picked']}件 Ameba Pick形式に変換しました。")
+        print(f"Amazon画像リンクを{counts['picked']}件 Ameba Pick形式(バッジ付き)に変換しました。")
     if counts["textPicked"]:
         print(f"Amazonテキストリンクを{counts['textPicked']}件 Ameba Pick形式(テキスト)に変換しました。")
     if counts["stripped"]:
         print(f"ASIN無しのAmazonリンクを{counts['stripped']}件除去しました(Ameba Pick未対応)。")
+    if counts["officialBadged"]:
+        print(f"Amazon以外の商品リンクに{counts['officialBadged']}件バッジを追加しました。")
 
 
 JS_ADMIN_ROWS = """() => {

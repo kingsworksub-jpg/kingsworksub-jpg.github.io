@@ -51,7 +51,7 @@ draft: false
 ## グレンドロナック 12年 — ペドロヒメネスとオロロソを重ねた濃い甘さ
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=GlenDronach+12&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
+<a href="https://www.amazon.co.jp/dp/B0DD3N4YGQ?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
 <img src="/images/sherry-cask/glendronach.jpg" alt="グレンドロナックの4本のボトル、左端が12年" width="539" height="600" loading="lazy">
 </a>
 <figcaption>グレンドロナックの定番4本。左端の赤いラベルが12年<span class="credit">Photo: Thanhtour / <a href="https://commons.wikimedia.org/wiki/File:Ruou_whisky_glendronach.jpg" target="_blank" rel="noopener">CC BY 3.0</a></span></figcaption>
@@ -72,7 +72,7 @@ draft: false
 ## タムデュー 12年 — 全量オロロソ樽、静かに濃いスペイサイド
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=Tamdhu+12&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
+<a href="https://www.amazon.co.jp/dp/B086TW83GZ?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
 <img src="/images/sherry-cask/tamdhu-casks.jpg" alt="タムデュー蒸溜所の建物の前に並ぶ古い樽" width="1000" height="667" loading="lazy">
 </a>
 <figcaption>タムデュー蒸溜所の壁際に並ぶ樽<span class="credit">Photo: Richard Webb / <a href="https://commons.wikimedia.org/wiki/File:Casks,_Tamdhu_Distillery_-_geograph.org.uk_-_6633224.jpg" target="_blank" rel="noopener">CC BY-SA 2.0</a></span></figcaption>
@@ -93,7 +93,7 @@ draft: false
 ## グレンファークラス 12年 — 家族経営が守るリフィル樽の穏やかさ
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=Glenfarclas+12&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
+<a href="https://www.amazon.co.jp/dp/B001HU7SOS?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
 <img src="/images/sherry-cask/glenfarclas-still.jpg" alt="グレンファークラス蒸溜所の前に置かれた大きな銅製ポットスチル" width="1000" height="747" loading="lazy">
 </a>
 <figcaption>グレンファークラス蒸溜所の入口に置かれた銅のポットスチル<span class="credit">Photo: Andrew Abbott / <a href="https://commons.wikimedia.org/wiki/File:Copper_still_at_Glenfarclas_distillery_-_geograph.org.uk_-_3237457.jpg" target="_blank" rel="noopener">CC BY-SA 2.0</a></span></figcaption>
@@ -114,7 +114,7 @@ draft: false
 ## アベラワー 12年 ダブルカスク — バーボン樽と半分ずつの入口
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=Aberlour+12+Double+Cask&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
+<a href="https://www.amazon.co.jp/dp/B009SS9CKY?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
 <img src="/images/sherry-cask/aberlour-distillery.jpg" alt="アベラワー蒸溜所の建物と煙突" width="1000" height="670" loading="lazy">
 </a>
 <figcaption>スペイサイドのアベラワー村にある蒸溜所<span class="credit">Photo: Peter Moore / <a href="https://commons.wikimedia.org/wiki/File:Aberlour_Distillery_-_geograph.org.uk_-_3457838.jpg" target="_blank" rel="noopener">CC BY-SA 2.0</a></span></figcaption>
@@ -135,7 +135,7 @@ draft: false
 ## ダルモア 12年 — 30年もののマトゥサレム樽で仕上げる
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=Dalmore+12&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
+<a href="https://www.amazon.co.jp/dp/B0D3L9CY71?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
 <img src="/images/sherry-cask/dalmore-12.jpg" alt="牡鹿のエンブレムが付いたダルモア 12年のボトル" width="750" height="1000" loading="lazy">
 </a>
 <figcaption>牡鹿の紋章が付いたダルモア 12年<span class="credit">Photo: Keeezawa / <a href="https://commons.wikimedia.org/wiki/File:Dalmore_12yo.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></span></figcaption>
@@ -167,11 +167,11 @@ draft: false
 
 | 銘柄 | 甘さの濃さ | シェリー樽らしさ | 複雑さ | コスパ | 入手性 |
 |---|---|---|---|---|---|
-| [グレンドロナック 12年](https://www.amazon.co.jp/s?k=GlenDronach+12&tag=nakimoto1-22) | 5 | 5 | 4 | 3 | 4 |
-| [タムデュー 12年](https://www.amazon.co.jp/s?k=Tamdhu+12&tag=nakimoto1-22) | 4 | 5 | 3 | 3 | 3 |
-| [グレンファークラス 12年](https://www.amazon.co.jp/s?k=Glenfarclas+12&tag=nakimoto1-22) | 3 | 4 | 4 | 5 | 4 |
-| [アベラワー 12年 ダブルカスク](https://www.amazon.co.jp/s?k=Aberlour+12+Double+Cask&tag=nakimoto1-22) | 3 | 3 | 4 | 5 | 5 |
-| [ダルモア 12年](https://www.amazon.co.jp/s?k=Dalmore+12&tag=nakimoto1-22) | 4 | 2 | 3 | 3 | 5 |
+| [グレンドロナック 12年](https://www.amazon.co.jp/dp/B0DD3N4YGQ?tag=nakimoto1-22) | 5 | 5 | 4 | 3 | 4 |
+| [タムデュー 12年](https://www.amazon.co.jp/dp/B086TW83GZ?tag=nakimoto1-22) | 4 | 5 | 3 | 3 | 3 |
+| [グレンファークラス 12年](https://www.amazon.co.jp/dp/B001HU7SOS?tag=nakimoto1-22) | 3 | 4 | 4 | 5 | 4 |
+| [アベラワー 12年 ダブルカスク](https://www.amazon.co.jp/dp/B009SS9CKY?tag=nakimoto1-22) | 3 | 3 | 4 | 5 | 5 |
+| [ダルモア 12年](https://www.amazon.co.jp/dp/B0D3L9CY71?tag=nakimoto1-22) | 4 | 2 | 3 | 3 | 5 |
 
 ## それで、結局どれを選べばいいのか
 

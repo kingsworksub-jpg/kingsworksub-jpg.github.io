@@ -22,11 +22,11 @@ canonical_platform: "ameba"
 特別な器具は要らない。シェイカーがなくても、密閉できる容器と氷、計量カップがあれば近似できる。まずは設計の考え方から見ていきたい。
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=ブラッドオレンジ+果汁&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/blood-orange-cocktail/blood-orange-spritz.jpg" alt="氷の入ったワイングラスに注がれたブラッドオレンジのスプリッツ" width="220" height="150" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/dp/B0D624NNT8?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/blood-orange-cocktail/blood-orange-spritz.jpg" alt="氷の入ったワイングラスに注がれたブラッドオレンジのスプリッツ" width="220" height="150" loading="lazy"></a>
 <figcaption>赤い果汁は、炭酸で割ると色がよく残る<span class="credit">Photo: Missvain / CC BY 4.0</span></figcaption>
 </figure>
 
-[Amazonで見る →](https://www.amazon.co.jp/s?k=ブラッドオレンジ+果汁&tag=nakimoto1-22)
+[Amazonで見る →](https://www.amazon.co.jp/dp/B0D624NNT8?tag=nakimoto1-22)
 
 ## 酸味が控えめな理由は、配合を決める前に知っておきたい
 
@@ -72,7 +72,7 @@ canonical_platform: "ameba"
 
 ※現在の実売価格やセール状況は下のリンクからご確認ください。
 
-[Amazonで価格とレビューを見る](https://www.amazon.co.jp/s?k=ブラッドオレンジ+果汁&tag=nakimoto1-22)
+[Amazonで価格とレビューを見る](https://www.amazon.co.jp/dp/B0D624NNT8?tag=nakimoto1-22)
 
 ## レシピ1: スプリッツは3:3:1、炭酸は最後の30秒
 
@@ -85,11 +85,11 @@ canonical_platform: "ameba"
 ライムが弱いと感じたら、5mlから8mlへ増やす。ただし10mlを超えるとラズベリー風味が前に出にくくなるので、まずは5mlで一度味を見る。
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=スパークリングワイン+辛口&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/blood-orange-cocktail/blood-orange-spritz-sonoma.jpg" alt="バーのカウンターに置かれたブラッドオレンジのスプリッツ" width="220" height="150" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/dp/B0DR1V11JH?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/blood-orange-cocktail/blood-orange-spritz-sonoma.jpg" alt="バーのカウンターに置かれたブラッドオレンジのスプリッツ" width="220" height="150" loading="lazy"></a>
 <figcaption>注ぐ順番を守ると、色と泡が同時に立つ<span class="credit">Photo: Missvain / CC BY 4.0</span></figcaption>
 </figure>
 
-[Amazonで価格とレビューを見る](https://www.amazon.co.jp/s?k=スパークリングワイン+辛口&tag=nakimoto1-22)
+[Amazonで価格とレビューを見る](https://www.amazon.co.jp/dp/B0DR1V11JH?tag=nakimoto1-22)
 
 ## レシピ2: サワーは9:12:3:1、シェイクは12秒
 
@@ -103,7 +103,7 @@ canonical_platform: "ameba"
 
 この比率は、ウォッカやホワイトラムに置き換えても成立する。蒸留酒の個性が強いものほど、果汁の甘みが緩衝材になる。
 
-[Amazonで価格とレビューを見る](https://www.amazon.co.jp/s?k=ジン+ドライ&tag=nakimoto1-22)
+[Amazonで価格とレビューを見る](https://www.amazon.co.jp/dp/B005Q8FH0O?tag=nakimoto1-22)
 
 ## レシピ3: トニックは1:2、混ぜるのは1回だけ
 
@@ -142,11 +142,11 @@ canonical_platform: "ameba"
 果汁が手に入らない日は、市販のパック果汁で代用できる。炭酸が弱ければ冷えた新しい瓶に替え、開封後は早めに使い切る。特別な器具がなくても、氷と計量カップがあれば十分に再現できる。
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=カクテル+シェイカー&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/blood-orange-cocktail/whiskey-bar-counter.jpg" alt="ボトルが並ぶバーのカウンターと椅子" width="220" height="150" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/dp/B008GOWGV8?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/blood-orange-cocktail/whiskey-bar-counter.jpg" alt="ボトルが並ぶバーのカウンターと椅子" width="220" height="150" loading="lazy"></a>
 <figcaption>道具が揃わなくても、比率と温度で味は整う<span class="credit">Photo: Missvain / CC BY 4.0</span></figcaption>
 </figure>
 
-[Amazonで価格とレビューを見る](https://www.amazon.co.jp/s?k=カクテル+シェイカー&tag=nakimoto1-22)
+[Amazonで価格とレビューを見る](https://www.amazon.co.jp/dp/B008GOWGV8?tag=nakimoto1-22)
 
 ## まとめ
 

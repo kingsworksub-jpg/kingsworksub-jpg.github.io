@@ -34,7 +34,7 @@ draft: false
 ## ラフロイグ 10年 — 沿岸の塩辛さが混じる最強峰
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=Laphroaig+10&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
+<a href="https://www.amazon.co.jp/dp/B0029ZFVVW?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
 <img src="/images/islay/laphroaig-10.jpg" alt="ラフロイグ 10年のボトル" width="1000" height="750" loading="lazy">
 </a>
 <figcaption>ラフロイグ 10年<span class="credit">Photo: JIP / <a href="https://commons.wikimedia.org/wiki/File:Laphroaig_10_year_old_whisky.jpg" target="_blank" rel="noopener">CC BY-SA 3.0</a></span></figcaption>
@@ -55,7 +55,7 @@ draft: false
 ## アードベッグ 10年 — 燻製香の奥に花が咲く
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=Ardbeg+10&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
+<a href="https://www.amazon.co.jp/dp/B08148ZT4L?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
 <img src="/images/islay/ardbeg-10.jpg" alt="アードベッグ 10年のボトル" width="1000" height="750" loading="lazy">
 </a>
 <figcaption>アードベッグ 10年<span class="credit">Photo: JIP / <a href="https://commons.wikimedia.org/wiki/File:Ardbeg_10_years_old_whisky.jpg" target="_blank" rel="noopener">CC BY-SA 3.0</a></span></figcaption>
@@ -76,7 +76,7 @@ draft: false
 ## ボウモア 12年 — スモーキーさとバランスの中庸
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=Bowmore+12&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
+<a href="https://www.amazon.co.jp/dp/B001TP8L3S?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
 <img src="/images/islay/bowmore-12.jpg" alt="ボウモア 12年のボトル" width="1000" height="750" loading="lazy">
 </a>
 <figcaption>ボウモア 12年<span class="credit">Photo: JIP / <a href="https://commons.wikimedia.org/wiki/File:Bowmore_12_years_old_Scotch_whisky.jpg" target="_blank" rel="noopener">CC BY-SA 3.0</a></span></figcaption>
@@ -97,7 +97,7 @@ draft: false
 ## カオル・イーラ 12年 — スモークの後ろの柑橘香
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=Caol+Ila+12&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
+<a href="https://www.amazon.co.jp/dp/B001HU7THE?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
 <img src="/images/islay/caol-ila-12.jpg" alt="カオル・イーラ 12年のボトル" width="1000" height="750" loading="lazy">
 </a>
 <figcaption>カオル・イーラ 12年<span class="credit">Photo: JIP / <a href="https://commons.wikimedia.org/wiki/File:Caol_Ila_12_years_old_whisky.jpg" target="_blank" rel="noopener">CC BY-SA 3.0</a></span></figcaption>
@@ -118,7 +118,7 @@ draft: false
 ## ブルイックラディック ザ・クラシック・ラディ — ピート・フリーの選択肢
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=Bruichladdich+Classic+Laddie&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
+<a href="https://www.amazon.co.jp/dp/B0GL1GDYXB?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
 <img src="/images/islay/bruichladdich-classic.jpg" alt="ブルイックラディック ザ・クラシック・ラディのボトル" width="453" height="1000" loading="lazy">
 </a>
 <figcaption>ブルイックラディック ザ・クラシック・ラディ<span class="credit">Photo: nigab / <a href="https://www.flickr.com/photos/44758619@N08/20098517710" target="_blank" rel="noopener">CC BY 2.0</a></span></figcaption>
@@ -153,11 +153,11 @@ draft: false
 
 | 蒸溜所 | ピート感 | 個性 | 入手性 | コスパ | 入門向き |
 |---|---|---|---|---|---|
-| [Laphroaig 10年](https://www.amazon.co.jp/s?k=Laphroaig+10&tag=nakimoto1-22) | 5 | 5 | 5 | 3 | 2 |
-| [Ardbeg 10年](https://www.amazon.co.jp/s?k=Ardbeg+10&tag=nakimoto1-22) | 4.5 | 4 | 4 | 3.5 | 3.5 |
-| [Bowmore 12年](https://www.amazon.co.jp/s?k=Bowmore+12&tag=nakimoto1-22) | 3.5 | 3.5 | 5 | 4 | 4.5 |
-| [Caol Ila 12年](https://www.amazon.co.jp/s?k=Caol+Ila+12&tag=nakimoto1-22) | 3 | 3.5 | 4 | 4 | 4 |
-| [Bruichladdich Classic Laddie](https://www.amazon.co.jp/s?k=Bruichladdich+Classic+Laddie&tag=nakimoto1-22) | 0.5 | 4 | 4 | 3.5 | 4.5 |
+| [Laphroaig 10年](https://www.amazon.co.jp/dp/B0029ZFVVW?tag=nakimoto1-22) | 5 | 5 | 5 | 3 | 2 |
+| [Ardbeg 10年](https://www.amazon.co.jp/dp/B08148ZT4L?tag=nakimoto1-22) | 4.5 | 4 | 4 | 3.5 | 3.5 |
+| [Bowmore 12年](https://www.amazon.co.jp/dp/B001TP8L3S?tag=nakimoto1-22) | 3.5 | 3.5 | 5 | 4 | 4.5 |
+| [Caol Ila 12年](https://www.amazon.co.jp/dp/B001HU7THE?tag=nakimoto1-22) | 3 | 3.5 | 4 | 4 | 4 |
+| [Bruichladdich Classic Laddie](https://www.amazon.co.jp/dp/B0GL1GDYXB?tag=nakimoto1-22) | 0.5 | 4 | 4 | 3.5 | 4.5 |
 
 ピーティウイスキーは「煙臭い」という先入観で敬遠されることもあるが、蒸溜所ごとの違いを知ると、その奥深さが見える。南東岸の個性か、中央のバランスか、北東の軽やかさか、西のクリーンさか——最初の一本を選ぶときは、この5つの選択肢の中から、自分の好みに合うタイプを探してみてはどうだろうか。
 

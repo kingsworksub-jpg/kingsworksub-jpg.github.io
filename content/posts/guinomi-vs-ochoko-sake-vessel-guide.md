@@ -62,11 +62,11 @@ canonical_platform: "ameba"
 この語源の考え方からも分かるとおり、ぐい呑みは指先だけで支えるよりも、手のひらや指全体を使ってしっかりとホールド（保持）する所作に馴染む形状です。おちょこに比べて器の体積や自重が増える分、手にしたときの安定感が高まり、一口ごとの動作にも落ち着きが生まれます。
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=%E3%81%8A%E3%81%A1%E3%82%87%E3%81%93+%E3%81%90%E3%81%84%E5%91%91%E3%81%BF&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/guinomi-vs-ochoko/img2.jpg" alt="陶器の器" width="220" height="150" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/dp/B071H8GJ8J?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/guinomi-vs-ochoko/img2.jpg" alt="陶器の器" width="220" height="150" loading="lazy"></a>
 <figcaption>素材や形状によって口当たりと飲み心地が変わる酒器の例<span class="credit">Photo: Ken from Lisle, IL, USA / CC BY 2.0</span></figcaption>
 </figure>
 
-[おちょこ・ぐい呑みの価格とレビューをAmazonで見る](https://www.amazon.co.jp/s?k=%E3%81%8A%E3%81%A1%E3%82%87%E3%81%93+%E3%81%90%E3%81%84%E5%91%91%E3%81%BF&tag=nakimoto1-22)
+[おちょこ・ぐい呑みの価格とレビューをAmazonで見る](https://www.amazon.co.jp/dp/B071H8GJ8J?tag=nakimoto1-22)
 
 また、1合（約180ミリリットル）を飲み切るまでの杯数比で見ると、おちょこでは約4〜5杯分の注ぎ直しが必要になります。対して80〜100ミリリットルのぐい呑みであれば約2杯前後で1合に達するため、注ぎ足す頻度を抑えながら自分のペースで飲み進めたい場合に適しています。
 
@@ -130,4 +130,4 @@ canonical_platform: "ameba"
 
 なお、おちょこやぐい呑みとあわせて使う徳利（とっくり）や片口（かたくち）などの注ぎ器も同時に整えておくと、1回あたりに注ぐ量の管理や食卓での取り回しが一段とスムーズになります。関連する酒器もあわせて確認し、自分の飲み方に合った組み合わせを揃えてみてください。
 
-[日本酒用の徳利・片口をAmazonで探す](https://www.amazon.co.jp/s?k=%E6%97%A5%E6%9C%AC%E9%85%92+%E5%BE%B3%E5%88%A9+%E7%89%87%E5%8F%A3&tag=nakimoto1-22)
+[日本酒用の徳利・片口をAmazonで探す](https://www.amazon.co.jp/dp/B0816MSR3T?tag=nakimoto1-22)

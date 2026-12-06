@@ -107,7 +107,7 @@ scheduled_time: "21:30"
 ## ロット40、ライ麦100%を銅の単式蒸溜器で
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=Lot+No.40+%E3%83%A9%E3%82%A4+%E3%82%A6%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%BC&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">
+<a href="https://pernod-ricard.com/brands/lot-no-40" target="_blank" rel="noopener">
 <img src="/images/canadian-whisky/lot40.jpg" alt="ロット40 ライウイスキーのボトル2本" width="750" height="1000" loading="lazy">
 </a>
 <figcaption>斜めに貼られたラベルに「100% RYE」と「COPPER POT DISTILLED」の文字<span class="credit">Photo: Belenois / <a href="https://commons.wikimedia.org/wiki/File:Lot40whisky.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></span></figcaption>
@@ -168,7 +168,7 @@ scheduled_time: "21:30"
 |---|---|---|---|---|---|
 | [カナディアンクラブ](https://www.amazon.co.jp/dp/B07P6ZPZ6C?tag=nakimoto1-22) | 5 | 2 | 3 | 5 | 5 |
 | [クラウンローヤル デラックス](https://www.amazon.co.jp/dp/B0918YX5JQ?tag=nakimoto1-22) | 4 | 2 | 4 | 4 | 3 |
-| [ロット40](https://www.amazon.co.jp/s?k=Lot+No.40+%E3%83%A9%E3%82%A4+%E3%82%A6%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%BC&tag=nakimoto1-22) | 2 | 5 | 3 | 4 | 2 |
+| [ロット40](https://pernod-ricard.com/brands/lot-no-40) | 2 | 5 | 3 | 4 | 2 |
 | [アルバータ・プレミアム](https://albertadistillers.com/our-brands/alberta-premium) | 4 | 4 | 2 | 4 | 1 |
 
 ## それで、結局どれを選べばいいのか
