@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:30:21+09:00",
+ "updated": "2026-12-06T21:30:47+09:00",
  "items": [
   {
    "category": "gear",
@@ -19890,9 +19890,9 @@
    },
    "source_of_idea": "news",
    "id": "2026w49-012",
-   "status": "in_progress",
+   "status": "rejected",
    "created": "2026-12-05",
-   "retry": 1,
+   "retry": 2,
    "claimed_at": "2026-12-06T21:30:21+09:00",
    "channel": "note",
    "platforms": [
