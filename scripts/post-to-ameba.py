@@ -56,6 +56,7 @@ from playwright.sync_api import sync_playwright
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from affiliate_tag import rewrite_for  # noqa: E402
+from ameba_figures import stack_figures  # noqa: E402
 from cvr_optimize import optimize as cvr_optimize  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -143,16 +144,19 @@ AMEBA_FIGURE_IMG_WIDTH = 220
 
 
 def shrink_figure_img_attrs(html, target_width=AMEBA_FIGURE_IMG_WIDTH):
-    """Rewrite width/height on <img> inside .photo figures down to the float's real display
-    size (220px, see figures.css / hatena_figures.py's FIG_STYLE).
+    """Rewrite width/height on <img> inside .photo figures down to a target display size.
 
-    Ameba's own lazy-load rewriter (added on save: data-src + a placeholder SVG) looks at the
-    img's width/height *attributes*, not our inline float CSS, to decide layout. A large
-    attribute (e.g. the image's native 750x1000 from fetch_image.py) makes it pick
-    data-amb-layout="fill-width" and stretch the image to the full column width, breaking the
-    float and overlapping the text that was supposed to wrap beside it (seen 2026-10-11 on
-    non-alcohol-beer-5choice-2026's mobile rendering). Site/Hatena render fine regardless since
-    their CSS constrains the box; only Ameba needs the attributes themselves shrunk.
+    Historical note (2026-10-11): Ameba's own lazy-load rewriter (added on save: data-src +
+    a placeholder SVG) looks at the img's width/height *attributes*, not inline CSS, to
+    decide layout. A large attribute (e.g. the image's native 750x1000 from
+    fetch_image.py) made it pick data-amb-layout="fill-width" and stretch the image to the
+    full column width, breaking the float and overlapping the text that was supposed to
+    wrap beside it.
+
+    As of 2026-12-06, `render_body_html()` no longer floats figures for Ameba at all (see
+    `ameba_figures.stack_figures()` -- floats turned out to collide with Ameba's own
+    in-article ad injection). This function is kept only for the one-off batch scripts
+    under data/ that still import it directly; the main pipeline no longer calls it.
     """
 
     def fix_img(m):
@@ -209,13 +213,14 @@ def render_body_html(slug, cvr=True):
                 break
         if py is None:
             py = sys.executable
-        for helper in ("hatena_banner.py", "hatena_figures.py"):
-            body = subprocess.run(
-                [py, os.path.join(BASE, "scripts", helper)],
-                input=body.encode("utf-8"),
-                capture_output=True, check=True,
-            ).stdout.decode("utf-8")
-        body = shrink_figure_img_attrs(body)
+        body = subprocess.run(
+            [py, os.path.join(BASE, "scripts", "hatena_banner.py")],
+            input=body.encode("utf-8"),
+            capture_output=True, check=True,
+        ).stdout.decode("utf-8")
+        # Figures are rendered as non-floating, centered blocks for Ameba (not the
+        # left/right float used on the site and Hatena) -- see ameba_figures.py for why.
+        body = stack_figures(body)
         body = rewrite_for(body, "ameba")
         return body
     finally:

@@ -1060,6 +1060,23 @@ Ameba の `ameba-auto-engage.py` と同じ方式を note / はてなにも追加
   `shrink_figure_img_attrs()` が `.photo` figure内の `<img>` の `width`/`height` 属性を220px相当(アスペクト比維持)に
   縮小してから `setData()` する(サイト本体・はてな向けのmarkdown/HTMLは変更不要、Ameba用のレンダリングだけに適用)。
   **新しいAmeba記事を書くたびに意識する必要はない**(`render_body_html()` 内で自動適用される)。
+- **画像の回り込み(float)をAmeba公式広告が覆い隠す不具合(2026-12-06、ユーザー報告のスクリーンショットで発覚 → 同日修正)**:
+  上記の220px floatはモバイルの表示崩れは直したが、別の問題が残っていた。Amebaは`in-article-injected-ad-*`
+  (SP_InreadPanel/PC_InreadPanel)という広告枠を、本文の文字数オフセットに基づいて記事のDOMへ直接挿入する
+  ——このときこちらのfloatがまだ有効かどうかは一切考慮しない。非配置のfloatは「同じ積み重ね文脈内のブロック要素より後、
+  インラインレベル要素より前」に描画される(CSS2.1 Appendix E)。AmebaのSP版インリード広告はinline-level(iframe)
+  なので、広告の挿入位置がfloat中の画像のY座標と重なると、**広告がfloatの上に描画されて写真の一部を覆い隠す**
+  (2026-12-06にモバイルで実機確認: `photo photo--right` の矩形と`in-article-injected-ad-*`の矩形が完全に重なっていた)。
+  広告がどの文字数で挿入されるかはこちらで制御できないため、float自体をやめるのが唯一の確実な対策。
+  **noteがfloat非対応で縦積みにしている前例(「note は float 非対応のため縦積み(既知の挙動でOK)」)と同じ発想で、
+  Amebaもfloatをやめた**。`scripts/ameba_figures.py`(`stack_figures()`)が`.photo photo--left/right`を
+  `display:block;max-width:320px;margin:0 auto;text-align:center`の非float・中央寄せブロックに変換し、
+  `render_body_html()`は従来の`hatena_figures.py`(float化)ではなくこちらを呼ぶように変更した。
+  `shrink_figure_img_attrs()`は廃止ではなく温存(`data/update_amazon_link_articles.py`等の過去の一回限りスクリプトが
+  直接importしているため)だが、メインの投稿パイプラインからは呼ばれなくなった。
+  **2026-12-06に、当時Ameba配信対象だった全41記事を`--update-entry`で再公開して適用済み**
+  (対象は`scripts/post-platforms.json`の`ameba_entry`が設定されている記事。詳細はgit履歴参照)。
+  **新しいAmeba記事を書くたびに意識する必要はない**(`render_body_html()` 内で自動適用される)。
 
 | 記事 | Ameba公開URL | entry_id |
 |---|---|---|
