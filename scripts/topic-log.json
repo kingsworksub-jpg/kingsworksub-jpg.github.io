@@ -5083,6 +5083,15 @@
    "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-06T20:00:23+09:00"
+  },
+  {
+   "id": "2026w49-010",
+   "category": "drink",
+   "theme": "冬の自販機、ホットとコールドはいつどう切り替わるのか",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-06T21:30:10+09:00"
   }
  ]
 }
