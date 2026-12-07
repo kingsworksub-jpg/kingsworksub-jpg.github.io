@@ -5119,6 +5119,15 @@
    "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-07T12:00:24+09:00"
+  },
+  {
+   "id": "2026w49-007",
+   "category": "setup",
+   "theme": "PCの熱と排気を机の下でどう逃がすか、冬の暖房とファンの向き",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-07T17:30:19+09:00"
   }
  ]
 }
