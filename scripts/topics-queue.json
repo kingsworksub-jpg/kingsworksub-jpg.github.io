@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:00:55+09:00",
+ "updated": "2026-12-07T23:14:16+09:00",
  "items": [
   {
    "category": "gear",
@@ -11453,9 +11453,9 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w45-008",
-   "status": "in_progress",
+   "status": "rejected",
    "created": "2026-11-08",
-   "retry": 1,
+   "retry": 2,
    "claimed_at": "2026-12-07T23:00:55+09:00",
    "channel": "github",
    "platforms": [
@@ -11465,7 +11465,7 @@
    "content_dir": "tech",
    "slot_time": "23:00",
    "slot_label": "就寝前: 検証メモ/個人備忘録(隔日)",
-   "last_error": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up"
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
   },
   {
    "category": "net",
