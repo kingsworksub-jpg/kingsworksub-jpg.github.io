@@ -1,21 +1,27 @@
 {
-  "generated_at": "2026-11-30T11:24:50+09:00",
+  "generated_at": "2026-12-07T11:14:06+09:00",
   "source_csv": "scripts/p0-sc.csv",
   "source_query_csv": "scripts/p0-sc-queries.csv",
   "aggregate_unit": "page",
   "encoding": "utf-8-sig",
   "per_page": {
     "sony-pslx3bt-deep-dive-2026": {
-      "impressions": 19,
-      "clicks": 4,
-      "ctr": 21.05,
-      "position": 6.0
+      "impressions": 13,
+      "clicks": 2,
+      "ctr": 15.38,
+      "position": 13.7
     },
     "at-lp120xusb-deep-dive-2026": {
-      "impressions": 5,
+      "impressions": 3,
       "clicks": 1,
-      "ctr": 20.0,
-      "position": 5.0
+      "ctr": 33.33,
+      "position": 7.0
+    },
+    "green-cola-deep-dive-2026": {
+      "impressions": 34,
+      "clicks": 1,
+      "ctr": 2.94,
+      "position": 8.7
     },
     "anime-and-jazz": {
       "impressions": 3,
@@ -23,35 +29,17 @@
       "ctr": 0.0,
       "position": 23.0
     },
-    "arita-enka-sake-set-deep-dive-2026": {
-      "impressions": 1,
-      "clicks": 0,
-      "ctr": 0.0,
-      "position": 10.0
-    },
     "arita-ware-guinomi-guide": {
       "impressions": 4,
       "clicks": 0,
       "ctr": 0.0,
       "position": 80.2
     },
-    "ballantines-finest-deep-dive-2026": {
-      "impressions": 1,
+    "bodum-douro-carafe-deep-dive-2026": {
+      "impressions": 2,
       "clicks": 0,
       "ctr": 0.0,
       "position": 8.0
-    },
-    "bodum-douro-carafe-deep-dive-2026": {
-      "impressions": 4,
-      "clicks": 0,
-      "ctr": 0.0,
-      "position": 8.2
-    },
-    "condenser-mic-5choice-2026": {
-      "impressions": 1,
-      "clicks": 0,
-      "ctr": 0.0,
-      "position": 7.0
     },
     "crystal-spark-grape-deep-dive-2026": {
       "impressions": 2,
@@ -71,12 +59,6 @@
       "ctr": 0.0,
       "position": 25.3
     },
-    "green-cola-deep-dive-2026": {
-      "impressions": 20,
-      "clicks": 0,
-      "ctr": 0.0,
-      "position": 10.2
-    },
     "islay-malt-5choice-2026": {
       "impressions": 3,
       "clicks": 0,
@@ -84,16 +66,10 @@
       "position": 2.3
     },
     "jazz-festivals-2026": {
-      "impressions": 11,
+      "impressions": 7,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 9.9
-    },
-    "jazz-shoes-trend-2026": {
-      "impressions": 2,
-      "clicks": 0,
-      "ctr": 0.0,
-      "position": 3.0
+      "position": 11.0
     },
     "jazz-standard-memorization-guide-2026": {
       "impressions": 1,
@@ -102,10 +78,10 @@
       "position": 70.0
     },
     "jazz-style-fashion-revival-2026": {
-      "impressions": 3,
+      "impressions": 1,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 5.3
+      "position": 8.0
     },
     "mitsuya-cider-zero-deep-dive-2026": {
       "impressions": 2,
@@ -114,10 +90,10 @@
       "position": 9.5
     },
     "modal-jazz-challenge": {
-      "impressions": 3,
+      "impressions": 2,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 14.3
+      "position": 18.0
     },
     "one-room-streaming-setup-2026": {
       "impressions": 1,
@@ -138,10 +114,10 @@
       "position": 71.0
     },
     "piano-practice-apps-3choice-2026": {
-      "impressions": 5,
+      "impressions": 3,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 3.8
+      "position": 3.7
     },
     "rc-20-retro-color-v2": {
       "impressions": 3,
@@ -150,22 +126,22 @@
       "position": 20.3
     },
     "record-stylus-lifespan-guide-2026": {
-      "impressions": 5,
+      "impressions": 2,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 8.8
+      "position": 6.0
     },
-    "statement-hat-trends-autumn-2026": {
+    "taiwan-india-whisky-climate-2026": {
       "impressions": 3,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 6.7
+      "position": 28.7
     },
-    "taiwan-india-whisky-climate-2026": {
-      "impressions": 5,
+    "two-factor-auth-migration-guide": {
+      "impressions": 1,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 23.2
+      "position": 9.0
     },
     "yawaragi-mizu-sake-guide-2026": {
       "impressions": 1,
@@ -251,7 +227,7 @@
       "impressions": 3,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 34.0
+      "position": 28.7
     }
   },
   "articles": {
@@ -260,9 +236,18 @@
       "title": "ウイスキーを年末に贈るなら、化粧箱の1本とアドベントカレンダーは別の買い物",
       "date": "2026-10-10T21:30:00+09:00",
       "description": "12月が近づくと、化粧箱入りのウイスキーとアドベントカレンダーが店頭に並ぶ。人に贈る1本は相手の好みと箱の見せ方で選び、自分用は小瓶で崩して試す。お歳暮の時期とのし、ミニチュアの詰め合わせ、グラスの添え方まで、年末の買い方を整理する。",
-      "asins": 1,
-      "search_links": 5,
+      "asins": 6,
+      "search_links": 0,
       "amazon_links": 6
+    },
+    "geekom-a9-max-daw-load-test": {
+      "slug": "geekom-a9-max-daw-load-test",
+      "title": "GEEKOM A9 Maxでソフトシンセ200基は鳴るか、実測値から宅録の可否を読む",
+      "date": "2026-12-03T12:44:27+09:00",
+      "description": "GEEKOM A9 Maxでソフトシンセ200基を鳴らせるのか、実測値と公式仕様から宅録の限界を読み解きます。CPU使用率の推移、バッファ設定とレイテンシーの関係、32GBメモリの壁、DPCレイテンシーを整理し、判断基準を示します。",
+      "asins": 0,
+      "search_links": 7,
+      "amazon_links": 7
     },
     "angels-share-evaporation-essay-2026": {
       "slug": "angels-share-evaporation-essay-2026",
@@ -665,9 +650,9 @@
       "title": "シェリー樽のスコッチを5本選ぶなら、オロロソとペドロヒメネスの違いから",
       "date": "2026-10-05T00:30:00+09:00",
       "description": "シェリー樽で熟成したスコッチの甘さは、どの酒精強化ワインを樽に染み込ませたかで変わる。オロロソとペドロヒメネス、欧州オークと米国オーク、全量シェリー樽か二種併用か。1万円前後までで違いを飲み分けられる12年もの5本を軸に整理する。",
-      "asins": 2,
-      "search_links": 10,
-      "amazon_links": 12
+      "asins": 7,
+      "search_links": 0,
+      "amazon_links": 7
     },
     "jazz-masterpieces-beginner": {
       "slug": "jazz-masterpieces-beginner",
@@ -737,9 +722,9 @@
       "title": "びんのサイダーはなぜ懐かしい味がするのか。三ツ矢・有馬・養老など5本の甘さと香りを比べる",
       "date": "2026-11-04T23:00:00+09:00",
       "description": "三ツ矢サイダー、ありまサイダー てっぽう水、養老サイダー、奥能登のしおサイダー、片浦レモンサイダー。王冠やねじ蓋のびんに入った5本を、甘味料の種類、酸味と香りの組み立て、100mlあたりの成分から比べ、懐かしさがどこから来るのかを整理する。",
-      "asins": 2,
-      "search_links": 2,
-      "amazon_links": 4
+      "asins": 3,
+      "search_links": 0,
+      "amazon_links": 3
     },
     "compass-box-10-year-age-statement-2026": {
       "slug": "compass-box-10-year-age-statement-2026",
@@ -804,6 +789,15 @@
       "search_links": 0,
       "amazon_links": 1
     },
+    "vibraphone-jazz-four-mallets": {
+      "slug": "vibraphone-jazz-four-mallets",
+      "title": "金属板の響きから4本マレットへ、ヴィブラフォンがジャズの主役になるまで",
+      "date": "2026-12-05T11:52:26+09:00",
+      "description": "アルミニウムの音板と共鳴管が音を作るヴィブラフォン。1920年代の発明から、ミルト・ジャクソンが2本マレットで歌い、ボビー・ハッチャーソンが4本マレットで和声を弾くまでを、楽器の仕組みと録音の背景から、その流れを辿ります。",
+      "asins": 0,
+      "search_links": 8,
+      "amazon_links": 8
+    },
     "crystal-spark-grape-deep-dive-2026": {
       "slug": "crystal-spark-grape-deep-dive-2026",
       "title": "香りだけで満足できるか？CRYSTAL SPARK グレープソーダの無糖設計",
@@ -821,6 +815,15 @@
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
+    },
+    "pixel-adaptive-charging-guide": {
+      "slug": "pixel-adaptive-charging-guide",
+      "title": "Pixelの充電を長持ちさせる、アダプティブ充電と80%制限の使い分け",
+      "date": "2026-12-03T12:32:14+09:00",
+      "description": "Google Pixelのアダプティブ充電が働く条件を、公式説明と実測値から整理する。約14日の学習、旅行時の例外、80%に制限との違い、10回に1回のフル充電、Extreme Chargingの温度まで、設定の判断材料をまとめた。迷ったときの選び方も示す。",
+      "asins": 0,
+      "search_links": 4,
+      "amazon_links": 4
     },
     "scotch-whisky-5choice-2026": {
       "slug": "scotch-whisky-5choice-2026",
@@ -857,6 +860,15 @@
       "asins": 4,
       "search_links": 0,
       "amazon_links": 4
+    },
+    "rsync-differential-backup-guide": {
+      "slug": "rsync-differential-backup-guide",
+      "title": "外付けSSDを毎回コピーしない、rsync差分バックアップの組み立て方",
+      "date": "2026-12-03T12:23:01+09:00",
+      "description": "rsyncの--archiveと--deleteで、外付けSSDへのバックアップを差分だけ更新する手順を整理します。末尾スラッシュの違い、--dry-runでの確認、FATの時刻ずれ、--link-destによる世代保存までを扱います。",
+      "asins": 0,
+      "search_links": 0,
+      "amazon_links": 0
     },
     "dtm-backup-3-2-1-ssd-hdd-cloud-2026": {
       "slug": "dtm-backup-3-2-1-ssd-hdd-cloud-2026",
@@ -899,8 +911,8 @@
       "title": "漆の盃で燗を飲む夜、輪島塗の朱と黒が口当たりを変える",
       "date": "2026-10-10T23:00:00+09:00",
       "description": "漆の盃は木地に漆を何度も塗り重ねた器で、唇に当たる感触も熱の伝わり方もガラスや磁器とは違う。輪島塗の124の工程と地の粉、朱と黒の顔料の違い、江戸の蒔絵の盃と盃台、燗酒に使うときの毎日の手入れと修理までを、順にたどっていく。",
-      "asins": 1,
-      "search_links": 1,
+      "asins": 2,
+      "search_links": 0,
       "amazon_links": 2
     },
     "free-plugin-mix-eq-comp-reverb-2026": {
@@ -992,6 +1004,15 @@
       "asins": 2,
       "search_links": 2,
       "amazon_links": 4
+    },
+    "blood-orange-cocktail-winter-recipes": {
+      "slug": "blood-orange-cocktail-winter-recipes",
+      "title": "ブラッドオレンジはなぜ酸っぱくないのか、冬のカクテルを3通りに割る",
+      "date": "2026-12-02T21:35:04+09:00",
+      "description": "冬に出回るブラッドオレンジは、酸味が控えめで甘みがあり、ラズベリーのような風味を持つ柑橘です。品種とアントシアニンの話から、ライムやレモンで酸味を補う比率の考え方、温度と時間を決めた3つのカクテルレシピまでを丁寧に整理します。",
+      "asins": 5,
+      "search_links": 0,
+      "amazon_links": 5
     },
     "universal-audio-volt-276-deep-dive-2026": {
       "slug": "universal-audio-volt-276-deep-dive-2026",
@@ -1181,6 +1202,15 @@
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
+    },
+    "pef-bottle-japan-recycling-2026": {
+      "slug": "pef-bottle-japan-recycling-2026",
+      "title": "国産糖から生まれるPEFボトル、PETリサイクルに10%まで混ぜられる理由",
+      "date": "2026-12-02T21:35:04+09:00",
+      "description": "オランダのAvantiumが開発した植物由来プラスチックPEFが、日本のPETボトルリサイクルへの適合承認を取得しました。最大10%の混合条件、Aランク評価、酸素バリア約10倍という数値から、飲料容器が変わる理由を読み解きます。",
+      "asins": 1,
+      "search_links": 0,
+      "amazon_links": 1
     },
     "pi-hole-raspberry-pi-adblock": {
       "slug": "pi-hole-raspberry-pi-adblock",
@@ -1605,6 +1635,15 @@
       "search_links": 0,
       "amazon_links": 2
     },
+    "duffle-coat-military-origin": {
+      "slug": "duffle-coat-military-origin",
+      "title": "冬の朝、かじかむ手で木製のトグルを紐に通す。海軍の防寒着が街の日常着になるまで",
+      "date": "2026-12-02T21:33:59+09:00",
+      "description": "ベルギーの町名に由来する厚手の生地、手袋のまま留められるトグル、帽子の上から被れるフード。イギリス海軍の防寒着だったダッフルコートが、戦後の余剰物資放出を経て街の普段着へ定着するまでの構造と歴史を、機能面の理由から辿ります。",
+      "asins": 0,
+      "search_links": 0,
+      "amazon_links": 0
+    },
     "winter-coat-5types-2026": {
       "slug": "winter-coat-5types-2026",
       "title": "トレンチからピーコートまで、秋冬のコート5型を肩のラインで選ぶ",
@@ -1803,6 +1842,15 @@
       "search_links": 0,
       "amazon_links": 6
     },
+    "headphone-stand-desk-organization": {
+      "slug": "headphone-stand-desk-organization",
+      "title": "ヘッドホンスタンドで机に定位置をつくる、埃とケーブルの絡まりを減らす置き方",
+      "date": "2026-12-03T12:51:31+09:00",
+      "description": "ヘッドホンスタンドはヘッドホンに定位置を与えるだけでなく、ケーブルの絡まりや頭帯・イヤーパッドの傷みを減らします。埃の性質、1インチのクリアランス、耐荷重や保証期間といった数値から、机の上に合う一台を選ぶ基準を整理します。",
+      "asins": 0,
+      "search_links": 7,
+      "amazon_links": 7
+    },
     "sangaria-kireina-tansansui-deep-dive-2026": {
       "slug": "sangaria-kireina-tansansui-deep-dive-2026",
       "title": "サンガリア きれいな炭酸水、名古屋発のクセのない一本",
@@ -1901,6 +1949,15 @@
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
+    },
+    "suno-class-action-artists-2026": {
+      "slug": "suno-class-action-artists-2026",
+      "title": "Sunoの集団訴訟にThe Chicksら16人、AI音楽の争点は著作権の外へ広がった",
+      "date": "2026-12-05T11:27:16+09:00",
+      "description": "Sunoへの集団訴訟にThe Chicksら16人が加わった。争点は著作権ではなく、名前の使用と生体情報にある。v6の学習データ、60,202曲をめぐる第2訴訟、賠償リスクの読み方までを整理し、AI音楽とアーティストの関係を考える。",
+      "asins": 0,
+      "search_links": 0,
+      "amazon_links": 0
     },
     "whisper-model-size-japanese-benchmark-2026": {
       "slug": "whisper-model-size-japanese-benchmark-2026",
@@ -2115,8 +2172,8 @@
       "date": "2026-10-16T21:30:00+09:00",
       "description": "カナディアンウイスキーはライ麦の比率に下限がないのに「ライ」と呼ばれる。ベースとフレーバーを別々に造って合わせる製法と3年熟成の決まりを押さえ、カナディアンクラブなど4本の個性を味わいの違いから飲み分けるガイド。選び方のコツも添えた。",
       "asins": 2,
-      "search_links": 2,
-      "amazon_links": 4
+      "search_links": 0,
+      "amazon_links": 2
     },
     "quiet-music-pc-fan-noise-2026": {
       "slug": "quiet-music-pc-fan-noise-2026",
@@ -2150,9 +2207,9 @@
       "title": "アイラの南北で変わる煙の色、5つのピート体験",
       "date": "2026-10-03T13:00:00+09:00",
       "description": "アイラ島の5蒸溜所、ラフロイグ・アードベッグ・ボウモア・カオル・イーラ・ブルイックラディックを比較。同じ「ピーティ」でも煙の質が違う理由を、麦芽の焚き方と立地から読み解き、自分に合う最初の一本を選べる。各蒸溜所の味の違いも整理する。",
-      "asins": 2,
-      "search_links": 10,
-      "amazon_links": 12
+      "asins": 6,
+      "search_links": 0,
+      "amazon_links": 6
     },
     "thermae-romae-creative-constraints": {
       "slug": "thermae-romae-creative-constraints",
@@ -2286,8 +2343,8 @@
       "date": "2026-11-24T07:32:52+09:00",
       "description": "2026年9月にアードベッグのコアレンジに加わった「トゥルーダーニッシュ15年」を深掘り。48.8%のアルコール度数と、バーボン、新樽、オロロソシェリーという3種の樽がもたらす複雑な香味の科学、そして15年という熟成年数の意図を詳細に解説します。",
       "asins": 3,
-      "search_links": 2,
-      "amazon_links": 5
+      "search_links": 0,
+      "amazon_links": 3
     },
     "nearfield-monitors-5choice-2026": {
       "slug": "nearfield-monitors-5choice-2026",
@@ -2303,9 +2360,9 @@
       "title": "南部鉄器の鉄瓶を燗の湯煎に使うと、なぜ温度が落ちにくいのか",
       "date": "2026-10-10T07:30:00+09:00",
       "description": "鉄瓶は湯を沸かす道具だが、沸かした湯を燗の湯煎に回すと温度がゆっくりとしか下がらない。盛岡と水沢の産地の成り立ち、燗の温度と湯煎の手順、厚い鋳鉄が熱を抱える理由、錆と湯垢との付き合い方までをまとめる。初めて燗をつける人にも。",
-      "asins": 2,
-      "search_links": 2,
-      "amazon_links": 4
+      "asins": 3,
+      "search_links": 0,
+      "amazon_links": 3
     },
     "u-he-zebra-3-modular-synth-guide-2026": {
       "slug": "u-he-zebra-3-modular-synth-guide-2026",
@@ -2361,14 +2418,23 @@
       "search_links": 0,
       "amazon_links": 1
     },
+    "logic-pro-smart-tempo-tempo-alignment-2026": {
+      "slug": "logic-pro-smart-tempo-tempo-alignment-2026",
+      "title": "Logic ProのSmart Tempoで生演奏のテンポ揺れを整える実践手順",
+      "date": "2026-12-05T20:01:40+09:00",
+      "description": "Logic ProのSmart Tempoで生演奏のテンポ揺れを解析し、グリッドへ合わせる手順を解説。KeepやAdaptなどのモードの違い、インポート設定、D・Tキーでのヒント編集、ハンドル操作まで詳しく整理しています。",
+      "asins": 0,
+      "search_links": 0,
+      "amazon_links": 0
+    },
     "craft-cola-spice-syrup-2026": {
       "slug": "craft-cola-spice-syrup-2026",
       "title": "クラフトコーラの原液は、割る人が最後の調合を担う",
       "date": "2026-10-09T20:00:00+09:00",
       "description": "コーラの黒い炭酸を分解すると、柑橘の油とスパイス、酸と甘みが残る。漢方の工房を継いだ伊良コーラ、調香師が柑橘を重ねるともコーラ、米麹の甘みを使うUMAMI COLAを例に、原液とボトルの違い、家庭での割り方の自由度を順に考える。",
-      "asins": 2,
-      "search_links": 2,
-      "amazon_links": 4
+      "asins": 3,
+      "search_links": 0,
+      "amazon_links": 3
     },
     "rental-soundproofing-booth-2026": {
       "slug": "rental-soundproofing-booth-2026",
@@ -2460,6 +2526,15 @@
       "search_links": 0,
       "amazon_links": 1
     },
+    "hot-wine-blend-design": {
+      "slug": "hot-wine-blend-design",
+      "title": "赤ワイン750mlに香辛料は何粒、ホットワインの配合を数字で組み立てる",
+      "date": "2026-12-05T12:02:58+09:00",
+      "description": "赤ワイン750mlに対するシナモン・クローブ・スターアニスの粒数と砂糖量を、公表レシピの数値から比較。甘さと香りを分けて調整するスパイスシロップの作り方と、ノンアルコール版の果汁比率までを家庭で再現可能な手順で整理します。",
+      "asins": 0,
+      "search_links": 5,
+      "amazon_links": 5
+    },
     "mic-preamp-gain-compare-2026": {
       "slug": "mic-preamp-gain-compare-2026",
       "title": "マイクプリアンプのゲインを上げると音はどう変わるのか、4機種の設計とスペックから検証する",
@@ -2510,8 +2585,8 @@
       "title": "信楽焼のぐい呑みは、なぜ土のざらつきを残したまま焼かれるのか",
       "date": "2026-10-14T21:30:00+09:00",
       "description": "信楽焼のぐい呑みは、釉薬で表面を覆わず、土の粒や火の跡をそのまま残して焼く器だ。古琵琶湖層の土と長石の粒、火色やビードロと呼ばれる窯の景色、唇に当たる感触と燗酒の温度、使いはじめの水通しから育てる楽しみまでを順にたどる。",
-      "asins": 2,
-      "search_links": 1,
+      "asins": 3,
+      "search_links": 0,
       "amazon_links": 3
     },
     "yubikey-security-key-backup-guide-2026": {
@@ -2654,8 +2729,8 @@
       "title": "燗酒の温度は5℃刻みで名前が変わる。湯煎・電子レンジ・酒燗器でどこまで狙えるか",
       "date": "2026-10-17T21:30:00+09:00",
       "description": "燗酒には日向燗の30℃から飛び切り燗の55℃まで、5℃刻みの呼び名がある。それぞれの温度で味がどう動くか、湯煎・電子レンジ・電気の酒燗器で狙った温度にどこまで近づけるか、燗に向く器の素材や、冷めた燗冷ましの楽しみ方まで順にたどる。",
-      "asins": 9,
-      "search_links": 1,
+      "asins": 10,
+      "search_links": 0,
       "amazon_links": 10
     },
     "kawai-casio-digital-piano-black-friday-guide-2026": {
@@ -2664,8 +2739,8 @@
       "date": "2026-11-27T21:32:05+09:00",
       "description": "ブラックフライデーの大型値引きを機に、KawaiとCasioの注目モデルを通じてデジタルピアノ選びで見るべき鍵盤・音源・スピーカーの3軸を整理します。価格帯ごとの特徴や用途別の選び方、購入時の注意点まで実用的に解説するガイドです。",
       "asins": 3,
-      "search_links": 2,
-      "amazon_links": 5
+      "search_links": 0,
+      "amazon_links": 3
     },
     "leather-gloves-lining-guide-2026": {
       "slug": "leather-gloves-lining-guide-2026",
@@ -2910,6 +2985,15 @@
       "search_links": 1,
       "amazon_links": 4
     },
+    "new-snow-sound-absorption": {
+      "slug": "new-snow-sound-absorption",
+      "title": "新雪が音を飲み込む朝、雪面と気温が静けさを作る仕組み",
+      "date": "2026-12-03T13:03:34+09:00",
+      "description": "厚い新雪は音を吸収し、凍り直した滑らかな雪面は音を反射する。10cmの雪が吸音パネルに近い値を持つという測定結果と、気温が音速や聞こえ方を変える仕組みをたどりながら、雪の朝の静けさがどんな条件で生まれるのかを書き留めていく。",
+      "asins": 0,
+      "search_links": 0,
+      "amazon_links": 0
+    },
     "music-theory-3month-plan": {
       "slug": "music-theory-3month-plan",
       "title": "音楽理論を3か月で一周するなら、最初から読む本は1冊だけ",
@@ -2946,6 +3030,15 @@
       "search_links": 0,
       "amazon_links": 1
     },
+    "git-reset-revert-restore-guide": {
+      "slug": "git-reset-revert-restore-guide",
+      "title": "Gitの取り消しは層で選ぶ、reset・revert・restoreの場面別ガイド",
+      "date": "2026-12-02T21:23:55+09:00",
+      "description": "コミット前か後か、すでにpushしたかどうかでGitの取り消し方は変わります。作業ツリー・ステージ・履歴という3層に分け、resetとrevertとrestoreの違いと使いどころを場面別に、実行できるコマンド例とともに整理します。",
+      "asins": 0,
+      "search_links": 3,
+      "amazon_links": 3
+    },
     "audio-interface-5choice-2026": {
       "slug": "audio-interface-5choice-2026",
       "title": "オーディオインターフェース5台比較、声とパソコンのあいだに置く一台を選ぶ",
@@ -2971,6 +3064,15 @@
       "description": "1920年代から続くジャズ文化のファッションが、2026年に再び脚光を浴びている。ピンストライプスーツ、ダブルブレスト、シャープな靴に宿るジャズメンの美学の継承と、いま戻ってきた理由と取り入れ方を追い、普段の装いへの落とし込み方も紹介する。",
       "asins": 4,
       "search_links": 0,
+      "amazon_links": 4
+    },
+    "m5-macbook-air-usb-c-hub-compatibility": {
+      "slug": "m5-macbook-air-usb-c-hub-compatibility",
+      "title": "M5 MacBook AirとUSB-Cハブ・Thunderbolt 4/5の互換性整理：既存機器の流用ポイント",
+      "date": "2026-12-02T12:01:25+09:00",
+      "description": "M5搭載MacBook AirのThunderbolt 4ポート仕様をもとに、既存のUSB-CハブやThunderbolt 5対応ドック、外付けディスプレイ最大2台・6K 60Hz/4K 144Hzの互換性と接続時の注意点を解説します。",
+      "asins": 1,
+      "search_links": 3,
       "amazon_links": 4
     },
     "powershell-utf8-bom-notes": {
@@ -3032,9 +3134,9 @@
       "title": "ぐい呑みとおちょこの違いを容量・素材で整理、数値に基づく日本酒の器選び",
       "date": "2026-11-29T17:33:04+09:00",
       "description": "おちょことぐい呑みの違いは大きさにあります。2勺〜2.5勺（約36〜45ml）と50〜100ml前後の容量差、ガラスと陶器で変わる口当たりや酒質との相性、さらに80mlの具体的な寸法例まで、酒器選びの基準を詳しく解説します。",
-      "asins": 1,
-      "search_links": 3,
-      "amazon_links": 4
+      "asins": 2,
+      "search_links": 0,
+      "amazon_links": 2
     },
     "arita-enka-sake-set-deep-dive-2026": {
       "slug": "arita-enka-sake-set-deep-dive-2026",
