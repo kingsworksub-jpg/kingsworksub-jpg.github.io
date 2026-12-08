@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:00:26+09:00",
+ "updated": "2026-12-08T23:00:52+09:00",
  "items": [
   {
    "category": "gear",
@@ -19337,9 +19337,18 @@
    },
    "source_of_idea": "search",
    "id": "2026w49-002",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-01",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-08T23:00:52+09:00",
+   "channel": "note",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "content_dir": "culture",
+   "slot_time": "23:00",
+   "slot_label": "就寝前: カルチャーエッセイ"
   },
   {
    "category": "gear",
