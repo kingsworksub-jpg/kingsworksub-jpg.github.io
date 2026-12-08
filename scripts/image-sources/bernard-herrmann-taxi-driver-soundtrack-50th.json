@@ -1,0 +1,30 @@
+{
+ "/images/taxidriver-herrmann/c1.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bernard-Herrmann.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bernard-Herrmann.jpg",
+  "license": "Public domain",
+  "author": "Unknown photographer",
+  "title": ""
+ },
+ "/images/taxidriver-herrmann/c2.jpg": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/1990_Venice_Film_Festival_Robert_De_Niro.jpg/960px-1990_Venice_Film_Festival_Robert_De_Niro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:1990_Venice_Film_Festival_Robert_De_Niro.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Gorup de Besanez",
+  "title": ""
+ },
+ "/images/taxidriver-herrmann/bernard-herrmann.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bernard-Herrmann.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bernard-Herrmann.jpg",
+  "license": "Public domain",
+  "author": "Unknown photographer",
+  "title": ""
+ },
+ "/images/taxidriver-herrmann/robert-de-niro-venice.jpg": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/1990_Venice_Film_Festival_Robert_De_Niro.jpg/960px-1990_Venice_Film_Festival_Robert_De_Niro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:1990_Venice_Film_Festival_Robert_De_Niro.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Gorup de Besanez",
+  "title": ""
+ }
+}
