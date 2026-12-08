@@ -5218,6 +5218,24 @@
    "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-08T23:00:26+09:00"
+  },
+  {
+   "id": "2026w49-002",
+   "category": "film",
+   "theme": "『タクシードライバー』50年、バーナード・ハーマンが最後に書いたクリスマス・イブのスコア",
+   "slug": "bernard-herrmann-taxi-driver-soundtrack-50th",
+   "status": "published",
+   "url": "https://note.com/shining_finger01",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "canonical_url": "https://note.com/shining_finger01",
+   "hatena_entry": null,
+   "note_key": "n5dada806012c",
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-08T23:37:41+09:00"
   }
  ]
 }
