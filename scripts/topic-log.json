@@ -5236,6 +5236,15 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-08T23:37:41+09:00"
+  },
+  {
+   "id": "2026w50-003",
+   "category": "tech",
+   "theme": "ChatGPTのCustom GPTが2026年12月11日に終了、プラグイン移行で残る機能と失う機能",
+   "status": "failed",
+   "reason": "API quota exceeded for Gemini models and validation constraints failed",
+   "engine": "gemini",
+   "at": "2026-12-09T07:52:16+09:00"
   }
  ]
 }

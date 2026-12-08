@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:30:50+09:00",
+ "updated": "2026-12-09T07:52:16+09:00",
  "items": [
   {
    "category": "gear",
@@ -20385,9 +20385,9 @@
    },
    "source_of_idea": "news",
    "id": "2026w50-003",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-12-09",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-09T07:30:50+09:00",
    "channel": "github",
    "platforms": [
@@ -20396,7 +20396,8 @@
    "canonical_platform": "github",
    "content_dir": "tech",
    "slot_time": "07:30",
-   "slot_label": "朝: 検証メモ/個人備忘録"
+   "slot_label": "朝: 検証メモ/個人備忘録",
+   "last_error": "API quota exceeded for Gemini models and validation constraints failed"
   },
   {
    "category": "whisky",
