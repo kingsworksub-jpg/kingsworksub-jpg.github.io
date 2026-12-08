@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:37:41+09:00",
+ "updated": "2026-12-09T04:11:35+09:00",
  "items": [
   {
    "category": "gear",
@@ -20209,6 +20209,529 @@
    "slot_time": "17:30",
    "slot_label": "夕: 機材レビュー/学習体験談",
    "last_error": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up"
+  },
+  {
+   "category": "software",
+   "new_category": null,
+   "theme": "Bitwig Studio 6.2のEvent Modulatorsとステム分離、ARA 2対応を試す",
+   "angle": "DAWの新バージョンで、ノートや音声イベントをモジュレーターにするEvent Modulators、ステム分離、ARA 2対応が実制作をどう変えるかを整理する。",
+   "article_type": "deep-dive",
+   "keywords": [
+    "Bitwig Studio 6.2",
+    "Event Modulators",
+    "ステム分離 ARA 2",
+    "DAW アップデート"
+   ],
+   "subjects": [
+    {
+     "name": "Bitwig Studio 6.2",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://www.bitwig.com/whats-new/",
+    "https://www.bitwig.com/",
+    "https://en.wikipedia.org/wiki/Bitwig_Studio"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bitiwig_interface_demo_song.png/960px-Bitiwig_interface_demo_song.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bitiwig_interface_demo_song.png",
+     "license": "CC BY-SA 4.0",
+     "author": "Robson Parma"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2015_NAMM_Show_-_DSC00396_%2816344792356%29.jpg/960px-2015_NAMM_Show_-_DSC00396_%2816344792356%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:2015_NAMM_Show_-_DSC00396_(16344792356).jpg",
+     "license": "CC BY 2.0",
+     "author": "Pete Brown from Gambrills, MD, USA"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/BW_Studio.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:BW_Studio.png",
+     "license": "Public domain",
+     "author": "http://www.bitwig.com/"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 22,
+    "verifiable": 18,
+    "images": 15,
+    "season": 8,
+    "demand": 8,
+    "amazon": 6,
+    "total": 77
+   },
+   "source_of_idea": "news",
+   "id": "2026w50-001",
+   "status": "approved",
+   "created": "2026-12-09",
+   "retry": 0
+  },
+  {
+   "category": "drink-recipe",
+   "new_category": null,
+   "theme": "エスプレッソマルティーニと冬のコーヒーカクテル3杯、家で作る比率と泡のコツ",
+   "angle": "IBAのレシピを基準に、エスプレッソマルティーニの黄金比と、冬に合うコーヒー系カクテル3杯を家庭の道具で作れる形にする。",
+   "article_type": "theme",
+   "keywords": [
+    "エスプレッソマルティーニ レシピ",
+    "コーヒーカクテル 冬",
+    "エスプレッソ カクテル 泡"
+   ],
+   "subjects": [
+    {
+     "name": "エスプレッソマルティーニ",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://iba-world.com/espresso-martini/",
+    "https://www.bbcgoodfood.com/recipes/espresso-martini",
+    "https://www.diffordsguide.com/cocktails/recipe/73/espresso-martini"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Espresso_Martini.jpg/960px-Espresso_Martini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Espresso_Martini.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Ali Waheed"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/C%C3%B3ctel_de_caf%C3%A9_en_copa_martini_1.jpg/960px-C%C3%B3ctel_de_caf%C3%A9_en_copa_martini_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:C%C3%B3ctel_de_caf%C3%A9_en_copa_martini_1.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Rjcastillo"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Espresso_%22Martini%22_%2814589538867%29.jpg/960px-Espresso_%22Martini%22_%2814589538867%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Espresso_%22Martini%22_(14589538867).jpg",
+     "license": "CC BY-SA 2.0",
+     "author": "Charles Haynes"
+    }
+   ],
+   "season": "冬",
+   "score": {
+    "novelty": 20,
+    "verifiable": 19,
+    "images": 18,
+    "season": 13,
+    "demand": 7,
+    "amazon": 5,
+    "total": 82
+   },
+   "source_of_idea": "news",
+   "id": "2026w50-002",
+   "status": "approved",
+   "created": "2026-12-09",
+   "retry": 0
+  },
+  {
+   "category": "tech",
+   "new_category": null,
+   "theme": "ChatGPTのCustom GPTが2026年12月11日に終了、プラグイン移行で残る機能と失う機能",
+   "angle": "Custom GPTの提供終了とプラグイン移行で、指示文・知識ファイル・カスタムアクションのどれが引き継げるかを整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "Custom GPT 終了",
+    "ChatGPT プラグイン 移行",
+    "カスタムGPT 2026"
+   ],
+   "subjects": [
+    {
+     "name": "ChatGPT Custom GPT",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://help.openai.com/en/articles/8554397-creating-a-gpt",
+    "https://openai.com/index/introducing-gpts/",
+    "https://whizi.io/resources/custom-gpts/",
+    "https://www.themagichand.io/blog/custom-gpts-retire-dec-11-2026-chatgpt-plugins"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/ChatGPT-Logo.svg/960px-ChatGPT-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ChatGPT-Logo.svg",
+     "license": "Public domain",
+     "author": "OpenAI"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/ChatGPT_availability_by_country_or_region.svg/960px-ChatGPT_availability_by_country_or_region.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ChatGPT_availability_by_country_or_region.svg",
+     "license": "CC BY-SA 3.0",
+     "author": "M.Bitton"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/ChatGPT.png/960px-ChatGPT.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ChatGPT.png",
+     "license": "CC BY 3.0",
+     "author": "Lugab89"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 21,
+    "verifiable": 19,
+    "images": 12,
+    "season": 8,
+    "demand": 8,
+    "amazon": 4,
+    "total": 72
+   },
+   "source_of_idea": "news",
+   "id": "2026w50-003",
+   "status": "approved",
+   "created": "2026-12-09",
+   "retry": 0
+  },
+  {
+   "category": "whisky",
+   "new_category": null,
+   "theme": "マッカラン ハーモニー コレクション V、JINGの鳳凰単叢茶が効いた限定モルトを飲む",
+   "angle": "JINGの鳳凰単叢（ホウオウタンソウ）茶から着想した限定モルトを、香り・味・パッケージの3点で読み解く。",
+   "article_type": "deep-dive",
+   "keywords": [
+    "マッカラン ハーモニー V",
+    "鳳凰単叢茶",
+    "JING マッカラン 限定"
+   ],
+   "subjects": [
+    {
+     "name": "The Macallan Harmony Collection V Inspired By Phoenix Honey Orchid Tea",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://www.themacallan.com/en-us/single-malt-scotch-whisky/the-harmony-collection/inspired-by-phoenix-honey-orchid-tea",
+    "https://www.jingtea.com/",
+    "https://www.haveagood-holiday.com/en/articles/the-macallan-harmony-collection-phoenix-honey-orchid-tea",
+    "https://en.wikipedia.org/wiki/The_Macallan"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Macallan_Amber_Scotch_whisky.jpg/960px-Macallan_Amber_Scotch_whisky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Macallan_Amber_Scotch_whisky.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "JIP"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Macallan_whisky%2C_12-15-18_years.jpg/960px-Macallan_whisky%2C_12-15-18_years.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Macallan_whisky,_12-15-18_years.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Ssu"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Approach_to_the_Macallan_Distillery_%26_Visitor_Centre-geograph-6189211-by-Peter-Moore.jpg/960px-Approach_to_the_Macallan_Distillery_%26_Visitor_Centre-geograph-6189211-by-Peter-Moore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Approach_to_the_Macallan_Distillery_%26_Visitor_Centre-geograph-6189211-by-Peter-Moore.jpg",
+     "license": "CC BY-SA 2.0",
+     "author": "Peter Moore"
+    }
+   ],
+   "season": "冬",
+   "score": {
+    "novelty": 21,
+    "verifiable": 19,
+    "images": 16,
+    "season": 10,
+    "demand": 7,
+    "amazon": 7,
+    "total": 80
+   },
+   "source_of_idea": "news",
+   "id": "2026w50-004",
+   "status": "approved",
+   "created": "2026-12-09",
+   "retry": 0
+  },
+  {
+   "category": "drink",
+   "new_category": null,
+   "theme": "強炭酸と微炭酸は何が違う？GV（ガスボリューム）の数字で選ぶ炭酸水",
+   "angle": "炭酸の強さをGVという共通のものさしで比較し、料理・割り材・そのまま飲む用途ごとに合う炭酸水を選び分ける。",
+   "article_type": "comparison",
+   "keywords": [
+    "強炭酸 微炭酸 違い",
+    "ガスボリューム GV",
+    "炭酸水 選び方"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://www.askul.co.jp/f/special/product_column/sparklingwater/",
+    "https://ja.wikipedia.org/wiki/%E7%82%AD%E9%85%B8%E6%B0%B4",
+    "https://www.kuos.jp/wp/about_soda/425/"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Blue_glass_with_carbonated_water.jpg/960px-Blue_glass_with_carbonated_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Blue_glass_with_carbonated_water.jpg",
+     "license": "CC0",
+     "author": "W.carter"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Carbonated_water_from_above.jpg/960px-Carbonated_water_from_above.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Carbonated_water_from_above.jpg",
+     "license": "CC BY 2.0",
+     "author": "BrunoBrunan from Brasil"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/0.5_GL_Borjomi_Glass_Bottle.jpg/960px-0.5_GL_Borjomi_Glass_Bottle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:0.5_GL_Borjomi_Glass_Bottle.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "Ninuca1212"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 22,
+    "verifiable": 18,
+    "images": 16,
+    "season": 10,
+    "demand": 8,
+    "amazon": 6,
+    "total": 80
+   },
+   "source_of_idea": "gap",
+   "id": "2026w50-005",
+   "status": "approved",
+   "created": "2026-12-09",
+   "retry": 0
+  },
+  {
+   "category": "fashion",
+   "new_category": null,
+   "theme": "フェアアイルニットの柄ルール、配色と編み方の基本をほどく",
+   "angle": "シェトランド諸島のフェアアイル編みを、柄の構成ルール・配色・着回しの3つに分けて初心者向けに解説する。",
+   "article_type": "guide",
+   "keywords": [
+    "フェアアイル ニット 柄",
+    "フェアアイル 配色 ルール",
+    "シェトランド 編み物"
+   ],
+   "subjects": [
+    {
+     "name": "フェアアイルニット",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fair_Isle_knitting",
+    "https://www.exclusivelyfairisle.co.uk/",
+    "https://www.shetland.org/"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Fair_Isle_knitwear_geograph-3936603-by-Julian-Paren.jpg/960px-Fair_Isle_knitwear_geograph-3936603-by-Julian-Paren.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Fair_Isle_knitwear_geograph-3936603-by-Julian-Paren.jpg",
+     "license": "CC BY-SA 2.0",
+     "author": "Julian Paren"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Finished_objects_in_2008.jpg/960px-Finished_objects_in_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Finished_objects_in_2008.jpg",
+     "license": "CC BY 2.0",
+     "author": "Lisa Dusseault from USA"
+    },
+    {
+     "url": "https://live.staticflickr.com/2102/2068381253_0dad27280c_b.jpg",
+     "page": "https://www.flickr.com/photos/97844767@N00/2068381253",
+     "license": "CC BY 2.0",
+     "author": "WordRidden"
+    }
+   ],
+   "season": "冬",
+   "score": {
+    "novelty": 23,
+    "verifiable": 19,
+    "images": 17,
+    "season": 15,
+    "demand": 6,
+    "amazon": 3,
+    "total": 83
+   },
+   "source_of_idea": "calendar",
+   "id": "2026w50-006",
+   "status": "approved",
+   "created": "2026-12-09",
+   "retry": 0
+  },
+  {
+   "category": "music",
+   "new_category": null,
+   "theme": "ピンク・フロイド『狂気』がビルボード200で1000週、半世紀続くロングセラーの理由",
+   "angle": "2026年12月に1000週を達成した『The Dark Side of the Moon』を、チャート史と音盤としての魅力から振り返る。",
+   "article_type": "theme",
+   "keywords": [
+    "ピンクフロイド 狂気 1000週",
+    "Dark Side of the Moon Billboard",
+    "ビルボード200 記録"
+   ],
+   "subjects": [
+    {
+     "name": "The Dark Side of the Moon",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://www.billboard.com/music/chart-beat/pink-floyd-dark-side-of-the-moon-1000-weeks-billboard-200-1236398155/",
+    "https://consequence.net/2026/12/pink-floyd-the-dark-side-of-the-moon-1000-weeks-billboard-200/",
+    "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Expo_Pink_Floyd_-_Dark_Side_of_the_Moon_Prism_%285170650812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Expo_Pink_Floyd_-_Dark_Side_of_the_Moon_Prism_(5170650812).jpg",
+     "license": "CC BY 2.0",
+     "author": "Mark Cullen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Montage_du_d%C3%B4me_Pink_Floyd_Dark_Side_of_the_Moon_360.jpg/960px-Montage_du_d%C3%B4me_Pink_Floyd_Dark_Side_of_the_Moon_360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Montage_du_d%C3%B4me_Pink_Floyd_Dark_Side_of_the_Moon_360.jpg",
+     "license": "CC0",
+     "author": "JeanPaulGRingault"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Technics_turntable_playing_Dark_Side_of_the_Moon_clear_vinyl.jpg/960px-Technics_turntable_playing_Dark_Side_of_the_Moon_clear_vinyl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Technics_turntable_playing_Dark_Side_of_the_Moon_clear_vinyl.jpg",
+     "license": "CC BY 2.0",
+     "author": "Marcel Grieder"
+    }
+   ],
+   "season": "冬",
+   "score": {
+    "novelty": 22,
+    "verifiable": 19,
+    "images": 16,
+    "season": 10,
+    "demand": 9,
+    "amazon": 6,
+    "total": 82
+   },
+   "source_of_idea": "news",
+   "id": "2026w50-007",
+   "status": "approved",
+   "created": "2026-12-09",
+   "retry": 0
+  },
+  {
+   "category": "essay",
+   "new_category": null,
+   "theme": "2026年クリスマスイブのスーパームーンと冬至、夜空が一番近い夜に考えること",
+   "angle": "12月24日のスーパームーンと12月21日の冬至が重なる2026年の年末に、月と季節の移ろいを軸に短いエッセイを書く。",
+   "article_type": "theme",
+   "keywords": [
+    "2026 スーパームーン クリスマスイブ",
+    "冬至 2026",
+    "満月 12月24日"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://www.timeanddate.com/astronomy/moon/super-full-moon.html",
+    "https://www.almanac.com/content/first-day-winter-winter-solstice",
+    "https://en.wikipedia.org/wiki/Supermoon",
+    "https://www.timeanddate.com/calendar/december-solstice.html"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Super_moon_over_City_of_London_from_Tate_Modern_2018-01-31_4.jpg/960px-Super_moon_over_City_of_London_from_Tate_Modern_2018-01-31_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Super_moon_over_City_of_London_from_Tate_Modern_2018-01-31_4.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Colin"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Supermoon_2025-11-05_%2818270%29.jpg/960px-Supermoon_2025-11-05_%2818270%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Supermoon_2025-11-05_(18270).jpg",
+     "license": "CC BY 3.0",
+     "author": "Horacio Cambeiro"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Supermoon_2015-09-27.jpg/960px-Supermoon_2015-09-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Supermoon_2015-09-27.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "Esquilo"
+    }
+   ],
+   "season": "冬",
+   "score": {
+    "novelty": 23,
+    "verifiable": 19,
+    "images": 17,
+    "season": 15,
+    "demand": 6,
+    "amazon": 4,
+    "total": 84
+   },
+   "source_of_idea": "calendar",
+   "id": "2026w50-008",
+   "status": "approved",
+   "created": "2026-12-09",
+   "retry": 0
+  },
+  {
+   "category": "pc",
+   "new_category": null,
+   "theme": "GPD WIN Mini Ultraは8インチでDTMの相棒になるか、持ち運びと画面の現実を検証する",
+   "angle": "8インチ120Hzの小型UMPCで、DAWを動かす際の画面面積・キーボード・発熱・バッテリーの現実的な限界を整理する。",
+   "article_type": "deep-dive",
+   "keywords": [
+    "GPD WIN Mini Ultra",
+    "8インチ UMPC DTM",
+    "小型PC DAW 持ち運び"
+   ],
+   "subjects": [
+    {
+     "name": "GPD WIN Mini Ultra",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://www.gpd.hk/newsinfo/3232026.html",
+    "https://droix.net/blogs/gpd-win-mini-ultra-review/",
+    "https://www.techpowerup.com/forums/threads/gpd-publishes-full-win-mini-ultra-specs-pricing-still-under-wraps.354917/"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/GPD_Win.jpg/960px-GPD_Win.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:GPD_Win.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "StrangeApparition2011"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/GPD_Win_2.jpg/960px-GPD_Win_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:GPD_Win_2.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "StrangeApparition2011"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/GPD_Win.png/960px-GPD_Win.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:GPD_Win.png",
+     "license": "CC BY-SA 4.0",
+     "author": "AnVuong1222004 (2)"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 21,
+    "verifiable": 18,
+    "images": 14,
+    "season": 8,
+    "demand": 7,
+    "amazon": 4,
+    "total": 72
+   },
+   "source_of_idea": "news",
+   "id": "2026w50-009",
+   "status": "approved",
+   "created": "2026-12-09",
+   "retry": 0
   }
  ]
 }
