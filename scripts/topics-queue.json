@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:33:00+09:00",
+ "updated": "2026-12-08T20:00:39+09:00",
  "items": [
   {
    "category": "gear",
@@ -19822,10 +19822,10 @@
    },
    "source_of_idea": "calendar",
    "id": "2026w49-010",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-05",
    "retry": 1,
-   "claimed_at": "2026-12-06T20:00:40+09:00",
+   "claimed_at": "2026-12-08T20:00:39+09:00",
    "channel": "ameba",
    "platforms": [
     "ameba"
