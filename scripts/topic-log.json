@@ -5164,6 +5164,15 @@
    "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-07T23:14:16+09:00"
+  },
+  {
+   "id": "2026w49-013",
+   "category": "dev",
+   "theme": "Gitのrebase --autostash、作業中の変更を退避して取り込む",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-08T12:00:24+09:00"
   }
  ]
 }

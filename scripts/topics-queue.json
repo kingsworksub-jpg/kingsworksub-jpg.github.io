@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:33:37+09:00",
+ "updated": "2026-12-08T12:00:24+09:00",
  "items": [
   {
    "category": "gear",
@@ -19984,9 +19984,9 @@
    },
    "source_of_idea": "gap",
    "id": "2026w49-013",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-12-05",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-08T07:33:37+09:00",
    "channel": "github",
    "platforms": [
@@ -19995,7 +19995,8 @@
    "canonical_platform": "github",
    "content_dir": "tech",
    "slot_time": "07:30",
-   "slot_label": "朝: 検証メモ/個人備忘録"
+   "slot_label": "朝: 検証メモ/個人備忘録",
+   "last_error": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up"
   },
   {
    "category": "net",
