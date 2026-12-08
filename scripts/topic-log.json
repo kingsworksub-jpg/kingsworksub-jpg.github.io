@@ -5173,6 +5173,15 @@
    "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-08T12:00:24+09:00"
+  },
+  {
+   "id": "2026w48-040",
+   "category": "net",
+   "theme": "Wi-Fi 6/7と有線LAN、ゲーム用途で遅延はどちらが有利か",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-08T17:30:17+09:00"
   }
  ]
 }

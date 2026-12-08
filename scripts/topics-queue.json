@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:00:36+09:00",
+ "updated": "2026-12-08T17:30:17+09:00",
  "items": [
   {
    "category": "gear",
@@ -17743,9 +17743,9 @@
     "total": 90
    },
    "id": "2026w48-040",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-11-27",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-08T12:00:36+09:00",
    "channel": "hatena",
    "platforms": [
@@ -17754,7 +17754,8 @@
    "canonical_platform": "hatena",
    "content_dir": "tech",
    "slot_time": "12:00",
-   "slot_label": "昼: テック/ソフト/制作環境"
+   "slot_label": "昼: テック/ソフト/制作環境",
+   "last_error": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up"
   },
   {
    "category": "drink-hack",
