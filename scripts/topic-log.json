@@ -5245,6 +5245,15 @@
    "reason": "API quota exceeded for Gemini models and validation constraints failed",
    "engine": "gemini",
    "at": "2026-12-09T07:52:16+09:00"
+  },
+  {
+   "id": "2026w50-001",
+   "category": "software",
+   "theme": "Bitwig Studio 6.2のEvent Modulatorsとステム分離、ARA 2対応を試す",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-09T17:30:19+09:00"
   }
  ]
 }
