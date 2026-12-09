@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:00:03+09:00",
+ "updated": "2026-12-09T19:00:08+09:00",
  "queue": {
   "published": 237,
   "rejected": 44,
@@ -13,21 +13,24 @@
  "pending_requests": 0,
  "last_result": "failed 2026w50-003: API quota exceeded for Gemini models and validation constraints failed",
  "consecutive_failures": 1,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "x-reply",
   "label": "X返信",
-  "since": "2026-12-09T19:00:03+09:00",
-  "engine": "gemini"
- },
- "last_run": {
-  "job": "x-follow-dm",
-  "label": "Xフォローお礼DM",
   "state": "finished",
-  "at": "2026-12-09T18:35:37+09:00",
+  "at": "2026-12-09T19:00:08+09:00",
   "engine": "gemini",
-  "detail": "[done] フォロバのみ: 3件 / 見送り: 0件"
+  "detail": "[i] 本日の自動返信上限(4件)に達しました。"
  },
  "recent_runs": [
+  {
+   "job": "x-reply",
+   "label": "X返信",
+   "state": "finished",
+   "at": "2026-12-09T19:00:08+09:00",
+   "engine": "gemini",
+   "detail": "[i] 本日の自動返信上限(4件)に達しました。"
+  },
   {
    "job": "x-follow-dm",
    "label": "Xフォローお礼DM",
@@ -99,14 +102,6 @@
    "at": "2026-12-09T16:45:07+09:00",
    "engine": "gemini",
    "detail": "[i] 本日の自動返信上限(4件)に達しました。"
-  },
-  {
-   "job": "x-follow-dm",
-   "label": "Xフォローお礼DM",
-   "state": "finished",
-   "at": "2026-12-09T16:20:35+09:00",
-   "engine": "gemini",
-   "detail": "[done] フォロバのみ: 3件 / 見送り: 0件"
   }
  ],
  "engine_post": "gemini",
