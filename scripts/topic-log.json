@@ -5289,6 +5289,15 @@
    "reason": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-09T23:00:26+09:00"
+  },
+  {
+   "id": "2026w50-003",
+   "category": "tech",
+   "theme": "ChatGPTのCustom GPTが2026年12月11日に終了、プラグイン移行で残る機能と失う機能",
+   "status": "failed",
+   "reason": "Generation chain failed due to API quota limits and validation constraints",
+   "engine": "gemini",
+   "at": "2026-12-09T23:13:35+09:00"
   }
  ]
 }
