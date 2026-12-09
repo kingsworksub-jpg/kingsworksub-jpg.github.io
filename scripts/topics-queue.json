@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:00:41+09:00",
+ "updated": "2026-12-09T20:02:23+09:00",
  "items": [
   {
    "category": "gear",
@@ -20266,9 +20266,9 @@
    },
    "source_of_idea": "news",
    "id": "2026w50-001",
-   "status": "in_progress",
+   "status": "rejected",
    "created": "2026-12-09",
-   "retry": 1,
+   "retry": 2,
    "claimed_at": "2026-12-09T20:00:41+09:00",
    "channel": "hatena",
    "platforms": [
@@ -20278,7 +20278,7 @@
    "content_dir": "tech",
    "slot_time": "20:00",
    "slot_label": "夜: テック/ソフト/制作環境(隔日)",
-   "last_error": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up"
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
   },
   {
    "category": "drink-recipe",
