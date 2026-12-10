@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updated_at": "2026-11-29T07:25:29.624358+09:00",
+  "updated_at": "2026-12-08T07:25:36.747432+09:00",
   "prompts": {
     "github": {
       "BLOG_MIN_BODY_CHARS": 5000,
       "BLOG_HEADING_MIN": 7,
-      "BLOG_CTA_LEVEL": "standard",
-      "BLOG_DEPTH_STYLE": "standard"
+      "BLOG_CTA_LEVEL": "strong",
+      "BLOG_DEPTH_STYLE": "practical"
     },
     "hatena": {
       "BLOG_MIN_BODY_CHARS": 5000,
@@ -24,8 +24,8 @@
       "BLOG_MIN_BODY_CHARS": 5000,
       "BLOG_HEADING_MIN": 7,
       "BLOG_CTA_LEVEL": "strong",
-      "BLOG_DEPTH_STYLE": "comparison"
+      "BLOG_DEPTH_STYLE": "practical"
     }
   },
-  "last_deployment_id": "20261129-072529"
+  "last_deployment_id": "20261208-072536"
 }

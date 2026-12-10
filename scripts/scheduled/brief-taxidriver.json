@@ -1,0 +1,57 @@
+{
+  "slug": "bernard-herrmann-taxi-driver-soundtrack-50th",
+  "slot_time": "23:00",
+  "channel": "note",
+  "platforms": [
+    "note"
+  ],
+  "canonical_platform": "note",
+  "category": "film",
+  "article_type": "deep-dive",
+  "theme": "『タクシードライバー』50年、バーナード・ハーマンが最後に書いたクリスマス・イブのスコア",
+  "angle": "1975年12月の録音を終えた数時間後にハーマンが亡くなった最後の仕事を、ジャズ・サックスと不協和音の使い方から読み解く。1976年の公開から50年目の2026年に、映画音楽の歴史として聴き直す。",
+  "target_chars": 5000,
+  "image_dir": "images/taxidriver-herrmann",
+  "date": "2026-12-08T23:05:30+09:00",
+  "research": {
+    "facts": [
+      "Taxi Driver is a 1976 American neo-noir psychological thriller film directed by Martin Scorsese and written by Paul Schrader.",
+      "The film's musical score was composed by Bernard Herrmann, who completed the recording sessions on December 23, 1975, and died several hours later.",
+      "Bernard Herrmann was an acclaimed American composer known for his collaborations with Alfred Hitchcock (e.g., Psycho, Vertigo, Citizen Kane).",
+      "Taxi Driver received widespread critical acclaim and was nominated for four Academy Awards, including Best Picture.",
+      "The score features distinctive jazz saxophone elements combined with dark, brooding orchestral dissonances that mirror Travis Bickle's alienated psychological state."
+    ],
+    "numbers": [
+      "1976",
+      "1975",
+      "50"
+    ],
+    "unverified": []
+  },
+  "recent_titles": [
+    "「ブレードランナー」の音楽と都市の孤独：電子音が描く未来の残響",
+    "スタンリー・キューブリックの空間芸術：『2001年宇宙の旅』美術とレンズの秘密",
+    "ヴィム・ヴェンダースのロードムービーとポラロイド：記憶をたどる映像美学",
+    "アンタル・ドラティとオーケストラの記録：20世紀クラシック録音の黄金律"
+  ],
+  "image_candidates": [
+    {
+      "id": "c1",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bernard-Herrmann.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bernard-Herrmann.jpg",
+      "license": "Public domain",
+      "author": "Unknown photographer",
+      "credit": "Photo: Unknown photographer / Public domain"
+    },
+    {
+      "id": "c2",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/1990_Venice_Film_Festival_Robert_De_Niro.jpg/960px-1990_Venice_Film_Festival_Robert_De_Niro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:1990_Venice_Film_Festival_Robert_De_Niro.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Gorup de Besanez",
+      "credit": "Photo: Gorup de Besanez / CC BY-SA 4.0"
+    }
+  ],
+  "products": [],
+  "channel_notes": "note向けカルチャーエッセイ。ジャズ・サックスと不協和音の構造分析、ハーマンの最期、映画史的意義を深く掘り下げる。"
+}

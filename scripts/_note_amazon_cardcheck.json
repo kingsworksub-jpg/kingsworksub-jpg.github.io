@@ -1,0 +1,94 @@
+{
+ "https://www.amazon.co.jp/dp/B00004S1DB?tag=note-img-sub-22": {
+  "status": 500,
+  "body": "{\"data\":{\"error\":\"商品情報をカード化することができません。しばらく時間をおいてから再度お試しください。\"}}"
+ },
+ "https://www.amazon.co.jp/dp/B001VV8X1S?tag=note-img-sub-22": {
+  "status": 500,
+  "body": "{\"data\":{\"error\":\"商品情報をカード化することができません。しばらく時間をおいてから再度お試しください。\"}}"
+ },
+ "https://www.amazon.co.jp/dp/B00332GXX8?tag=note-img-sub-22": {
+  "status": 500,
+  "body": "{\"data\":{\"error\":\"商品情報をカード化することができません。しばらく時間をおいてから再度お試しください。\"}}"
+ },
+ "https://www.amazon.co.jp/dp/B004W8H098?tag=note-img-sub-22": {
+  "status": 500,
+  "body": "{\"data\":{\"error\":\"商品情報をカード化することができません。しばらく時間をおいてから再度お試しください。\"}}"
+ },
+ "https://www.amazon.co.jp/dp/B07DR91M1X?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emb078a12c909f0\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B07DR91M1X?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B00000J7SS?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emb7a9e9bc37ef6\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B00000J7SS?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B08V4MXNJV?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"embd1b1a22dd5a5\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B08V4MXNJV?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B0CBRKV74N?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emba6eb932d24f2\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B0CBRKV74N?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B00LRARH4Y?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emb932e4cfb5aa8\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B00LRARH4Y?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B000LYNG88?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emba86cf2205cb9\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B000LYNG88?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B000006XUQ?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emb8b905f74eb99\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B000006XUQ?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B0DZ1T5P8V?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emb137f4d7b7763\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B0DZ1T5P8V?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B0BGWSKBMR?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emb62f76c242e6f\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B0BGWSKBMR?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B00CXSJUZS?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emba63fe9623b00\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B00CXSJUZS?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B0FT3N7TK1?tag=nakimoto1-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"embd42c5b3c245e\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B0FT3N7TK1?tag=nakimoto1-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language=ja_"
+ },
+ "https://www.amazon.co.jp/dp/B0GVPGKSCS?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"embe0e5b7fc9ded\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B0GVPGKSCS?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B00MFM9DKY?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emb5a3ba9519ef1\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B00MFM9DKY?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B00HVLUR86?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emb2882eeb10c78\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B00HVLUR86?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/4636903676?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emb453509340dca\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/4636903676?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B003U970B0?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"embd850c116b8a1\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B003U970B0?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B0HBWXJJCJ?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"embdf8acee6e547\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B0HBWXJJCJ?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B0HKLG721P?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emb40bdc2975ffc\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B0HKLG721P?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ },
+ "https://www.amazon.co.jp/dp/B0GLPPZD3J?tag=note-img-sub-22": {
+  "status": 200,
+  "body": "{\"data\":{\"key\":\"emb690cfeeec1db\",\"html_for_embed\":\"\\u003cspan\\u003e\\u003cdiv class=\\\"external-article-widget external-article-widget--type_shopping\\\"\\u003e\\n\\u003ca href=\\\"https://www.amazon.co.jp/dp/B0GLPPZD3J?tag=note-img-sub-22\\u0026amp;linkCode=ogi\\u0026amp;th=1\\u0026amp;psc=1\\u0026amp;language="
+ }
+}

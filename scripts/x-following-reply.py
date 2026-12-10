@@ -120,7 +120,7 @@ LONG_REST_PROB = 0.08            # たまに長めに間を空ける（機械的
 # 返信に値すると判断するための最低文字数。これ未満は文脈が取れないため返信しない。
 MIN_MEANINGFUL_LEN = 18
 # トピック表に無い話題でも、これ以上の長さがあればLLMが文脈を掴めるとみなして通す。
-MIN_UNKNOWN_TOPIC_LEN = 40
+MIN_UNKNOWN_TOPIC_LEN = 55
 
 # タイムラインを下にスクロールして追加読み込みする回数の上限。
 MAX_SCROLLS = int(os.environ.get("X_MAX_SCROLLS", "6"))
@@ -206,6 +206,16 @@ PROMO_PATTERN = re.compile(
 )
 # 日付+引用符で始まるイベント告知ヘッダの検出用。
 DATE_HEADER_PATTERN = re.compile(r"\d{4}[./]\d{1,2}[/.]\d{1,2}")
+# センシティブ/炎上/釣り投稿は誤返信リスクが高いため対象外にする。
+SENSITIVE_PATTERN = re.compile(
+    r"選挙|政党|首相|議員|戦争|虐殺|ヘイト|差別|事件|逮捕|自殺|訃報|炎上|暴落|詐欺|陰謀",
+    re.I,
+)
+ENGAGEMENT_BAIT_PATTERN = re.compile(
+    r"(いいね|RT|リポスト|拡散)\s*(した人|してくれた人|お願いします)|"
+    r"フォローしてくれたら|当選者|締め切りは|応募方法|抽選で|当たる",
+    re.I,
+)
 
 # 「こいつわかってるな」と思える考察を返せるトピックの一覧。
 # ここに命中しない投稿は返信候補から外す(何でもに返信しない)。
@@ -375,12 +385,20 @@ def is_reply_candidate(tweet_text, author, own_handle=None):
         return False, f"文脈が取れない短い投稿({len(text)}字)"
     if re.fullmatch(r"(https?://\S+|\S*@\w[\w.]*)+", text):
         return False, "URL/メンションのみの投稿"
+    # ハッシュタグ/メンション主体の投稿は文脈が薄い
+    plain = re.sub(r"https?://\S+|[@#]\S+|\s+", "", text)
+    if len(plain) < 10:
+        return False, "本文が実質的に空（URL/メンション/タグ主体）"
     # トピック表に命中しない場合は、文脈を掴める長さがあるかだけ確認する
     if pick_topic(text) is None and len(text) < MIN_UNKNOWN_TOPIC_LEN:
         return False, f"話題が読めない短文({len(text)}字)"
-    # 宣伝・告知は会話にならないので返信しない
+    # 宣伝・告知・釣り・センシティブ投稿は会話にならない/リスクが高いので返信しない
     if PROMO_PATTERN.search(text):
         return False, "宣伝・告知の投稿"
+    if ENGAGEMENT_BAIT_PATTERN.search(text):
+        return False, "エンゲージメント釣りの投稿"
+    if SENSITIVE_PATTERN.search(text):
+        return False, "センシティブ/炎上リスクの投稿"
     if DATE_HEADER_PATTERN.search(text) and ("「" in text or '"' in text):
         return False, "イベント告知っぽい投稿"
     return True, ""

@@ -1,0 +1,54 @@
+{
+  "slug": "macallan-harmony-phoenix-honey-orchid",
+  "slot_time": "17:30",
+  "channel": "ameba",
+  "platforms": ["ameba"],
+  "canonical_platform": "ameba",
+  "category": "whisky",
+  "article_type": "deep-dive",
+  "theme": "マッカラン ハーモニー コレクション V、JINGの鳳凰単叢茶が効いた限定モルトを飲む",
+  "angle": "JINGの鳳凰単叢（ホウオウタンソウ）茶から着想した限定モルトを、香り・味・パッケージの3点で読み解く。",
+  "target_chars": 5000,
+  "image_dir": "images/macallan-harmony-phoenix",
+  "date": "2026-12-09T17:34:44+09:00",
+  "research": {
+    "facts": [
+      "The Macallan Harmony Collection Inspired by Phoenix Honey Orchid Tea (Harmony Collection V) is a limited edition single malt scotch whisky.",
+      "The release is inspired by Phoenix Honey Orchid Tea (Feng Huang Dan Cong), a prized Chinese oolong tea known for its distinct floral and honeyed aroma notes.",
+      "JING Tea collaborates on the inspiration and sensory profile exploration, reflecting the complex tea notes in the single malt's maturation and blending profile.",
+      "The packaging utilizes sustainable and innovative materials, typical of The Macallan Harmony Collection series, incorporating discarded tea plant materials or sustainable paper products.",
+      "Tasting notes feature prominent floral honey, peach, apricot, and subtle woody oolong tea nuances on the palate, with a lingering elegant finish."
+    ],
+    "numbers": [
+      "The Harmony Collection V represents a special limited release continuing The Macallan's exploration of sustainable packaging and cross-industry flavor profiles."
+    ],
+    "unverified": []
+  },
+  "recent_titles": [
+    "ウイスキーの加水による香りの変化と科学",
+    "冬の家飲みに選びたいシングルモルトの選び方",
+    "バーボン樽とシェリー樽で変わるウイスキーの味わい"
+  ],
+  "image_candidates": [
+    {
+      "id": "c1",
+      "title": "A Glass of Whiskey on the Rocks",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/A_Glass_of_Whiskey_on_the_Rocks.jpg/960px-A_Glass_of_Whiskey_on_the_Rocks.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Glass_of_Whiskey_on_the_Rocks.jpg",
+      "license": "CC BY 3.0",
+      "author": "Benjamin Thompson",
+      "credit": "Photo: Benjamin Thompson / CC BY 3.0"
+    },
+    {
+      "id": "c2",
+      "title": "Glencairn Glass-pjt",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Glencairn_Glass-pjt.jpg/960px-Glencairn_Glass-pjt.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Glencairn_Glass-pjt.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Pjt56",
+      "credit": "Photo: Pjt56 / CC BY-SA 4.0"
+    }
+  ],
+  "products": [],
+  "channel_notes": "Ameba特化記事として、ドリンク・酒の分析、香りやテイスティングの深掘りに焦点を当て、導入から結論、詳細レビュー、まとめまで論理的に展開してください。Amazonリンクを使う場合は /dp/B08N5WRWNW などの関連ウイスキー/グラス商品リンクまたは適切なアフィリエイトリンクを配置してください。"
+}

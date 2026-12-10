@@ -391,6 +391,10 @@ X公式APIは無料枠では投稿できないため使わない。note/amebaと
 | 新規フォロワーへのお礼DM | フォロバ+DM | フォロバのみ（`--no-dm`） | `scripts/scheduled/run-x-follow-dm.ps1` |
 
 2026-11-25にユーザー判断で**アンフォローのみ 5〜10 → 50〜100 件/日**へ引き上げた（他の上限は据え置き）。
+2026-12-07にユーザー判断で**自動いいねの上限を100件/日へ引き上げた**（hard cap自体も60→100に変更。
+`scripts/x_automation_config.py` の `LIMIT_SPECS` と、`scripts/x_deploy.py` / `scripts/x_consultant.py` の
+フォールバック用 `LIMIT_ALLOWLIST` 相当の辞書を同期して更新し、`data/x-consulting/managed-limits.json` の
+実効値も100に設定済み。自動改善システム（`x_consultant.py`/`x_deploy.py --auto-safe`）はこの新cap内で調整する）。
 11/20以降、課金ボタンでスキップした同じ10アカウントを毎回処理してアンフォローが0件だったため、
 `skip_subscription_button` のハンドルを `data/x-unfollow-log.jsonl` から読み出して候補から除外するよう修正した。
 
@@ -569,10 +573,16 @@ Ameba の `ameba-auto-engage.py` と同じ方式を note / はてなにも追加
   views≧150・返信≧2・返信率≧0.01%（`X_HRC_MIN_VIEWS` / `X_HRC_MIN_REPLIES` / `X_HRC_MIN_REPLY_RATE_PCT`）。
   返信率のフロアは極端に反応のない投稿を除くための緩い値で、実測の人気投稿は 0.01〜0.3% 程度。
   表示数が読めない投稿は順位付けできないので候補外。広告・宣伝・スパム・URL/メンションのみも除外。
-- **上限は専用枠**: `X_MAX_HIGH_REACH_COMMENTS_PER_DAY`（既定20、cap20、step1）を
-  `data/x-consulting/managed-limits.json` に追加。既存の返信枠（`X_MAX_REPLIES_PER_DAY` /
+- **上限は専用枠**: `X_MAX_HIGH_REACH_COMMENTS_PER_DAY`（既定10、cap20、step1。2026-12-07にユーザー判断で
+  20→10へ引き下げ）を `data/x-consulting/managed-limits.json` に追加。既存の返信枠（`X_MAX_REPLIES_PER_DAY` /
   `X_MAX_AUTO_REPLIES_PER_DAY`）は消費しない。キーは `x_automation_config.py` / `x_deploy.py` /
   `x_consultant.py` のallowlistにも登録済みで、自動調整対象。1サイクル最大1件。
+  **バグ修正（2026-12-07）**: この記述は以前から「allowlistに登録済み」としていたが、実際には
+  `x_automation_config.py` の `LIMIT_SPECS` にキー自体が存在しておらず、`get_limit()` が
+  `spec is None` の分岐で即座に呼び出し元のデフォルト値(20)を返すだけで、managed-limits.json の値を
+  一切見ていなかった（自動調整も効いていなかった）。今回の引き下げ作業と合わせて `LIMIT_SPECS` /
+  `x_deploy.py` / `x_consultant.py` のフォールバック辞書にこのキーを追加し、実際に managed 値で
+  governance されるように修正した。
 - **LLMへの入力制限**: 表示数・返信率・ランキング情報はプロンプトに渡さない（`build_high_reach_comment_prompt()`）。
   内部の指標や運用施策がコメント文に漏れるのを防ぐため。モデルは `x_llm.py` の無料opencodeチェーンのみ
   （gemini-3.5-flash-lite → longcat → iceman → flint、Claude不使用）。宣伝・荒らし等はLLMが `null` を返してスキップ。
@@ -625,6 +635,98 @@ Ameba の `ameba-auto-engage.py` と同じ方式を note / はてなにも追加
 - **スクリプト**: `scripts/x-normal-post.py`（話題ローテーション・生成・ガード・状態管理・投稿）。本文生成は `x_llm.py::generate_normal_posts()`（無料opencodeチェーンのみ、Claude不使用）。外部Webの手がかりは `x_web_context.py`（失敗しても生成続行、`X_NORMAL_POST_WEB_CONTEXT=0` で停止可）。
 - **話題**: ウイスキー／ハイボール／カクテル／酒器／DTM／DAW／ジャズ／レコード／映画／読書／自宅サーバー／自作PC／ヘッドホン／オーディオ／プログラミング。直近12投稿で使った話題は避け、3候補を1回のLLM呼び出しで作って1本だけ投稿する。
 - **安全策**: `x_content_guard.find_unsafe_reasons(strict=True)`（内部設計・SNS運用実験の漏洩を止める）、直近投稿との類似度チェック（`difflib` 0.72以上／部分文字列一致で破棄）、50〜110字・加重270字以内・絵文字1個までの正規化を通過した文だけ送信。3回ガードに落ちたら投稿せず `data/x-consulting/normal-post-guard.jsonl` に理由だけ記録する（監査用・git管理外）。
+- **バグ修正（2026-12-07）**: 新規実装時、本体が呼ぶ `x_llm.generate_normal_posts()` が実際には定義されておらず、
+  このスクリプトは一度も実行できていなかった（`--once`等を叩けば即`AttributeError`）。今回の画像添付機能の
+  実装と合わせて `x_llm.py` に `build_normal_post_prompt()` / `parse_normal_posts()` / `generate_normal_posts()`
+  を追加し、実機ドライランで3件生成→選定→投稿文確定まで動くことを確認済み。
+- **画像添付（2026-12-07、ユーザー指示で追加）**: 既定で**80%の確率**(`X_NORMAL_POST_IMAGE_PCT`、managed-limits.json
+  で調整可。allowlist登録済み・cap100・step10)で投稿に画像を1枚添付しようとする。画像の出所は
+  **Wikimedia Commonsの CC0 / パブリックドメインのみ**(`scripts/x_image_search.py::search_commons_image()`)。
+  一般の画像検索エンジン(DuckDuckGo/Bing)はAPIキー無しでは実用にならないため不採用にした経緯あり
+  (DuckDuckGoはJSチャレンジで弾かれる、BingはJS未実行だと無関係な画像しか返らない。2026-12-07実機確認)。
+  Amazon商品ページの画像を使う案も検討したが、既存方針「Amazon商品ページの画像は使わない(規約上グレー)」
+  (下記「アフィリエイト画像リンクの配置場所とデザイン」参照)と矛盾するため不採用。
+  CC BY/CC BY-SAも使えば画像の母数は増えるが、投稿本文に出典・クレジットを書かない運用のため
+  帰属表示の条件を満たせず、当初はCC0限定のまま進めることをユーザーが選択した(2026-12-07)。
+  - **CC0限定を撤回(2026-12-07、同日中にユーザー指示「CCは度外視するようにして」)**: CCの種類
+    (BY/BY-SA等の帰属表示義務)を区別するのをやめ、`fetch_image.py`(ブログ画像)と同じ基準
+    (NC=非営利限定・ND=改変禁止のライセンスだけ除外し、それ以外は許容)に統一した。
+    `x_image_search.py::_is_safe_license()` が `BANNED_LICENSE` 正規表現(fetch_image.pyと共有)で
+    判定する。投稿本文にクレジットを付けない状態でCC BY/CC BY-SA画像を使うことになる(帰属表示義務を
+    実質満たさない)点は承知の上でのユーザー判断。変更後、「Sennheiser HD800S」「open-back headphones」
+    等の以前はCC0が無く不発だった検索語でCC BY-SA画像が取得できることを確認済み(ただし「PCCOOLERの
+    ファン型番」「小説の具体タイトル」のようにCommons自体に該当画像が無いケースは引き続き画像なしになる
+    ——これはライセインスではなく画像コンテンツの網羅性の問題)。
+  - **実在人物の誤マッチ事故と顔検出フィルタ(2026-12-07、同日中に発見・対策)**: CC制限緩和直後の
+    ドライランで、「Sennheiser HD 600」が実在のトランペット奏者(Alison Balsom氏)のポートレート写真
+    (たまたま首にヘッドホンが写っていただけ)に誤マッチした。ライセンス上は合法でも、無関係な文脈で
+    実在人物の写真を使うのは肖像権・誤解を招くリスクがあるため、`x_image_search.py` にOpenCVの
+    顔検出(Haar Cascade、`haarcascade_frontalface_default.xml`)を追加し、顔が写っている候補を
+    機械的に除外するようにした(ユーザー承認)。
+    - **依存関係の罠**: `opencv-python-headless` の最新版(5.1.0系)は `cv2.CascadeClassifier` も
+      `cv2.data.haarcascades` のXMLバンドルも含まれておらず(`objdetect`相当のAPIが無い)、
+      インストール直後は動かなかった。**`opencv-python-headless==4.10.0.84` に固定してインストール
+      し直すことで解決**(4.x系はwheelにhaarcascadeのXMLが同梱されている)。将来 `pip install -U` 等で
+      5.x系に上がると壊れるので、要件ファイルを作る場合はバージョンを固定すること。
+    - 修正後、「Sennheiser HD 600」が正しく製品写真(`Hd600 klein.jpg`)に落ち着くことを確認済み
+      (誤マッチだった人物写真はスキップされ、次点の候補が採用された)。
+    - 検出に失敗した場合は安全側(顔ありとみなして除外)に倒す。完全な精度ではない(横顔・小さい顔・
+      イラスト調の顔等は見逃す可能性がある)が、明らかな人物写真の大半は弾ける。
+  - 仕組み: `x_llm.generate_normal_posts()` が各候補に `image_query`(写真が見つかりそうな具体的対象物名。
+    無ければnull)も合わせて生成する → 採用した候補にimage_queryがあれば、`X_NORMAL_POST_IMAGE_PCT`の
+    確率ゲートを通過した場合だけCommonsを検索 → 実写判定(`fetch_image.py::photo_problem()`を再利用)と
+    ライセンス確認(NC/ND以外は許容)を通った最初の1枚をJPEGで一時ディレクトリに保存して添付、
+    見つからなければ(ゲート落選・候補なし・該当画像なし)自動でテキストのみの投稿にフォールバックする。
+  - 投稿は `post-to-x.py::post_text_with_image()`(新規)。`input[data-testid="fileInput"]`への
+    `set_input_files()`で画像をアップロードし、`data-testid="attachments"`にプレビューが出るのを待ってから
+    送信する。**実機検証済み(2026-12-07)**: `X_NORMAL_POST_IMAGE_PCT`を一時的に100%にして
+    `--once --force --publish`で実投稿(酒器の話題、画像検索語「木村硝子 ピッコリーノ」→不発→
+    話題汎用語「sake cup」でCC0画像(Sake set.jpg、Public domain)を発見・添付)。
+    投稿後にスクリーンショットで実際に本文+画像が正しく表示されることを確認済み
+    (https://x.com/i/status/2129935921630093583 )。検証後はprobabilityを80%に戻し済み。
+  - **検索語の段階的フォールバック(2026-12-07追加)**: 最初のドライランでは「PCCOOLERのファン型番」
+    「村上春樹の小説名」のような具体的な固有名詞だと、該当するCC0実写がCommonsに無く3回とも画像なしに
+    なった。一般のブラウザ画像検索(Google/Bing)を使う案も検討したが、**CC0かどうかを機械的に正確に
+    判定する手段が無い**(Googleの「使用権」フィルタはCC0とCC BY-SA等を区別しない大雑把な括りのため、
+    判定を誤るとCC0限定の意味が崩れる)という理由で不採用にし、代わりに**検索語を段階的に変えて
+    Commons検索自体をやり直す**方式にした(ユーザー指示)。
+    各話題(TOPICS)に `image_fallback`(CC0が見つかりやすい汎用語、英語。例: ウイスキー→"whisky bottle"、
+    読書→"bookshelf"、自作PC→"PC case fan")を事前に用意し、`resolve_image()` が
+    ①LLMの`image_query`(具体的)→②話題の`image_fallback`(汎用的)の順で `x_image_search.search_commons_image()`
+    を試し、最初に見つかった時点で確定する(両方外れた場合のみテキストのみにフォールバック)。
+    15話題すべての`image_fallback`は事前に実機でCC0画像が見つかることを確認済み。
+    実際のドライランで「容疑者Xの献身」(具体語)→不発→「bookshelf」(汎用語)→CC0画像発見、という
+    2段目フォールバックの動作を確認済み。
+  - 試行ログ(どの検索語で見つかった/全滅したか)は `data/x-consulting/normal-post-image.jsonl` に
+    `queries_tried` / `query_used` 付きで記録する(git管理外、監査用)。
+  - **画像ソースをAmazon商品画像へ変更(2026-12-07、同日中にユーザー指示「やっぱAmazonの商品画像を
+    ポスト+画像の形式で投稿したい」)**: 上記のWikimedia Commons経由(CC0→CC不問)の流れから、
+    **Amazon.co.jpの検索結果から直接商品画像を取得する方式に切り替えた**。これは
+    「アフィリエイト画像リンクの配置場所とデザイン」節にある既存方針
+    **「Amazon商品ページの画像は使わない(規約上グレーなため)」を明確に上書きする判断**で、
+    ユーザーに(1)Amazon利用規約上グレーであること(2)PA-API(正規手段)はアソシエイト本承認が
+    済んでいない可能性があり使えないかもしれないこと(3)商品写真の著作権は通常メーカー/Amazon側に
+    あり無断転載になり得ること、を説明した上で「スクレイピング(リスクを承知)」を選択された。
+    - 実装は `scripts/x_image_search.py::search_amazon_image()`。`https://www.amazon.co.jp/s?k=<検索語>`
+      をBeautifulSoupで解析し、`div[data-component-type="s-search-result"]` から最初に見つかった
+      商品の`data-asin`と`img.s-image`のサムネイルURLを取得する。サムネイルURLの画像サイズ指定
+      (例 `._AC_UL320_.`)を`._AC_SL1500_.`に文字列置換する既知のAmazon画像URLの仕組みで、
+      検索結果のサムネイルではなく高解像度の商品画像をダウンロードする。
+    - 実写判定(`photo_problem()`)・顔検出(`_has_face()`、モデル着用写真等を除外)は
+      Commons時代と同じものをそのまま適用する(取得元によらず同じ安全策)。
+    - ライセンス概念は無し(Amazon画像はCC表記を持たないため)。`resolve_image()`の2段階検索語
+      フォールバック(具体語→話題の汎用語)はそのまま維持。
+    - **実機確認済み(2026-12-07)**: Commonsでは見つからなかった「容疑者Xの献身 文庫」
+      「PCCOOLER F3-P130-WH」「木村硝子 ピッコリーノ」のいずれも、Amazon検索では一発で
+      該当する実商品画像を取得できた(書籍の表紙、PCケースファンの実物、ワイングラスの実物)。
+      ドライラン2回でも1回目の検索語(具体語)だけで2/2とも画像発見(フォールバック不要)。
+      Commons(CC0限定時・CC不問時とも)より大幅にヒット率が高い。
+    - `search_commons_image()`(Wikimedia Commons経由)は現在呼ばれていないが、コードとしては
+      残してある(将来Amazon方式を見直す場合の参考用)。
+    - ⚠️ Amazonのスクレイピングはサイト構造変更やボット対策強化で突然動かなくなるリスクがある
+      (Commons APIのような安定した公開APIではない)。失敗時は例外を飲んでNoneを返し
+      テキストのみの投稿にフォールバックする設計のため、ブログ公開同様「失敗してもジョブは止まらない」
+      が、ヒット率が急に0に落ちた場合はAmazon側のブロックを疑うこと。
 - **頻度（2026-12-01 変更）**: 1日 **15〜30件**。起動時に当日の目標件数を `X_NORMAL_POSTS_PER_DAY_MIN`〜`X_MAX_NORMAL_POSTS_PER_DAY`（既定15〜30）からランダムに1つ決め、`data/x-normal-post-state.json` の `daily_targets` に日付ごとに保存する。投稿間隔は「残り時間 ÷ 残り件数」を基準に 0.65〜1.35 倍で揺らし、`X_NORMAL_POST_INTERVAL_MIN`／`MAX`（既定25〜90分）にクランプする。投稿時間帯は既定 07:00〜23:59。連続実行で同じ分に重ならないよう最低間隔 `X_NORMAL_POST_MIN_GAP_MIN`（既定10分、環境変数のみ）を設ける。キーは `x_automation_config.py` に追加し、`x_deploy.py` / `x_consultant.py` のallowlistにも登録済み。
 - **排他**: `Local\kingsworksub-blog-x-jobs` ミューテックスを他Xジョブと共有。**常駐ループは1サイクルごとに自分でミューテックスを取得・解放する**ため、ランナー側で `Invoke-WithJobLock` に包んではいけない（1日中ロックを保持して他Xジョブを止めてしまう）。状態は `data/x-normal-post-state.json`（git管理外、日次カウンタ・日次目標・直近120件の履歴）。
 - **タスク**: `blog-x-normal-post-task`、登録スクリプト `scripts/schedule-normal-post.ps1`、ランナー `scripts/scheduled/run-normal-post.ps1`。`--loop --publish` の常駐プロセスを**ログオン時**と毎日**06:55**の保険トリガーで起動する。`MultipleInstances=IgnoreNew` で二重起動を防ぎ、`ExecutionTimeLimit` は無制限（1日中動かすため）。夜間や当日目標達成後はスクリプト自身が翌朝 07:00 まで待機する。
@@ -719,7 +821,7 @@ Ameba の `ameba-auto-engage.py` と同じ方式を note / はてなにも追加
      LLMが投稿文を生成して投稿（1日1件・最低8時間間隔を既定とし、上限も自動調整対象）。
 2. **自動調整の範囲と安全策**（`scripts/x_automation_config.py` の `LIMIT_SPECS` /
    `POLICY_SPECS` が一元管理）
-   - 返信上限（2ジョブ合算10、cap20）・いいね上限（30、cap60）・フォローアップいいね（3、cap8）
+   - 返信上限（2ジョブ合算10、cap20）・いいね上限（既定30、cap100。2026-12-07にユーザー判断で60→100へ引き上げ、実効値も100に設定済み）・フォローアップいいね（3、cap8）
    - **新規投稿数上限**（1、cap3）・投稿最低間隔（8h、2〜24h）・日中/深夜の巡回間隔
    - リンク確率（35%、0〜70%）・リンク方針 `X_LINK_POLICY`
    - キーごとに hard cap / min / 1回の最大変化幅(step) を設定。1日5件・24時間cooldownも維持。

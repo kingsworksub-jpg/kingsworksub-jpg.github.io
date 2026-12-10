@@ -1,0 +1,20 @@
+{
+ "title": "ChatGPTのCustom GPT終了へ：2026年12月11日を見据えたプラグイン移行の全体像と引き継ぎ仕様",
+ "description": "OpenAIが発表した2026年12月11日のCustom GPT提供終了に向け、プラグイン移行で何が残り何が失われるのか、指示文や知識ファイルの引き継ぎ仕様を徹底解説します。",
+ "tags": [
+  "ChatGPT",
+  "Custom GPT",
+  "プラグイン",
+  "移行ガイド"
+ ],
+ "x_post": "ChatGPTのCustom GPTが2026年12月11日に提供終了。プラグイン移行で引き継げる設定や失われる機能、事前のバックアップ手順を徹底解説します。\n{{CANONICAL_URL}}\n#ChatGPT #CustomGPT",
+ "figures": [
+  {
+   "candidate_id": "c1",
+   "local_path": "images/chatgpt-chatgpt-custom-gpt/ChatGPT-Logo.svg.png",
+   "alt": "ChatGPTのロゴマーク",
+   "caption": "ChatGPTのロゴマーク",
+   "credit": "Photo: OpenAI / Public domain"
+  }
+ ]
+}

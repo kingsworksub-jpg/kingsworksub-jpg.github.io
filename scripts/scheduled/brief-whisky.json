@@ -1,0 +1,72 @@
+{
+  "slug": "michael-giles-king-crimson-drumming",
+  "slot_time": "21:30",
+  "channel": "note",
+  "platforms": [
+    "note"
+  ],
+  "canonical_platform": "note",
+  "category": "jazz",
+  "article_type": "deep-dive",
+  "theme": "Michael Gilesのリズム感、King Crimson初期の拍を組み立てたドラマー",
+  "angle": "初代ドラマーの独特な拍の感覚が『In the Court of the Crimson King』の緊張感をどう生んだかを考える。",
+  "target_chars": 5000,
+  "image_dir": "images/michael-giles-drumming",
+  "date": "2026-12-08T21:34:16+09:00",
+  "research": {
+    "facts": [
+      {
+        "text": "Michael Giles was the co-founder and original drummer of the progressive rock band King Crimson.",
+        "source": "https://en.wikipedia.org/wiki/Michael_Giles"
+      },
+      {
+        "text": "His inventive approach to drumming and extraordinary rhythmic imagination were fundamental to King Crimson’s pioneering sound on In the Court of the Crimson King.",
+        "source": "https://en.wikipedia.org/wiki/Michael_Giles"
+      },
+      {
+        "text": "In the Court of the Crimson King was released in 1969 and is considered one of the defining albums of progressive rock.",
+        "source": "https://en.wikipedia.org/wiki/In_the_Court_of_the_Crimson_King"
+      },
+      {
+        "text": "Michael Giles utilized a dynamic, jazz-influenced drumming style that incorporated polyrhythms and intricate cymbal work, contributing significantly to the tension and atmosphere of tracks like 21st Century Schizoid Man.",
+        "source": "https://en.wikipedia.org/wiki/Michael_Giles"
+      },
+      {
+        "text": "Michael Giles left King Crimson after the first American tour in 1969, but his foundational drumming style shaped the early progressive rock era.",
+        "source": "https://en.wikipedia.org/wiki/Michael_Giles"
+      }
+    ],
+    "numbers": [
+      {
+        "number": "1969",
+        "context": "Release year of In the Court of the Crimson King"
+      }
+    ],
+    "unverified": []
+  },
+  "recent_titles": [
+    "ジャズとプログレの交差点：マイルス・デイヴィスが遺した電気楽器の衝撃",
+    "ビル・エヴァンスの左手：モダン・ジャズピアノの和音構築を紐解く",
+    "ジョン・コルトレーンの夜：『A Love Supreme』に宿る祈りとフリージャズの境界"
+  ],
+  "image_candidates": [
+    {
+      "id": "c1",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Antonio_Sanchez.jpg/960px-Antonio_Sanchez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Antonio_Sanchez.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Geneviève Ruocco The Hague, NL",
+      "credit": "Photo: Geneviève Ruocco The Hague, NL / CC BY-SA 2.0"
+    },
+    {
+      "id": "c2",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Antonio_S%C3%A1nchez_%26_Migration%2C_LantarenVenster_Rotterdam_11_januari_2019_-_Antonio_S%C3%A1nchez_%2851435708902%29.jpg/960px-Antonio_S%C3%A1nchez_%26_Migration%2C_LantarenVenster_Rotterdam_11_januari_2019_-_Antonio_S%C3%A1nchez_(51435708902).jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Antonio_S%C3%A1nchez_%26_Migration,_LantarenVenster_Rotterdam_11_januari_2019_-_Antonio_S%C3%A1nchez_(51435708902).jpg",
+      "license": "CC BY 2.0",
+      "author": "Dirk Neven",
+      "credit": "Photo: Dirk Neven / CC BY 2.0"
+    }
+  ],
+  "products": [],
+  "channel_notes": "Note exclusive article on Michael Giles and King Crimson drumming. Focus on rhythmic structure, jazz influence, and 1969 album impact. Provide extensive 5000 character deep-dive analysis on jazz-rock drumming."
+}

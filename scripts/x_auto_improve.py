@@ -323,6 +323,8 @@ def build_prompt(action: dict[str, Any], link_policy: str, link_pct: int, retry_
         "- 元ネタの言い回しをそのまま引用しない。\n"
         "- 宣伝臭を抑え、話題そのものを具体的に伝える。\n"
         "- 冒頭は話題そのものの具体的な問いかけか、意外性のある事実から始める（運用や改善の話は絶対に書かない）。\n"
+        "- 返信が自然に生まれるよう、文末は「あなたはどう？」「どれ派？」のような大げさな煽りではなく、"
+        "読者が一言返しやすい小さな問いかけ・余白で締める（例: 好み/体験/おすすめを聞く）。\n"
         "- リンクは、この話題と関連し、読者の理解に役立つと判断したときだけ needed=true。\n"
         "- kind=youtube のときは query にYouTube検索語を入れる。kind=blog のときは query に記事タイトルの手がかりを入れる。\n"
         "- link_policy が native_then_first_reply のとき、本文にURLを入れない（URLは最初の返信）。\n"

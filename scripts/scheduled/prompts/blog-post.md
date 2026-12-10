@@ -19,9 +19,14 @@ GitHub を選ばない記事は、はてな/Ameba/note のいずれか（また�
 `C:Usersnorio...` のような存在しないパスになって `FileNotFoundError` になる（`/tmp/...` はそのまま使ってよい）。
 Write ツールで作ったファイルを Bash で使うときも、同じ `/` 区切りのパスを渡すこと。
 
+**この環境のシェルは Windows PowerShell 5.1 である。`&&` は使えない**（`git commit ... && git push` は
+`トークン '&&' は、このバージョンでは有効なステートメント区切りではありません` で失敗する）。
+コマンドを1つずつ別々に実行し、前のコマンドが成功したことを確認してから次を実行する。`.secrets/*.env` を
+読む必要があるときだけ `bash -lc '...'` でまとめる。
+
 ## 1. 開始前の確認
 
-1. `git pull --rebase origin main`
+1. `git pull --rebase --autostash origin main`（`--autostash` が無いと、他ジョブが残した未コミット変更で失敗する）
 2. `python scripts/topic_plan.py health` が **3以上**なら、連続失敗のため何もせず「停止中（連続失敗）」と出力して終了する。
 3. `python scripts/topic_plan.py today-count` が **6以上**なら「本日の上限（6記事）に到達」と出力して終了する（手動投稿も含めて数えている）。
 4. `python scripts/topic_plan.py slot` でこの回の時間帯スロット（`time` / `channel` / `label`、`categories` か `article_types` の優先条件）を確認する。
@@ -37,7 +42,8 @@ Android アプリで削除されたネタはここで自動的に除外され、
   （github / hatena / ameba / note）のカテゴリーでキューに足してから、もう一度 claim する。
 - 取り出したネタ（JSON）の `id` を控える。状態は `in_progress` になる。出力には `channel`（スロットのチャンネル＝性格ヒント）・`platforms` / `canonical_platform`（配信先）・`slot_time`・`slot_label`
   （今回のスロット）も含まれる。ここで一度
-  `git add scripts/topics-queue.json scripts/topic-log.json scripts/pipeline-status.json scripts/topic-requests && git commit -m "Claim <id>" && git push origin main`。
+  `git add scripts/topics-queue.json scripts/topic-log.json scripts/pipeline-status.json scripts/topic-requests` →
+  `git commit -m "Claim <id>"` → `git push origin main`（`&&` でつながず1つずつ実行）。
 - **アプリから追加されたネタ**（`source_of_idea: "user"`、`needs_research: true`）は、テーマとメモしか無い。`sources`・`images`・`keywords` は
   このあとの手順で自分で集める。`category` が空なら、手順1で確認した今回のスロットのチャンネル（github / hatena / ameba / note）に合う既存カテゴリーから、
   内容に合うものを選ぶ（合わなければ新カテゴリーも可）。`article_type` が空なら記事の型を決める。メモ（`angle`）はユーザーの希望なので必ず反映する。
@@ -56,7 +62,7 @@ Android アプリで削除されたネタはここで自動的に除外され、
 リサーチは `python scripts/oc_research.py` に任せる。メインで WebSearch / WebFetch を直接呼ばない。
 比較記事など対象が複数あるときは、対象ごとに並列で実行してよい。
 `oc_research.py` は既定で4つのモデルを順に試し、最初に検査を通った結果を返す:
-`google/gemini-3.5-flash-lite` → `google/gemini-3.5-flash#high` → `opencode/deepseek-v4.1-flash-free` → `opencode/longcat-2.5-free`。
+`google/gemini-3.5-flash-lite` → `google/gemini-flash-latest` → `opencode/deepseek-v4.1-flash-free` → `opencode/iceman-free`。
 各 attempt で exit code・空出力・JSON解析・facts/source数・URL到達・言語混入を検査し、失敗したら次のモデルへ進む（`--retries 3` が既定＝4 Attempts）。
 `--model` は単一モデルに固定したい場合（狭い深掘りなど）だけ使う。
 
@@ -78,7 +84,7 @@ Android アプリで削除されたネタはここで自動的に除外され、
    - `oc_research.py` は読み取り専用（ファイル作成・画像取得・ASIN の書き換えはしない）。
    - 再実行も失敗したら、手順4の前に `python scripts/topic_plan.py reject <id> --reason "<理由>"` で終了する。
 3. 結果を読み、事実が食い違う・あいまいな点は、追加で `oc_research.py` を
-   `--model "google/gemini-3.5-flash#high"` かつ狭いテーマで再実行して確かめる（単一モデル固定の深掘り用）。
+   `--model "google/gemini-flash-latest#high"` かつ狭いテーマで再実行して確かめる（単一モデル固定の深掘り用）。
    **`research` JSON に無い事実は記事に書かせない**（手順4の `research` に転記する）。
 4. 事実が確かめられない・題材が存在しない・既存記事と同じ内容だと分かったら、
    `python scripts/topic_plan.py reject <id> --reason "<理由>"` → 手順2からやり直す（やり直しは1回の実行で2回まで）。
@@ -87,12 +93,12 @@ Android アプリで削除されたネタはここで自動的に除外され、
 
 **記事の生成（本文・タイトル・frontmatter・画像の選定と配置・X投稿文）は自分で書かない。** `scripts/oc_generate.py` が
 opencode で4つのモデルを順に試し、最初に検査を通ったものを使う:
-`google/gemini-4-hydrogen` → `google/gemini-3-flash-preview` → `opencode/iceman-free` → `google/gemini-3.5-flash-lite`。
+`google/gemini-flash-latest` → `opencode/iceman-free` → `google/gemini-3.5-flash-lite` → `opencode/deepseek-v4.1-flash-free`。
 既定は1モデル1リクエストの単発モード（`--agent plan`。ファイルを作らせず、最終回答に記事と meta を出させる）で、
 無料枠のリクエストを消費しない。`--mode agentic` にすると従来どおりモデルがファイルを書く。
 `big-pickle` は本文生成には絶対に使わない（2026-10-02 の言語混入・未公開完了報告事故）。
 `OC_GENERATE_MODEL` / `--model` で単一モデル固定、`--models` でチェーン丸ごと上書きできるが、通常は指定しない。
-このジョブ自身（opencode / `google/gemini-3.5-flash#high`）の仕事は「ブリーフ（調査結果と画像候補）を用意する」
+このジョブ自身（opencode / `google/gemini-flash-latest#high`）の仕事は「ブリーフ（調査結果と画像候補）を用意する」
 「生成結果を読んで確かめる」「選ばれた画像を取得して目視する」「公開する」の4つ。
 
 1. **ブリーフを作る**（`/tmp/<slug>-brief.json`）。次のキーを必ず入れる。
@@ -220,7 +226,7 @@ GitHub への公開を外部投稿の前提条件にしない。**`platforms` �
      で10案の中から最適なシリーズ名を選定し、本文先頭に「シリーズ名 第N回」のバナーを挿入する。
      **タイトルは絶対に変更しない**（`platform_sync.py verify()` が frontmatter のタイトル完全一致で記事を照合するため）。
      出力JSONの `series` / `series_no` を控えてから
-     `source .secrets/hatena.env && bash scripts/post-to-hatena.sh "<タイトル>" /tmp/<slug>.html publish`
+     `bash -lc 'source .secrets/hatena.env && bash scripts/post-to-hatena.sh "<タイトル>" /tmp/<slug>.html publish'`
      で投稿し、`scripts/post-platforms.json` の該当slugに `hatena_entry`（レスポンスのentry ID）と
      `hatena_series` / `hatena_series_no` を記録して commit & push する。
    - `note` → `python scripts/convert-to-note.py <slug>` → `python scripts/post-to-note.py --slug <slug> --publish`
@@ -262,9 +268,9 @@ GitHub への公開を外部投稿の前提条件にしない。**`platforms` �
      - [note版（厳選ノウハウ・裏側）はこちら](https://note.com/shining_finger01)
      ```
 7. 記録:
-   - `python scripts/topic_plan.py complete <id> --slug <slug> --platforms "<カンマ区切りの配信先>" \
-       --canonical-platform <platform> --url "$(python scripts/distribution.py url <slug>)" \
-       [--hatena <EntryID>] [--note <key>] [--ameba <ID>]`（カテゴリーを自分で決めた場合は `--category <id>` も付ける）
+   - `python scripts/topic_plan.py complete <id> --slug <slug> --platforms "<カンマ区切りの配信先>" --canonical-platform <platform> --url "<URL>" [--hatena <EntryID>] [--note <key>] [--ameba <ID>]`（カテゴリーを自分で決めた場合は `--category <id>` も付ける）
+     `<URL>` は先に `python scripts/distribution.py url <slug>` を単独で実行し、その出力をそのまま入れる
+     （PowerShell では `$(...)` によるコマンド置換が使えない）。
    - CLAUDE.md の「はてなブログ連携」表と「note.com への投稿」表に1行ずつ追記。
    - `git add scripts/topics-queue.json scripts/topic-log.json scripts/pipeline-status.json CLAUDE.md scripts/note-drafts/<slug>.note.txt`
      → `git commit -m "Record <slug>"` → `git push origin main`。
@@ -272,13 +278,13 @@ GitHub への公開を外部投稿の前提条件にしない。**`platforms` �
 ## 失敗したとき
 
 - 途中で失敗したら、未コミットの自分の生成物（記事・画像）を削除し、`python scripts/topic_plan.py fail <id> --reason "<内容>"` を実行して
-  `scripts/topics-queue.json scripts/topic-log.json scripts/pipeline-status.json` を commit & push する。
+  `scripts/topics-queue.json scripts/topic-log.json scripts/pipeline-status.json` を commit & push する（コマンドは1つずつ実行）。
 - すでに push 済みなら、記事は公開状態のまま残し、はてな・note の失敗だけを結果に書く。
 - CronCreate などのスケジュール系ツールは使わない。最後に、結果（公開した記事の URL、またはスキップ・失敗の理由）を1〜3行で出力する。
 
 ## push について
 
-Android アプリからの削除（`scripts/topic-skips/*.json`）が同時に push されることがある。`git push` が拒否されたら `git pull --rebase origin main` してからもう一度 push する。
+Android アプリからの削除（`scripts/topic-skips/*.json`）が同時に push されることがある。`git push` が拒否されたら `git pull --rebase --autostash origin main` してからもう一度 push する。
 
 ## 一時ファイル
 

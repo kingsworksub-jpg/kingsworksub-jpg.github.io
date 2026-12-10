@@ -15,7 +15,7 @@ param(
 # Windows Task Scheduler entry point for the blog jobs (blog-post / topic-planning / topic-topup).
 # The file name is kept for compatibility with existing task actions and log names, but Claude Code
 # is no longer launched. All jobs run through opencode and switch models on failure (4 stages):
-#   - blog-post       : gemini-3.5-flash#high -> gemini-3.5-flash-lite -> deepseek-free -> longcat-free
+#   - blog-post       : gemini-flash-latest#high -> gemini-3.5-flash-lite -> deepseek-free -> iceman-free
 #   - topic-planning  : big-pickle -> gemini-lite -> gemini-high -> deepseek-free
 #   - topic-topup     : same as topic-planning
 # big-pickle is never used for article bodies (2026-10-02 mixed-language / false-completion incident).

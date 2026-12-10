@@ -1,0 +1,512 @@
+====================================================================================================
+n03e847c1a36d  窓辺の冷気を遮断して冬を快適に。断熱カーテンの選び方と効果的な設置ガイド  blocks=86 links=11
+tags: ['#寒さ対策', '#interior', '#断熱カーテン', '#窓辺の防寒']
+ [00] b007/86 pos=0.08 search:断熱カーテン DUPx4
+      H: 
+      L: 窓の寒さ対策に最適な断熱カーテンをAmazonで見る →
+      U: https://www.amazon.co.jp/s?k=%E6%96%AD%E7%86%B1%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3&tag=note-img-sub-22
+ [01] b014/86 pos=0.17 search:断熱カーテン DUPx4
+      H: 暖房効率を左右する最大の要因は「窓」にある
+      L: Amazonで断熱カーテンの価格とレビューを見る
+      U: https://www.amazon.co.jp/s?k=%E6%96%AD%E7%86%B1%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3&tag=note-img-sub-22
+ [02] b019/86 pos=0.22 search:断熱カーテン DUPx4
+      H: 厚手生地がもたらす空気層の断熱メカニズム
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E6%96%AD%E7%86%B1%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3&tag=note-img-sub-22
+ [03] b025/86 pos=0.29 search:厚手 カーテン
+      H: 厚手生地がもたらす空気層の断熱メカニズム
+      L: Amazonで厚手カーテンの価格とレビューを見る
+      U: https://www.amazon.co.jp/s?k=%E5%8E%9A%E6%89%8B+%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3&tag=note-img-sub-22
+ [04] b032/86 pos=0.38 search:カーテン 裏地 断熱
+      H: 断熱裏地を追加して熱の通り道を徹底ガード
+      L: Amazonで後付けカーテン裏地をチェックする
+      U: https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3+%E8%A3%8F%E5%9C%B0+%E6%96%AD%E7%86%B1&tag=note-img-sub
+ [05] b037/86 pos=0.43 search:断熱カーテン ロング DUPx2
+      H: 丈を床まで下ろして足元の冷えをブロックする
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E6%96%AD%E7%86%B1%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3+%E3%83%AD%E3%83%B3%E3%82%B0&tag=note
+ [06] b043/86 pos=0.51 search:断熱カーテン ロング DUPx2
+      H: 丈を床まで下ろして足元の冷えをブロックする
+      L: Amazonでロング丈の断熱カーテンを見る
+      U: https://www.amazon.co.jp/s?k=%E6%96%AD%E7%86%B1%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3+%E3%83%AD%E3%83%B3%E3%82%B0&tag=note
+ [07] b050/86 pos=0.59 search:カーテンレール カバートップ
+      H: 上部と左右の隙間を埋めるカーテンボックス
+      L: Amazonでカーテンレールカバートップを検索する
+      U: https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%AB+%E3%82%AB%E3%83%90%E3%83%BC
+ [08] b059/86 pos=0.69 search:断熱カーテン オーダー
+      H: 失敗しないためのサイズ計測と素材選びのコツ
+      L: Amazonで断熱カーテンの価格とレビューを見る
+      U: https://www.amazon.co.jp/s?k=%E6%96%AD%E7%86%B1%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3+%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC
+ [09] b066/86 pos=0.78 search:カーテン 断熱 ライナー
+      H: 断熱カーテン導入に向いている部屋と環境
+      L: 窓の隙間風を防ぐカーテンライナーをAmazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3+%E6%96%AD%E7%86%B1+%E3%83%A9%E3%82%A4%E3%83%8A%E3%83%B
+ [10] b078/86 pos=0.92 search:断熱カーテン DUPx4
+      H: まとめ
+      L: Amazonで断熱カーテンの最新ラインナップをチェックする
+      U: https://www.amazon.co.jp/s?k=%E6%96%AD%E7%86%B1%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3&tag=note-img-sub-22
+====================================================================================================
+n0edda4e5a742  自由を縛る不便さが生み出した傑作。ヤマザキマリが語る「できない」から始まる創作術  blocks=158 links=9
+tags: ['#創作論', '#essay', '#ヤマザキマリ', '#テルマエ・ロマエ', '#アイデア術']
+ [00] b010/158 pos=0.06 search:テルマエ・ロマエ DUPx5
+      H: 
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%AB%E3%83%9E%E3%82%A8%E3%83%BB%E3%83%AD%E3%83%9E%E3%82%A8&tag=note-img-sub-2
+ [01] b011/158 pos=0.07 search:テルマエ・ロマエ DUPx5
+      H: 
+      L: Amazonで『テルマエ・ロマエ』をチェックする →
+      U: https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%AB%E3%83%9E%E3%82%A8%E3%83%BB%E3%83%AD%E3%83%9E%E3%82%A8&tag=note-img-sub-2
+ [02] b048/158 pos=0.31 search:テルマエ・ロマエ DUPx5
+      H: カルチャーショックを武器に変えるヤマザキマリの視点
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%AB%E3%83%9E%E3%82%A8%E3%83%BB%E3%83%AD%E3%83%9E%E3%82%A8&tag=note-img-sub-2
+ [03] b049/158 pos=0.31 search:テルマエ・ロマエ DUPx5
+      H: カルチャーショックを武器に変えるヤマザキマリの視点
+      L: Amazonで関連書籍やグッズの価格を見る →
+      U: https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%AB%E3%83%9E%E3%82%A8%E3%83%BB%E3%83%AD%E3%83%9E%E3%82%A8&tag=note-img-sub-2
+ [04] b069/158 pos=0.44 search:イタリア 歴史 DUPx2
+      H: 古代ローマと現代日本を結びつけた想像力の飛躍
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2+%E6%AD%B4%E5%8F%B2&tag=note-img-sub-22
+ [05] b070/158 pos=0.45 search:イタリア 歴史 DUPx2
+      H: 古代ローマと現代日本を結びつけた想像力の飛躍
+      L: Amazonでイタリア関連の書籍を探す →
+      U: https://www.amazon.co.jp/s?k=%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2+%E6%AD%B4%E5%8F%B2&tag=note-img-sub-22
+ [06] b085/158 pos=0.54 search:テルマエ・ロマエ DUPx5
+      H: 制約こそが「当たり前」をユーモアに昇華させる
+      L: Amazonで最新の価格情報をチェックする →
+      U: https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%AB%E3%83%9E%E3%82%A8%E3%83%BB%E3%83%AD%E3%83%9E%E3%82%A8&tag=note-img-sub-2
+ [07] b112/158 pos=0.71 search:高級万年筆
+      H: 効率化された現代で失われつつある「余白」の価値
+      L: おすすめの筆記具や創作ツールのリストを見る →
+      U: https://www.amazon.co.jp/s?k=%E9%AB%98%E7%B4%9A%E4%B8%87%E5%B9%B4%E7%AD%86&tag=note-img-sub-22
+ [08] b152/158 pos=0.97 search:テルマエ・ロマエ 全巻
+      H: まとめ
+      L: Amazonで『テルマエ・ロマエ』の全巻セットを見る →
+      U: https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%AB%E3%83%9E%E3%82%A8%E3%83%BB%E3%83%AD%E3%83%9E%E3%82%A8+%E5%85%A8%E5%B7%BB
+====================================================================================================
+n588aacee6ada  飲み残しワインは何日もつ？赤・白・スパークリング別の冷蔵保存と栓の選び方  blocks=74 links=7
+tags: ['#ワイン保存', '#酒ハック', '#drinkhack']
+ [00] b006/74 pos=0.08 asin:B00004S1DB DUPx5
+      H: 
+      L: ワインセーバー 真空ポンプをAmazonで見る →
+      U: https://www.amazon.co.jp/dp/B00004S1DB?tag=note-img-sub-22
+ [01] b011/74 pos=0.15 asin:B00004S1DB DUPx5
+      H: 結論と目安データ：種類別の冷蔵保存期間と適切な栓の早見表
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B00004S1DB?tag=note-img-sub-22
+ [02] b029/74 pos=0.40 asin:B00004S1DB DUPx5
+      H: 真空ポンプと不活性ガスは何をするのか：保存システムの働き
+      L: ワインセーバー 真空ポンプのAmazonで価格とレビューを見る
+      U: https://www.amazon.co.jp/dp/B00004S1DB?tag=note-img-sub-22
+ [03] b035/74 pos=0.48 asin:B00004S1DB DUPx5
+      H: 赤・白ワインを3〜5日もたせる実践手順と真空ポンプの使い方
+      L: ワインセーバー 真空ポンプをAmazonで詳しく確認する
+      U: https://www.amazon.co.jp/dp/B00004S1DB?tag=note-img-sub-22
+ [04] b046/74 pos=0.63 asin:B001VV8X1S DUPx2
+      H: スパークリングワインを1〜3日保つための専用ストッパーの役割
+      L: シャンパンストッパーのAmazonで価格とレビューを見る
+      U: https://www.amazon.co.jp/dp/B001VV8X1S?tag=note-img-sub-22
+ [05] b060/74 pos=0.82 asin:B001VV8X1S DUPx2
+      H: 経過日数ごとの変化と使い分け：どんな人にどの保存法が向くか
+      L: 真空ポンプとあわせて揃えたいシャンパンストッパーをAmazonで見る
+      U: https://www.amazon.co.jp/dp/B001VV8X1S?tag=note-img-sub-22
+ [06] b066/74 pos=0.90 asin:B00004S1DB DUPx5
+      H: まとめ：年末年始の飲み残しを無理なく楽しむ保存チェックリスト
+      L: ワインセーバー 真空ポンプをAmazonで確認する
+      U: https://www.amazon.co.jp/dp/B00004S1DB?tag=note-img-sub-22
+====================================================================================================
+nb920f0cef632  日本酒の温度と香りを科学する：チタン製酒器が冷酒体験を変える物理的理由  blocks=70 links=7
+tags: ['#燕三条', '#冷酒', '#科学的分析', '#チタン酒器', '#日本酒ツール', '#drinktools']
+ [00] b009/70 pos=0.13 asin:B00332GXX8 DUPx4
+      H: 数値で見るチタンの物理特性と酒器としての適性
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B00332GXX8?tag=note-img-sub-22
+ [01] b014/70 pos=0.20 asin:B00332GXX8 DUPx4
+      H: 数値で見るチタンの物理特性と酒器としての適性
+      L: Amazonで価格とレビューを見る：ホリエ 新潟県燕産 チタン二重タンブラー 華チタン
+      U: https://www.amazon.co.jp/dp/B00332GXX8?tag=note-img-sub-22
+ [02] b026/70 pos=0.38 asin:B004W8H098 DUPx3
+      H: 熱伝導率の抑制がもたらす理想的な保冷持続時間
+      L: Amazonで価格とレビューを見る：HORIE(ホリエ) 新潟県燕産 純チタンぐい呑み
+      U: https://www.amazon.co.jp/dp/B004W8H098?tag=note-img-sub-22
+ [03] b036/70 pos=0.52 asin:B004W8H098 DUPx3
+      H: 生体適合性と耐食性が約束する長期的な安全性と品質
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B004W8H098?tag=note-img-sub-22
+ [04] b046/70 pos=0.67 asin:B004W8H098 DUPx3
+      H: 冷酒のポテンシャルを引き出す具体的な使用手順と温度帯
+      L: Amazonで価格とレビューを見る：HORIE(ホリエ) 新潟県燕産 純チタンぐい呑み
+      U: https://www.amazon.co.jp/dp/B004W8H098?tag=note-img-sub-22
+ [05] b052/70 pos=0.75 asin:B00332GXX8 DUPx4
+      H: 繊細なチタン酒器を保護するための洗浄と保管のルール
+      L: 関連アクセサリ：チタン製品のお手入れに最適なソフトクロス
+      U: https://www.amazon.co.jp/dp/B00332GXX8?tag=note-img-sub-22
+ [06] b062/70 pos=0.90 asin:B00332GXX8 DUPx4
+      H: まとめ
+      L: Amazonで見る → ホリエ 新潟県燕産 チタン二重タンブラー 華チタン
+      U: https://www.amazon.co.jp/dp/B00332GXX8?tag=note-img-sub-22
+====================================================================================================
+n11adb9dc9ef1  『Oxygène』50周年盤が11月に出る。ジャールが自宅で重ねたシンセの音を、宅録の原点として聴き直す  blocks=63 links=5
+tags: ['#music', '#宅録', '#名盤', '#シンセサイザー', '#電子音楽', '#ARP2600', '#JeanMichelJarre', '#Oxyg', '#EMSVCS3']
+ [00] b010/63 pos=0.16 search:jean-michel jarre oxygene
+      H: 50周年エディションで変わるもの、変わらないもの
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=Jean-Michel+Jarre+Oxygene&tag=note-img-sub-22
+ [01] b018/63 pos=0.29 asin:B07DR91M1X DUPx4
+      H: パリのアパートで、一人きりで録った6つのパート
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B07DR91M1X?tag=note-img-sub-22
+ [02] b026/63 pos=0.42 asin:B07DR91M1X DUPx4
+      H: ARP 2600とVCS3、音の通り道を手でつなぐシンセ
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B07DR91M1X?tag=note-img-sub-22
+ [03] b035/63 pos=0.56 asin:B07DR91M1X DUPx4
+      H: 家庭用オルガンEminent 310が支えた、弦のような和音
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B07DR91M1X?tag=note-img-sub-22
+ [04] b042/63 pos=0.68 asin:B07DR91M1X DUPx4
+      H: セロハンテープで2つのリズムを重ねたMini Pops
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B07DR91M1X?tag=note-img-sub-22
+====================================================================================================
+n12b64385b528  1970年代のフュージョンでは、ベースが旋律を歌いシンセが低音を弾いた  blocks=65 links=5
+tags: ['#music', '#フュージョン', '#ハービー・ハンコック', '#ジャコ・パストリアス', '#WeatherReport', '#FenderRhodes', '#ReturntoForever', '#ARP2600']
+ [00] b009/65 pos=0.14 asin:B00000J7SS
+      H: 『In a Silent Way』と『Bitches Brew』、スタジオで組み立てられた電気のジャズ
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B00000J7SS?tag=note-img-sub-22
+ [01] b018/65 pos=0.28 search:weather report heavy weather
+      H: Weather Report、全員がソロで誰もソロではないバンド
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=Weather+Report+Heavy+Weather&tag=note-img-sub-22
+ [02] b027/65 pos=0.42 asin:B000002AGE DUPx2
+      H: ARP 2600が持ち込んだ、オーケストラの代わりの音
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B000002AGE?tag=note-img-sub-22
+ [03] b040/65 pos=0.62 search:return to forever romantic warrior
+      H: Return to Forever、ラテンの軽さからロックの音量へ
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=Return+to+Forever+Romantic+Warrior&tag=note-img-sub-22
+ [04] b049/65 pos=0.77 asin:B000002AGE DUPx2
+      H: ジャコ・パストリアス、フレットを抜いたベースが歌いはじめる
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B000002AGE?tag=note-img-sub-22
+====================================================================================================
+n53a0fd237d0a  雨の日の袖口と折りたたみ傘——紳士の身支度が映す静かな美意識  blocks=62 links=5
+tags: ['#雨の日', '#essay', '#折りたたみ傘', '#ビジネススタイル', '#紳士の身支度']
+ [00] b007/62 pos=0.12 search:折りたたみ傘 紳士 DUPx3
+      H: 
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF%E5%82%98+%E7%B4%B3%E5%A3%AB&tag=note-img-sub-
+ [01] b008/62 pos=0.13 search:折りたたみ傘 紳士 DUPx3
+      H: 
+      L: Amazonで見る →
+      U: https://www.amazon.co.jp/s?k=%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF%E5%82%98+%E7%B4%B3%E5%A3%AB&tag=note-img-sub-
+ [02] b009/62 pos=0.15 search:折りたたみ傘 紳士 DUPx3
+      H: 
+      L: Amazonで紳士用折りたたみ傘の価格とレビューを見る
+      U: https://www.amazon.co.jp/s?k=%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF%E5%82%98+%E7%B4%B3%E5%A3%AB&tag=note-img-sub-
+ [03] b034/62 pos=0.56 search:折りたたみ傘 軽量 丈夫
+      H: 軽量化と強度、撥水技術が支える現代の身支度
+      L: Amazonで軽量・高強度な折りたたみ傘の価格とレビューを見る
+      U: https://www.amazon.co.jp/s?k=%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF%E5%82%98+%E8%BB%BD%E9%87%8F+%E4%B8%88%E5%A4%A
+ [04] b044/62 pos=0.72 search:傘 撥水スプレー ケース
+      H: 雨の日の所作を美しく整える扱い方の手順
+      L: https://www.amazon.co.jp/s?k=%E5%82%98+%E6%92%A5%E6%B0%B4%E3%82%B9%E3%83%97%E3%83%AC%E3%83
+      U: https://www.amazon.co.jp/s?k=%E5%82%98+%E6%92%A5%E6%B0%B4%E3%82%B9%E3%83%97%E3%83%AC%E3%83%BC+%E3%82%B1%E3%83%BC%E3%82%B
+====================================================================================================
+ndee7acba7533  スカーフ一枚で装いが変わる、2026年のスカーフスタイリング  blocks=64 links=5
+tags: ['#fashion', '#misc']
+ [00] b007/64 pos=0.11 asin:B08V4MXNJV DUPx5
+      H: スカーフの現在地
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B08V4MXNJV?tag=note-img-sub-22
+ [01] b016/64 pos=0.25 asin:B08V4MXNJV DUPx5
+      H: 多角的な巻き方：首から髪へ、そして腰へ
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B08V4MXNJV?tag=note-img-sub-22
+ [02] b026/64 pos=0.41 asin:B08V4MXNJV DUPx5
+      H: Y2K 復権と長スカーフの再評価
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B08V4MXNJV?tag=note-img-sub-22
+ [03] b034/64 pos=0.54 asin:B08V4MXNJV DUPx5
+      H: 色彩と素材の転換
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B08V4MXNJV?tag=note-img-sub-22
+ [04] b049/64 pos=0.78 asin:B08V4MXNJV DUPx5
+      H: 価格帯と選択肢の民主化
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B08V4MXNJV?tag=note-img-sub-22
+====================================================================================================
+ne13c53a6690f  ハモンドB-3の左手はベースを弾く。ジミー・スミスが変えたジャズオルガン  blocks=66 links=5
+tags: ['#music', '#BlueNote', '#B3', '#ハモンドオルガン', '#ソウルジャズ', '#ジミー・スミス', '#レスリースピーカー', '#オルガン・トリオ']
+ [00] b009/66 pos=0.14 search:ハモンドオルガン
+      H: 教会の代用品として生まれた電気オルガン
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%A2%E3%83%B3%E3%83%89%E3%82%AA%E3%83%AB%E3%82%AC%E3%83%B3&tag=note-img-sub-2
+ [01] b018/66 pos=0.28 asin:B0CBRKV74N DUPx2
+      H: 91枚の歯車が鳴らす音、トーンホイールとドローバー
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0CBRKV74N?tag=note-img-sub-22
+ [02] b024/66 pos=0.37 asin:B0CBRKV74N DUPx2
+      H: 91枚の歯車が鳴らす音、トーンホイールとドローバー
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0CBRKV74N?tag=note-img-sub-22
+ [03] b032/66 pos=0.49 asin:B00LRARH4Y
+      H: 回転するスピーカー、レスリーという相棒
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B00LRARH4Y?tag=note-img-sub-22
+ [04] b041/66 pos=0.63 search:jimmy smith the sermon
+      H: ジミー・スミスが一人で三役を引き受けた
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=Jimmy+Smith+The+Sermon&tag=note-img-sub-22
+====================================================================================================
+n5d91e2846a00  Randy Crawford『Raw Silk』はなぜ11曲中10曲をカヴァーで固めたのか  blocks=60 links=4
+tags: ['#music', '#ソウル', '#1979年', '#ジャズヴォーカル', '#WarnerBros', '#RandyCrawford', '#RawSilk']
+ [00] b009/60 pos=0.15 asin:B000LYNG88
+      H: 1979年2月に出た、3枚目のワーナー盤
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B000LYNG88?tag=note-img-sub-22
+ [01] b017/60 pos=0.29 asin:B000006XUQ
+      H: 11曲のうち10曲は、他の誰かが先に歌っていた
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B000006XUQ?tag=note-img-sub-22
+ [02] b032/60 pos=0.54 asin:B0DZ1T5P8V DUPx2
+      H: 5か月後、「Street Life」がすべてを変えた
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0DZ1T5P8V?tag=note-img-sub-22
+ [03] b041/60 pos=0.69 asin:B0DZ1T5P8V DUPx2
+      H: 英国が先に見つけた歌手
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0DZ1T5P8V?tag=note-img-sub-22
+====================================================================================================
+n667468ee2e46  TR-808の鼓動を残して広がる、Tubbutec TR-8oh8という選択  blocks=55 links=4
+tags: ['#music', '#MIDI', '#ドラムマシン', '#TR808', '#Tubbutec']
+ [00] b007/55 pos=0.13 search:roland tr-808 DUPx3
+      H: 
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=Roland+TR-808&tag=note-img-sub-22
+ [01] b017/55 pos=0.32 search:midiケーブル
+      H: TR-8oh8が追加する接続性
+      L: MIDIケーブル
+      U: https://www.amazon.co.jp/s?k=MIDI%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=note-img-sub-22
+ [02] b030/55 pos=0.56 search:roland tr-808 DUPx3
+      H: オリジナル回路を残す設計の意味
+      L: AmazonでTR-808関連の価格と在庫を確認する
+      U: https://www.amazon.co.jp/s?k=Roland+TR-808&tag=note-img-sub-22
+ [03] b050/55 pos=0.93 search:roland tr-808 DUPx3
+      H: まとめ
+      L: AmazonでTR-808関連アイテムをチェックする
+      U: https://www.amazon.co.jp/s?k=Roland+TR-808&tag=note-img-sub-22
+====================================================================================================
+n7842c49e3a33  ヒッチコック『めまい』のドリーズーム、引きながら寄るカメラが鐘楼の吹き抜けを伸ばした  blocks=55 links=4
+tags: ['#めまい', '#film', '#ヒッチコック', '#映画史', '#撮影技法', '#キム・ノヴァク', '#ジェームズ・スチュアート', '#ドリーズーム']
+ [00] b010/55 pos=0.18 search:めまい ヒッチコック blu-ray DUPx4
+      H: 1958年のサンフランシスコと、高所恐怖症の元刑事
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%82%81%E3%81%BE%E3%81%84+%E3%83%92%E3%83%83%E3%83%81%E3%82%B3%E3%83%83%E3%82%AF+Blu-ray&
+ [01] b019/55 pos=0.35 search:めまい ヒッチコック blu-ray DUPx4
+      H: 酔った夜の感覚を、長い年月をかけて映像にした
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%82%81%E3%81%BE%E3%81%84+%E3%83%92%E3%83%83%E3%83%81%E3%82%B3%E3%83%83%E3%82%AF+Blu-ray&
+ [02] b028/55 pos=0.52 search:めまい ヒッチコック blu-ray DUPx4
+      H: 引きながら寄ると、なぜ床が伸びて見えるのか
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%82%81%E3%81%BE%E3%81%84+%E3%83%92%E3%83%83%E3%83%81%E3%82%B3%E3%83%83%E3%82%AF+Blu-ray&
+ [03] b039/55 pos=0.72 search:めまい ヒッチコック blu-ray DUPx4
+      H: 恐怖を伝える「型」として受け継がれる
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%82%81%E3%81%BE%E3%81%84+%E3%83%92%E3%83%83%E3%83%81%E3%82%B3%E3%83%83%E3%82%AF+Blu-ray&
+====================================================================================================
+n7e1efb971a38  Teenage Engineeringがシンセ製造をやめる。OP-1が映していた、曲にならない時間の値打ち  blocks=53 links=4
+tags: ['#エッセイ', '#趣味', '#楽器', '#essay', '#シンセサイザー', '#teenageengineering', '#op1', '#op1field']
+ [00] b010/53 pos=0.19 asin:B0BGWSKBMR DUPx2
+      H: 「99%は道具として使っていない」という言葉
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0BGWSKBMR?tag=note-img-sub-22
+ [01] b019/53 pos=0.36 search:teenage engineering op-1 field
+      H: テープレコーダーの形をした楽器、OP-1
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=teenage+engineering+OP-1+field&tag=note-img-sub-22
+ [02] b031/53 pos=0.60 asin:B0BGWSKBMR DUPx2
+      H: 道具として使われない楽器は、失敗なのか
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0BGWSKBMR?tag=note-img-sub-22
+ [03] b039/53 pos=0.75 asin:B00CXSJUZS
+      H: 慰めとしての楽器、という見方
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B00CXSJUZS?tag=note-img-sub-22
+====================================================================================================
+nc39b11e62ae9  Akai MPK Mini MK4の25鍵でできること、上位機に任せること  blocks=62 links=4
+tags: ['#DTM', '#宅録', '#MIDIキーボード', '#akai', '#misc', '#MPKmini']
+ [00] b014/62 pos=0.23 asin:B0FT3N7TK1 DUPx4
+      H: ジョイスティックがホイールに戻った意味
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0FT3N7TK1?tag=nakimoto1-22
+ [01] b023/62 pos=0.38 asin:B0FT3N7TK1 DUPx4
+      H: 鍵盤とパッドの実力
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0FT3N7TK1?tag=nakimoto1-22
+ [02] b033/62 pos=0.54 asin:B0FT3N7TK1 DUPx4
+      H: ノブ、モード、つながる先
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0FT3N7TK1?tag=nakimoto1-22
+ [03] b048/62 pos=0.79 asin:B0FT3N7TK1 DUPx4
+      H: どこから先は上位機に任せるか
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0FT3N7TK1?tag=nakimoto1-22
+====================================================================================================
+nd679877b72af  加水分解でベタつくヘッドホンを、純正パーツ2点で現役に戻す  blocks=69 links=4
+tags: ['#メンテナンス', '#ヘッドホン', '#オーディオテクニカ', '#加水分解', '#イヤーパッド', '#Gear', '#misc']
+ [00] b010/69 pos=0.15 asin:B00HVLUR86 DUPx2
+      H: ベタつきの正体は、ポリウレタンが水と手を切ること
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B00HVLUR86?tag=note-img-sub-22
+ [01] b024/69 pos=0.35 asin:B0GVPGKSCS
+      H: イヤーパッドは工具なしで外れることが多い
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0GVPGKSCS?tag=note-img-sub-22
+ [02] b033/69 pos=0.48 asin:B00MFM9DKY
+      H: 替えるパッドの素材で、音の性格は変わる
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B00MFM9DKY?tag=note-img-sub-22
+ [03] b048/69 pos=0.71 asin:B00HVLUR86 DUPx2
+      H: 部品の探し方と、値段の目安
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B00HVLUR86?tag=note-img-sub-22
+====================================================================================================
+nda76ef11b9e4  音楽理論を3か月で一周するなら、最初から読む本は1冊だけ  blocks=180 links=4
+tags: ['#DTM', '#独学', '#音楽理論', '#練習法', '#MIDIキーボード', '#misc', '#イヤートレーニング']
+ [00] b022/180 pos=0.12 search:midiキーボード
+      H: 通読をやめると、三か月で配れるようになる
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=MIDI%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=note-img-sub-22
+ [01] b040/180 pos=0.22 asin:4636903676 DUPx2
+      H: 第1か月：音程と度数
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/4636903676?tag=note-img-sub-22
+ [02] b071/180 pos=0.40 asin:B0GFC6KXX9
+      H: 第2か月：三和音・疑似和音・進行
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0GFC6KXX9?tag=note-img-sub-22
+ [03] b097/180 pos=0.54 asin:4636903676 DUPx2
+      H: 第3か月：代理和音と変則和声
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/4636903676?tag=note-img-sub-22
+====================================================================================================
+ne29786c689a5  5拍子のピアノが30万ドルの映画を救った。ジョン・カーペンター『ハロウィン』(1978)のテーマ曲  blocks=55 links=4
+tags: ['#ハロウィン', '#ホラー映画', '#映画音楽', '#film', '#ジョン・カーペンター', '#スラッシャー映画', '#ジェイミー・リー・カーティス', '#5拍子']
+ [00] b010/55 pos=0.18 search:ハロウィン 1978 ジョン・カーペンター blu-ray DUPx2
+      H: 30万ドルと20日間、春のサウスパサデナで撮った10月
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%AD%E3%82%A6%E3%82%A3%E3%83%B3+1978+%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%
+ [01] b018/55 pos=0.33 search:ハロウィン 1978 ジョン・カーペンター blu-ray DUPx2
+      H: 1ドル98セントのマスクと、画面の端に立つ男
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%AD%E3%82%A6%E3%82%A3%E3%83%B3+1978+%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%
+ [02] b026/55 pos=0.48 search:halloween john carpenter サウンドトラック DUPx2
+      H: 3日で書いた音楽と、ボンゴで覚えた5拍子
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=Halloween+John+Carpenter+%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3
+ [03] b035/55 pos=0.65 search:halloween john carpenter サウンドトラック DUPx2
+      H: 音楽のない試写で、怖くないと言われた映画
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=Halloween+John+Carpenter+%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3
+====================================================================================================
+nf4bf43604f12  ネクタイの結び方4種は、結び目の幅をシャツの襟の開きに合わせて選ぶ  blocks=63 links=4
+tags: ['#メンズファッション', '#fashion', '#ネクタイ', '#ネクタイの結び方', '#ウィンザーノット', '#プレーンノット', '#シャツの襟']
+ [00] b013/63 pos=0.21 search:ネクタイ シルク 無地 DUPx4
+      H: プレーンノット、いちばん速くて小さい基本形
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%83%8D%E3%82%AF%E3%82%BF%E3%82%A4+%E3%82%B7%E3%83%AB%E3%82%AF+%E7%84%A1%E5%9C%B0&tag=not
+ [01] b022/63 pos=0.35 search:ネクタイ シルク 無地 DUPx4
+      H: セミウィンザーノット、仕事の場で外さない中間の大きさ
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%83%8D%E3%82%AF%E3%82%BF%E3%82%A4+%E3%82%B7%E3%83%AB%E3%82%AF+%E7%84%A1%E5%9C%B0&tag=not
+ [02] b031/63 pos=0.50 search:ネクタイ シルク 無地 DUPx4
+      H: ウィンザーノット、大きく開いた襟を埋める正装の結び目
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%83%8D%E3%82%AF%E3%82%BF%E3%82%A4+%E3%82%B7%E3%83%AB%E3%82%AF+%E7%84%A1%E5%9C%B0&tag=not
+ [03] b048/63 pos=0.77 search:ネクタイ シルク 無地 DUPx4
+      H: ディンプルと長さで、結び目の仕上がりが決まる
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%83%8D%E3%82%AF%E3%82%BF%E3%82%A4+%E3%82%B7%E3%83%AB%E3%82%AF+%E7%84%A1%E5%9C%B0&tag=not
+====================================================================================================
+n4b561c4f324a  B&W 685レビュー、黄色いケブラーコーンが鳴らす英国流の開放感  blocks=70 links=3
+tags: ['#レビュー', '#機材', '#スピーカー', '#Gear', '#bw', '#misc', '#bowerswilkins', '#ブックシェルフスピーカー', '#685']
+ [00] b015/70 pos=0.22 asin:B003U970B0 DUPx3
+      H: 筐体・外観・ビルド品質
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B003U970B0?tag=note-img-sub-22
+ [01] b023/70 pos=0.33 asin:B003U970B0 DUPx3
+      H: ツイーター — チューブで背圧を逃がすアルミドーム
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B003U970B0?tag=note-img-sub-22
+ [02] b031/70 pos=0.45 asin:B003U970B0 DUPx3
+      H: ウーファー — 黄色いケブラーコーン
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B003U970B0?tag=note-img-sub-22
+====================================================================================================
+n9c0a04c2e3fd  カセットテープはなぜ、すり減る媒体のまま店に戻ってきたのか  blocks=53 links=3
+tags: ['#エッセイ', '#アナログ', '#essay', '#カセットテープ', '#ウォークマン', '#マクセル', '#磁気テープ', '#ノーマルポジション']
+ [00] b010/53 pos=0.19 search:カセットテープ ノーマル
+      H: 780円のUDと、10月13日のノーマルポジション
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=%E3%82%AB%E3%82%BB%E3%83%83%E3%83%88%E3%83%86%E3%83%BC%E3%83%97+%E3%83%8E%E3%83%BC%E3%83%9E
+ [01] b018/53 pos=0.35 asin:B0HBWXJJCJ DUPx2
+      H: 1963年、ポケットに入るテープ
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0HBWXJJCJ?tag=note-img-sub-22
+ [02] b032/53 pos=0.61 asin:B0HBWXJJCJ DUPx2
+      H: 劣化することが前提の媒体
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0HBWXJJCJ?tag=note-img-sub-22
+====================================================================================================
+ncc219902fe94  『A Charlie Brown Christmas』はなぜ毎年12月に戻ってくるのか。ヴィンス・ガラルディのピアノトリオと子どもの合唱  blocks=56 links=3
+tags: ['#jazz', '#ピーナッツ', '#ピアノトリオ', '#チャーリー・ブラウン', '#クリスマスジャズ', '#ヴィンス・ガラルディ', '#christmastimeishere', '#LinusandLucy']
+ [00] b010/56 pos=0.18 search:vince guaraldi a charlie brown christmas DUPx3
+      H: 1965年12月9日、CBSで流れた30分のアニメ
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=Vince+Guaraldi+A+Charlie+Brown+Christmas&tag=note-img-sub-22
+ [01] b019/56 pos=0.34 search:vince guaraldi a charlie brown christmas DUPx3
+      H: サンフランシスコのピアニストに声がかかるまで
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=Vince+Guaraldi+A+Charlie+Brown+Christmas&tag=note-img-sub-22
+ [02] b038/56 pos=0.69 search:vince guaraldi a charlie brown christmas DUPx3
+      H: 毎年12月にチャートへ戻ってくる仕組み
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=Vince+Guaraldi+A+Charlie+Brown+Christmas&tag=note-img-sub-22
+====================================================================================================
+n09c4734ae7b5  『CUBASE 15 & 15 PRO ユーザーガイド』を手元に、4週間で1曲を仕上げる  blocks=50 links=2
+tags: ['#DTM', '#学習', '#書籍', '#Cubase', '#learning', '#misc', '#ユーザーガイド', '#CubasePro15']
+ [00] b022/50 pos=0.45 asin:B0HKLG721P DUPx2
+      H: 本書の外側を補う — スコアエディターは公式ヘルプで
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0HKLG721P?tag=note-img-sub-22
+ [01] b031/50 pos=0.63 asin:B0HKLG721P DUPx2
+      H: ユーザーガイドの活用法 — Cubaseと並べて4週間で1曲
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0HKLG721P?tag=note-img-sub-22
+====================================================================================================
+naaa7cb8f4d44  コルトレーン『Giant Steps』は3つのコードでできている。1週間で耳に入れる練習表  blocks=50 links=2
+tags: ['#music', '#jazz', '#Johncoltrane', '#GiantSteps', '#EarTraining']
+ [00] b009/50 pos=0.18 search:korg ma-2 DUPx2
+      H: 
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/s?k=Korg+MA-2&tag=note-img-sub-22
+ [01] b010/50 pos=0.20 search:korg ma-2 DUPx2
+      H: 
+      L: AmazonでKorg MA-2メトロノームの価格を確認する
+      U: https://www.amazon.co.jp/s?k=Korg+MA-2&tag=note-img-sub-22
+====================================================================================================
+ndf382a00e613  Cubase Pro 15のスコアエディターを読み解く、Doricoの譜面エンジンと15の新機能  blocks=75 links=2
+tags: ['#DTM', '#レビュー', '#DAW', '#Cubase', '#software', '#Steinberg', '#スコアエディター', '#CubasePro15']
+ [00] b014/75 pos=0.19 asin:B0GLPPZD3J DUPx2
+      H: スコアエディター — Doricoの技術で生まれ変わった譜面編集
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0GLPPZD3J?tag=note-img-sub-22
+ [01] b056/75 pos=0.76 asin:B0GLPPZD3J DUPx2
+      H: スコア以外の新機能
+      L: Amazonで見る
+      U: https://www.amazon.co.jp/dp/B0GLPPZD3J?tag=note-img-sub-22

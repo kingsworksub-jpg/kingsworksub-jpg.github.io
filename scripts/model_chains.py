@@ -13,48 +13,54 @@ from __future__ import annotations
 import os
 import re
 
+# 2026-12-10: google/gemini-3.5-flash, gemini-4-hydrogen, gemini-3-flash-preview and
+# opencode/longcat-2.5-free were retired ("Model unavailable" / quota limit 0).  Every
+# stage below is a model that currently resolves in `opencode models`.  Re-check this list
+# when a stage starts failing immediately with "Model unavailable".
+
 # Blog-post orchestration: needs long instruction following and git/publishing steps.
+# flash-latest is the closest surviving successor to the retired gemini-3.5-flash.
 POST_ORCHESTRATION_CHAIN = [
-    "google/gemini-3.5-flash#high",
+    "google/gemini-flash-latest#high",
     "google/gemini-3.5-flash-lite",
     "opencode/deepseek-v4.1-flash-free",
-    "opencode/longcat-2.5-free",
+    "opencode/iceman-free",
 ]
 
 # Topic meeting / top-up: big-pickle stays first, then safer Gemini/deepseek models.
 TOPIC_CHAIN = [
     "opencode/big-pickle",
     "google/gemini-3.5-flash-lite",
-    "google/gemini-3.5-flash#high",
+    "google/gemini-flash-latest",
     "opencode/deepseek-v4.1-flash-free",
 ]
 
 # Read-only web research: no big-pickle, no vision-only or tiny free models.
 RESEARCH_CHAIN = [
     "google/gemini-3.5-flash-lite",
-    "google/gemini-3.5-flash#high",
+    "google/gemini-flash-latest",
     "opencode/deepseek-v4.1-flash-free",
-    "opencode/longcat-2.5-free",
+    "opencode/iceman-free",
 ]
 
 # Article body / title / frontmatter / X post text: generate-only, validated by oc_generate.py.
-# oc_generate runs one request per model (oneshot mode), so a ~20/day preview model is
-# viable for 6 posts a day.  Verified 2026-11-18: hydrogen 6417 chars, preview 4506,
-# iceman 4257 (agentic).  flash-lite is the high-quota last resort.
+# oc_generate runs one request per model (oneshot mode).  The retired hydrogen/preview
+# models are replaced by flash-latest, then the two free opencode models; flash-lite is
+# kept last because its free-tier requests are the scarce resource (250k input tokens/min).
 GENERATE_CHAIN = [
-    "google/gemini-4-hydrogen",
-    "google/gemini-3-flash-preview",
+    "google/gemini-flash-latest",
     "opencode/iceman-free",
     "google/gemini-3.5-flash-lite",
+    "opencode/deepseek-v4.1-flash-free",
 ]
 
 # X account daily analysis / consulting: read-only diagnosis, structured JSON preferred.
 # No deploy decisions are made from a failed/invalid output.
 X_CONSULTING_CHAIN = [
     "google/gemini-3.5-flash-lite",
-    "google/gemini-3.5-flash#high",
+    "google/gemini-flash-latest",
     "opencode/deepseek-v4.1-flash-free",
-    "opencode/longcat-2.5-free",
+    "opencode/iceman-free",
 ]
 
 

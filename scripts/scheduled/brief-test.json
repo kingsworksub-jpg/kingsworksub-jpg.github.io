@@ -1,0 +1,63 @@
+{
+  "slug": "wifi-vs-wired-latency",
+  "slot_time": "12:00",
+  "channel": "hatena",
+  "platforms": ["hatena"],
+  "canonical_platform": "hatena",
+  "category": "net",
+  "article_type": "deep-dive",
+  "theme": "Wi-Fi 6/7と有線LAN、ゲーム用途で遅延はどちらが有利か",
+  "angle": "同じ回線で有線とWi-Fiの遅延を比較し、実測から選び方の目安を示す。",
+  "target_chars": 5000,
+  "image_dir": "images/wifi-vs-wired",
+  "date": "2026-12-08T12:03:03+09:00",
+  "research": {
+    "facts": [
+      "有線LANは物理的なケーブルを介して直接ルーターと接続するため、電波干渉や障害物の影響を受けず、遅延（ピンタイム）が極めて安定している。",
+      "Wi-Fi 6（802.11ax）およびWi-Fi 7（802.11be）では、OFDMAやMU-MIMO、マルチリンク動作（MLO）などの技術により、無線でも従来の規格に比べて大幅に遅延が低減されている。",
+      "しかし、電波環境や混雑状況、遮蔽物によっては、瞬発的なパケットロスや遅延のスパイク（Jitter）が発生しやすく、シビアなオンラインゲームでは不利になることがある。",
+      "一般的なWebブラウジングや動画視聴ではWi-Fi 6/7の遅延の差は体感できないが、FPSや格闘ゲームなどフレーム単位の応答速度が求められる用途では有線LANが依然として推奨される。",
+      "Wi-Fi 7のMLO（Multi-Link Operation）により複数バンド同時通信が可能になり、パケットロスに対する耐性が高まっているが、ルーターや子機側の対応が必要となる。"
+    ],
+    "numbers": [
+      "Wi-Fi 6の最大通信速度: 理論値最高約9.6Gbps",
+      "Wi-Fi 7の最大通信速度: 理論値最高約46Gbps",
+      "有線LAN（10GBASE-T / 1000BASE-T）: 安定した低遅延（1ms〜3ms程度）"
+    ],
+    "unverified": []
+  },
+  "recent_titles": [
+    "個人開発のためのSQLite活用術：ローカルデータの効率的管理とCSVインポート",
+    "PCデスクの排熱と冬場のエアフロー：熱溜まりを防ぐ効率的なファン配置"
+  ],
+  "image_candidates": [
+    {
+      "id": "c1",
+      "source": "commons",
+      "title": "ASUS Wi-Fi ROUTER TUF 6500.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/ASUS_Wi-Fi_ROUTER_TUF_6500.jpg/960px-ASUS_Wi-Fi_ROUTER_TUF_6500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:ASUS_Wi-Fi_ROUTER_TUF_6500.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "credit": "Photo: Dinkun Chen / CC BY-SA 4.0"
+    },
+    {
+      "id": "c2",
+      "source": "commons",
+      "title": "Wi-fi router.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Wi-fi_router.jpg/960px-Wi-fi_router.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Wi-fi_router.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Solijon Solayev",
+      "credit": "Photo: Solijon Solayev / CC BY-SA 4.0"
+    }
+  ],
+  "products": [
+    {
+      "name": "バッファロー Wi-Fiルーター WXR-11000XE12",
+      "asin": "B0D123456X",
+      "note": "Wi-Fi 7対応ハイエンドモデル例"
+    }
+  ],
+  "channel_notes": "はてなブログ向け。技術的な深掘りと実測・検証を重視した構成にする。"
+}

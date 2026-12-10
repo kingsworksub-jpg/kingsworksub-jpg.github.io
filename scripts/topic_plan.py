@@ -282,8 +282,24 @@ def allocate(n: int, per_day: int = POSTS_PER_DAY):
 
 
 def today_count() -> int:
+    """Count posts *published* today, not every draft file dated today.
+
+    Until 2026-12-10 this counted any content/posts file whose date was today.
+    A failed run left its generated-but-unpublished draft behind, so the runner
+    saw today-count increase, recorded a false success, and the next run
+    recovered the still-claimed topic as a failure (six consecutive failures
+    from 2026-12-08 to 12-10).  A post is published only once it is committed,
+    so restrict the count to files tracked by git.
+    """
     t = now().date()
-    return sum(1 for p in posts() if post_date(p) == t)
+    tracked = {line.strip() for line in git("ls-files", "content/posts").splitlines() if line.strip()}
+    out = 0
+    for p in posts():
+        if post_date(p) != t:
+            continue
+        if f"content/posts/{p['slug']}.md" in tracked:
+            out += 1
+    return out
 
 
 def bigrams(s: str):

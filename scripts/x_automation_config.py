@@ -36,7 +36,8 @@ LIMIT_SPECS: dict[str, dict[str, Any]] = {
     "X_MAX_REPLIES_PER_DAY": {"default": 10, "cap": 20, "min": 0, "step": 2},
     # いいね系
     "X_FOLLOWUP_MAX_LIKES_PER_DAY": {"default": 3, "cap": 8, "min": 0, "step": 1},
-    "X_MAX_LIKES_PER_DAY": {"default": 30, "cap": 60, "min": 0, "step": 5},
+    "X_MAX_LIKES_PER_DAY": {"default": 30, "cap": 100, "min": 0, "step": 5},
+    "X_MAX_HIGH_REACH_COMMENTS_PER_DAY": {"default": 10, "cap": 20, "min": 0, "step": 1},
     # 新規投稿（自動改善ポスト）系
     "X_MAX_POSTS_PER_DAY": {"default": 1, "cap": 3, "min": 0, "step": 1},
     "X_MIN_HOURS_BETWEEN_POSTS": {"default": 8, "cap": 24, "min": 2, "step": 2},
@@ -47,6 +48,9 @@ LIMIT_SPECS: dict[str, dict[str, Any]] = {
     "X_NIGHT_INTERVAL_MAX": {"default": 150, "cap": 360, "min": 60, "step": 30},
     # リンクを付ける確率（LLM判断の上にかける上限）。0-70%。
     "X_LINK_PROBABILITY_PCT": {"default": 35, "cap": 70, "min": 0, "step": 10},
+    # 通常のつぶやきに画像を添付しようとする確率（実際に添付できるかはCommonsでCC0画像が
+    # 見つかるかどうかに依存するため、この値は「試行」確率であって「添付」確率ではない）。
+    "X_NORMAL_POST_IMAGE_PCT": {"default": 80, "cap": 100, "min": 0, "step": 10},
 }
 
 # 文字列ポリシー。レポートの証拠に応じて切り替える。

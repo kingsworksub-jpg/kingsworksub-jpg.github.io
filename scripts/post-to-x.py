@@ -743,6 +743,88 @@ def post_text(ctx, text, publish):
     return {"posted": True, "url": url, "status_id": status_id}
 
 
+def post_text_with_image(ctx, text, image_path, publish):
+    """post_text() と同じだが、投稿前に画像1枚をアップロードする。
+
+    X の投稿フォームは data-testid="fileInput" の <input type="file"> を隠し持っており、
+    Playwright の set_input_files() はボタンのクリックを介さず直接ファイルを渡せる。
+    画像プレビュー(data-testid="attachments")が出るまで待ってから送信する。
+
+    注意(2026-12-07時点・未実機検証): このセレクタはXの既知の実装に基づく推測であり、
+    他の投稿系関数(post_text/reply_to_tweet)のように実際に送信して確認したことは無い。
+    最初の本番投稿前に --publish 無しのドライランで画像プレビューまで実際に出るか確認すること。
+    """
+    page = ctx.new_page()
+    print(f"投稿ページにアクセス: {COMPOSE_URL}")
+    page.goto(COMPOSE_URL, wait_until="domcontentloaded", timeout=30000)
+
+    box_selectors = [
+        'div[data-testid="tweetTextarea_0"]',
+        'div[data-testid="tweetTextarea"]',
+        'div[role="textbox"]',
+    ]
+    box = _first_visible(page, box_selectors)
+    if box is None:
+        raise RuntimeError(
+            "投稿テキストボックスが見つかりません(未ログイン、またはX側のUI変更の可能性)"
+        )
+
+    box.click()
+    for i in range(0, len(text), 80):
+        box.type(text[i : i + 80], delay=15)
+    try:
+        typed = box.inner_text().strip()
+    except Exception:
+        typed = text
+    if not typed:
+        raise RuntimeError("本文が入力されませんでした（エディタが空のまま）")
+
+    file_input = None
+    for sel in ('input[data-testid="fileInput"]', 'input[type="file"]'):
+        try:
+            el = page.query_selector(sel)
+        except Exception:
+            el = None
+        if el is not None:
+            file_input = el
+            break
+    if file_input is None:
+        raise RuntimeError("画像アップロード用のinput[type=file]が見つかりません(X側のUI変更の可能性)")
+    file_input.set_input_files(image_path)
+
+    try:
+        page.wait_for_selector(
+            'div[data-testid="attachments"] img, div[data-testid="attachments"] video',
+            timeout=20000,
+        )
+    except Exception:
+        raise RuntimeError("画像の添付プレビューが表示されませんでした（アップロード失敗の可能性）")
+
+    if not publish:
+        print("--publish 未指定のためドライラン: 投稿ボタンは押さず、添付内容を確認用に10秒間表示します。")
+        time.sleep(10)
+        return {"posted": False}
+
+    btn_selectors = [
+        'button[data-testid="tweetButton"]',
+        'button[data-testid="tweetButtonInline"]',
+    ]
+    btn = _first_visible(page, btn_selectors, want_enabled=True)
+    if btn is None:
+        raise RuntimeError("投稿ボタンが見つからない、または無効化されたままです")
+
+    _submit(page, btn, box, "画像付き投稿")
+    status_id = _status_id_from_url(page.url) or _status_id_from_toast(page)
+    if not status_id:
+        status_id = _latest_status_id(ctx)
+    url = f"https://x.com/i/status/{status_id}" if status_id else page.url
+    if status_id:
+        print(f"投稿ID: {status_id}")
+    else:
+        print("[!] 投稿は成功しましたが status id を特定できませんでした。")
+    return {"posted": True, "url": url, "status_id": status_id}
+
+
 def _resolve_text(args, flag_desc):
     text = args.text
     if args.text_file:

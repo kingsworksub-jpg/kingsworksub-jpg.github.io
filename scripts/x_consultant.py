@@ -46,9 +46,9 @@ try:
 except Exception:
     X_CONSULTING_CHAIN = [
         "google/gemini-3.5-flash-lite",
-        "google/gemini-3.5-flash#high",
+        "google/gemini-flash-latest",
         "opencode/deepseek-v4.1-flash-free",
-        "opencode/longcat-2.5-free",
+        "opencode/iceman-free",
     ]
 
     def resolve_chain(defaults, chain_env, primary_env=None, primary_override=None):  # type: ignore
@@ -697,6 +697,11 @@ def build_llm_prompt(metrics: dict[str, Any], snapshot: dict[str, Any]) -> str:
         "片方だけでは結論を出さないでください。"
         "サンプル数が少ない・履歴が短い（history_days が小さい）場合はデータ不足を明記し、"
         "断定的な結論や過剰な施策を避けてください。"
+        "【重要な判断基準】"
+        "reply_rate_pct / avg_replies の悪化は会話機会の損失。"
+        "低反応時に返信・いいね・投稿を0まで止める提案は禁止（露出と会話が消えデススパイラルになる）。"
+        "代わりに『質の高い少量の会話継続 + 投稿の刺さり方改善（問いかけ/具体性/共感）』を優先する。"
+        "zero_engagement_ratio が高い場合は、投稿文面のフック（1行目）・問いかけ・話題の具体性を見直す提案を出す。"
         "事実と推測を分け、日本語で簡潔に。\n\n"
         "```json\n" + json.dumps(compact, ensure_ascii=False, indent=2) + "\n```"
     )
@@ -853,7 +858,8 @@ def _deploy_allowlist() -> dict[str, dict[str, Any]]:
             "X_MAX_AUTO_REPLIES_PER_DAY": {"cap": 20, "min": 0, "default": 10, "step": 2, "type": "int"},
             "X_MAX_REPLIES_PER_DAY": {"cap": 20, "min": 0, "default": 10, "step": 2, "type": "int"},
             "X_FOLLOWUP_MAX_LIKES_PER_DAY": {"cap": 8, "min": 0, "default": 3, "step": 1, "type": "int"},
-            "X_MAX_LIKES_PER_DAY": {"cap": 60, "min": 0, "default": 30, "step": 5, "type": "int"},
+            "X_MAX_LIKES_PER_DAY": {"cap": 100, "min": 0, "default": 30, "step": 5, "type": "int"},
+            "X_MAX_HIGH_REACH_COMMENTS_PER_DAY": {"cap": 20, "min": 0, "default": 10, "step": 1, "type": "int"},
             "X_MAX_POSTS_PER_DAY": {"cap": 3, "min": 0, "default": 1, "step": 1, "type": "int"},
             "X_MIN_HOURS_BETWEEN_POSTS": {"cap": 24, "min": 2, "default": 8, "step": 2, "type": "int"},
             "X_DAY_INTERVAL_MIN": {"cap": 90, "min": 8, "default": 18, "step": 6, "type": "int"},
@@ -861,15 +867,22 @@ def _deploy_allowlist() -> dict[str, dict[str, Any]]:
             "X_NIGHT_INTERVAL_MIN": {"cap": 240, "min": 30, "default": 80, "step": 20, "type": "int"},
             "X_NIGHT_INTERVAL_MAX": {"cap": 360, "min": 60, "default": 150, "step": 30, "type": "int"},
             "X_LINK_PROBABILITY_PCT": {"cap": 70, "min": 0, "default": 35, "step": 10, "type": "int"},
+            "X_NORMAL_POST_IMAGE_PCT": {"cap": 100, "min": 0, "default": 80, "step": 10, "type": "int"},
         }
 
 
 def _suggest_deploy_hints(metrics: dict[str, Any]) -> list[dict[str, Any]]:
     """Deterministic, metrics-only rule changes. No LLM output used.
 
-    2026-11-23: 「下げるだけ」から、レポートの内容に応じた上下両方向の
+    2026-11-23: 「下げるだけ」から、レポートに内容に応じた上下両方向の
     自動調整へ。すべて auto_safe=True で、x_deploy.py の hard cap / step で
     暴走を防ぐ。投稿数上限・巡回間隔・リンク方針も対象。
+
+    2026-12-08: 締めすぎデススパイラル対策。
+    - 反応低下時に「返信を0にする・間隔を伸ばし続ける」は逆効果になりやすい。
+      返信/いいねには活動フロアを設け、会話面の露出を維持する。
+    - 低反応が続くときは「静かにする」より「質の高い会話を少量続ける」へ寄せる。
+    - 指標が悪いときに一気に振らず、step制限に加えて上限方向の伸びも抑える。
     """
     allow = _deploy_allowlist()
     managed = _load_managed_limits()
@@ -885,6 +898,24 @@ def _suggest_deploy_hints(metrics: dict[str, Any]) -> list[dict[str, Any]]:
     link_views = lv.get("link")
     nonlink_views = lv.get("non_link")
     hints: list[dict[str, Any]] = []
+
+    # 活動フロア: 低反応時でも会話/露出を完全停止しないための下限。
+    # (auto_safe かつ hard cap/step の範囲でのみ適用される)
+    ACTIVITY_FLOORS = {
+        "X_MAX_AUTO_REPLIES_PER_DAY": 4,
+        "X_MAX_REPLIES_PER_DAY": 4,
+        "X_FOLLOWUP_MAX_LIKES_PER_DAY": 2,
+        "X_MAX_LIKES_PER_DAY": 20,
+        "X_MAX_HIGH_REACH_COMMENTS_PER_DAY": 3,
+        "X_MAX_POSTS_PER_DAY": 1,
+    }
+    # 間隔の伸ばしすぎ防止（これ以上遅くすると存在感が消える）
+    INTERVAL_CEILINGS = {
+        "X_DAY_INTERVAL_MIN": 60,
+        "X_DAY_INTERVAL_MAX": 120,
+        "X_NIGHT_INTERVAL_MIN": 180,
+        "X_NIGHT_INTERVAL_MAX": 300,
+    }
 
     def cur(key: str) -> int | None:
         if key in managed:
@@ -958,6 +989,10 @@ def _suggest_deploy_hints(metrics: dict[str, Any]) -> list[dict[str, Any]]:
         (is_num(zero_ratio) and zero_ratio >= 0.65)
         or (is_num(views) and views <= 60)
     )
+    severe = (
+        (is_num(zero_ratio) and zero_ratio >= 0.80)
+        or (is_num(views) and views <= 80 and is_num(replies) and replies <= 0.05)
+    )
 
     if healthy:
         reason = f"sample={sample} zero_ratio={zero_ratio} avg_views={views}"
@@ -976,28 +1011,68 @@ def _suggest_deploy_hints(metrics: dict[str, Any]) -> list[dict[str, Any]]:
         add("X_DAY_INTERVAL_MAX", (cur("X_DAY_INTERVAL_MAX") or 45) - 10, "R_HEALTHY_ENGAGEMENT", reason)
     elif struggling:
         reason = f"sample={sample} zero_ratio={zero_ratio} avg_views={views}"
+        # 低反応時は「量を増やして露出を稼ぐ」のではなく、
+        # 一方的な連投を避けつつ、会話（返信）だけは維持/回復する。
         for key in ["X_MAX_AUTO_REPLIES_PER_DAY", "X_MAX_REPLIES_PER_DAY"]:
             before = cur(key)
-            if before is not None:
-                add(key, before - allow[key].get("step", 2), "R_STRUGGLING_ENGAGEMENT", reason)
+            if before is None:
+                continue
+            floor = ACTIVITY_FLOORS[key]
+            if before < floor:
+                # 返信が止まりすぎている場合は回復させる（デススパイラル防止）
+                add(key, floor, "R_REPLY_RECOVERY", f"{reason} replies={replies}")
+            elif before > floor and not severe:
+                # 軽度不調では少しだけ絞るが、フロアは割らない
+                add(key, max(floor, before - allow[key].get("step", 2)), "R_STRUGGLING_ENGAGEMENT", reason)
+            # severe かつ floor 以上なら維持（下げない）
+
         before = cur("X_MAX_POSTS_PER_DAY")
         if before is not None:
-            add("X_MAX_POSTS_PER_DAY", before - 1, "R_STRUGGLING_ENGAGEMENT", reason)
+            # 投稿自体は1本/日は維持。0にはしない（存在感が消える）
+            add("X_MAX_POSTS_PER_DAY", max(ACTIVITY_FLOORS["X_MAX_POSTS_PER_DAY"], min(before, 1)),
+                "R_STRUGGLING_ENGAGEMENT", reason)
+
         before = cur("X_MAX_LIKES_PER_DAY")
         if before is not None:
-            add("X_MAX_LIKES_PER_DAY", before - 5, "R_STRUGGLING_ENGAGEMENT", reason)
-        # 動きを減らして様子を見る。
-        add("X_DAY_INTERVAL_MIN", (cur("X_DAY_INTERVAL_MIN") or 18) + 6, "R_STRUGGLING_ENGAGEMENT", reason)
-        add("X_DAY_INTERVAL_MAX", (cur("X_DAY_INTERVAL_MAX") or 45) + 10, "R_STRUGGLING_ENGAGEMENT", reason)
-        add("X_NIGHT_INTERVAL_MIN", (cur("X_NIGHT_INTERVAL_MIN") or 80) + 20, "R_STRUGGLING_ENGAGEMENT", reason)
-        add("X_NIGHT_INTERVAL_MAX", (cur("X_NIGHT_INTERVAL_MAX") or 150) + 30, "R_STRUGGLING_ENGAGEMENT", reason)
+            floor = ACTIVITY_FLOORS["X_MAX_LIKES_PER_DAY"]
+            if before < floor:
+                add("X_MAX_LIKES_PER_DAY", floor, "R_ENGAGEMENT_RECOVERY", f"{reason} likes={likes}")
+            elif not severe:
+                add("X_MAX_LIKES_PER_DAY", max(floor, before - 5), "R_STRUGGLING_ENGAGEMENT", reason)
 
-    # 返信が全く生まれないなら、フォローアップいいねの上限を下げる。
+        # 巡回間隔: 伸ばしすぎを止める。すでに長すぎる場合は少し戻す。
+        for key in ["X_DAY_INTERVAL_MIN", "X_DAY_INTERVAL_MAX", "X_NIGHT_INTERVAL_MIN", "X_NIGHT_INTERVAL_MAX"]:
+            before = cur(key)
+            if before is None:
+                continue
+            ceil = INTERVAL_CEILINGS[key]
+            step = int((allow.get(key) or {}).get("step", 10))
+            if before > ceil:
+                # 伸ばしすぎ状態から回復
+                add(key, max(int((allow.get(key) or {}).get("min", 0)), before - step), "R_INTERVAL_RECOVERY",
+                    f"{reason} interval_too_long={before}>{ceil}")
+            elif not severe:
+                # 軽度不調では少しだけ間隔を広げる（上限は ceil）
+                add(key, min(ceil, before + step), "R_STRUGGLING_ENGAGEMENT", reason)
+            # severe のときは間隔をこれ以上広げない（露出維持）
+
+    # 返信が全く生まれないなら、返信機能自体を止めない（会話機会の確保）。
+    # ただしフォローアップいいねは控えめにする。
     if is_num(replies) and replies == 0:
+        reason_nr = f"avg_replies={replies} sample={sample} zero_ratio={zero_ratio}"
+        for key in ["X_MAX_AUTO_REPLIES_PER_DAY", "X_MAX_REPLIES_PER_DAY"]:
+            before = cur(key)
+            if before is not None and before < ACTIVITY_FLOORS[key]:
+                add(key, ACTIVITY_FLOORS[key], "R_REPLY_RECOVERY", reason_nr)
         before = cur("X_FOLLOWUP_MAX_LIKES_PER_DAY")
         if before is not None:
-            add("X_FOLLOWUP_MAX_LIKES_PER_DAY", before - 1, "R_NO_REPLIES",
-                f"avg_replies={replies} sample={sample}")
+            floor = ACTIVITY_FLOORS["X_FOLLOWUP_MAX_LIKES_PER_DAY"]
+            if before > floor:
+                add("X_FOLLOWUP_MAX_LIKES_PER_DAY", max(floor, before - 1), "R_NO_REPLIES",
+                    reason_nr)
+            elif before < floor:
+                add("X_FOLLOWUP_MAX_LIKES_PER_DAY", floor, "R_NO_REPLIES_RECOVERY",
+                    reason_nr)
 
     # リンク方針: 実測の「リンク vs 非リンク」表示数で切り替える。
     if is_num(link_views) and is_num(nonlink_views) and link_views > 0:

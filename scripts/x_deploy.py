@@ -71,7 +71,8 @@ LIMIT_ALLOWLIST = LIMIT_SPECS or {
     "X_MAX_AUTO_REPLIES_PER_DAY": {"cap": 20, "min": 0, "default": 10, "step": 2, "type": "int"},
     "X_MAX_REPLIES_PER_DAY": {"cap": 20, "min": 0, "default": 10, "step": 2, "type": "int"},
     "X_FOLLOWUP_MAX_LIKES_PER_DAY": {"cap": 8, "min": 0, "default": 3, "step": 1, "type": "int"},
-    "X_MAX_LIKES_PER_DAY": {"cap": 60, "min": 0, "default": 30, "step": 5, "type": "int"},
+    "X_MAX_LIKES_PER_DAY": {"cap": 100, "min": 0, "default": 30, "step": 5, "type": "int"},
+    "X_MAX_HIGH_REACH_COMMENTS_PER_DAY": {"cap": 20, "min": 0, "default": 10, "step": 1, "type": "int"},
     "X_MAX_POSTS_PER_DAY": {"cap": 3, "min": 0, "default": 1, "step": 1, "type": "int"},
     "X_MIN_HOURS_BETWEEN_POSTS": {"cap": 24, "min": 2, "default": 8, "step": 2, "type": "int"},
     "X_DAY_INTERVAL_MIN": {"cap": 90, "min": 8, "default": 18, "step": 6, "type": "int"},
@@ -79,6 +80,7 @@ LIMIT_ALLOWLIST = LIMIT_SPECS or {
     "X_NIGHT_INTERVAL_MIN": {"cap": 240, "min": 30, "default": 80, "step": 20, "type": "int"},
     "X_NIGHT_INTERVAL_MAX": {"cap": 360, "min": 60, "default": 150, "step": 30, "type": "int"},
     "X_LINK_PROBABILITY_PCT": {"cap": 70, "min": 0, "default": 35, "step": 10, "type": "int"},
+    "X_NORMAL_POST_IMAGE_PCT": {"cap": 100, "min": 0, "default": 80, "step": 10, "type": "int"},
 }
 
 MAX_DEPLOYS_PER_DAY = 5

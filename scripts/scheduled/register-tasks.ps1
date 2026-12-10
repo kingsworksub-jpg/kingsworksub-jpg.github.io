@@ -9,8 +9,8 @@
 #   blog-topic-topup     : daily 04:00, refills only when fewer than 16 approved topics remain
 # All three share the mutex in run-claude-task.ps1, so they never run at the same time.
 # Each job now uses a 4-stage model chain (-Model + -FallbackModels), like the X jobs:
-#   blog-post      : gemini-3.5-flash#high -> gemini-3.5-flash-lite -> deepseek-free -> longcat-free
-#   topic jobs     : big-pickle -> gemini-lite -> gemini-high -> deepseek-free
+#   blog-post      : gemini-flash-latest#high -> gemini-3.5-flash-lite -> deepseek-free -> iceman-free
+#   topic jobs     : big-pickle -> gemini-lite -> gemini-flash-latest -> deepseek-free
 # big-pickle is stage 1 for planning only; it is never used to write article bodies.
 
 $ErrorActionPreference = "Stop"
@@ -19,10 +19,10 @@ $syncRunner = Join-Path $PSScriptRoot "run-platform-sync.ps1"
 $user = "$env:USERDOMAIN\$env:USERNAME"
 
 # Stage 1 is passed as -Model; stages 2-4 as a semicolon-separated -FallbackModels argument.
-$postModels = @("google/gemini-3.5-flash#high", "google/gemini-3.5-flash-lite",
-                "opencode/deepseek-v4.1-flash-free", "opencode/longcat-2.5-free")
+$postModels = @("google/gemini-flash-latest#high", "google/gemini-3.5-flash-lite",
+                "opencode/deepseek-v4.1-flash-free", "opencode/iceman-free")
 $topicModels = @("opencode/big-pickle", "google/gemini-3.5-flash-lite",
-                 "google/gemini-3.5-flash#high", "opencode/deepseek-v4.1-flash-free")
+                 "google/gemini-flash-latest", "opencode/deepseek-v4.1-flash-free")
 
 function Register-Job($taskName, $jobName, $prompt, $trigger, $timeoutMin, $lockWaitMin, $limitMin, $model, $fallbackModels) {
     $fallbackArg = $fallbackModels -join ";"

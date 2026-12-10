@@ -1,0 +1,102 @@
+{
+  "slug": "bitwig-studio-6-2-event-modulators-ara2",
+  "slot_time": "20:00",
+  "channel": "hatena",
+  "platforms": [
+    "hatena"
+  ],
+  "canonical_platform": "hatena",
+  "category": "software",
+  "article_type": "deep-dive",
+  "theme": "Bitwig Studio 6.2のEvent Modulatorsとステム分離、ARA 2対応を試す",
+  "angle": "DAWの新バージョンで、ノートや音声イベントをモジュレーターにするEvent Modulators、ステム分離、ARA 2対応が実制作をどう変えるかを整理する。",
+  "target_chars": 5000,
+  "image_dir": "static/images/bitwig-studio-6-2",
+  "date": "2026-12-09T20:01:56+09:00",
+  "research": {
+    "facts": [
+      {
+        "claim": "Bitwig Studio 6.2は2026年12月8日から公開ベータ版として提供され、Bitwig Studio、Producer、Essentialsの各ユーザーが有効なUpgrade Planで利用できる。正式リリースは2027年初頭を予定。",
+        "source_url": "https://www.bitwig.com/whats-new/"
+      },
+      {
+        "claim": "Event Modulatorsでは、任意のノートやオーディオイベント自体をモジュレーターとして、そのトラック上の任意のパラメーターに割り当てられる。モジュレーションはノートを移動しても追従し、ポリフォニック音源ではボイス単位で適用されるため、和音の各ノートを個別に変化させられる。",
+        "source_url": "https://www.bitwig.com/whats-new/"
+      },
+      {
+        "claim": "Event ModulatorsはDetail Editor Panelの新Modulationツール（ショートカットキー9）から設定し、1ノートに複数のポイントを置く多ポイントカーブ、カーブの折り曲げ、spread/hold動作に対応する。",
+        "source_url": "https://www.musictech.com/news/music/bitwig-studio-6-2-enters-beta/"
+      },
+      {
+        "claim": "ステム分離は任意のオーディオクリップまたはイベントから最大6本のステムを作成でき、zplaneの新技術を用いてマシン上で完全にローカル処理される。クレジットやサブスクリプションは不要で、オフラインでも動作する。",
+        "source_url": "https://www.bitwig.com/whats-new/"
+      },
+      {
+        "claim": "ミキサーにStemsビューが追加され、ステム種別ごとにトラックをグループ化してミュート、ソロ、音量調整を非破壊で行える。プロジェクトはステム単位で書き出せる。",
+        "source_url": "https://www.sonicstate.com/news/2026/12/08/bitwig-studio-6-2-event-modulators-stem-separation-ara-2/"
+      },
+      {
+        "claim": "ARA 2対応により、Arranger上でARAプラグインをオーディオクリップに適用できる。デバイスチェーンではなくクリップのClip Typeを変更して割り当て、クリップ内容を移動・カットしてもプラグイン側の編集が追従する。",
+        "source_url": "https://www.bitwig.com/whats-new/"
+      },
+      {
+        "claim": "Bitwig StudioとProducerの有効なUpgrade Plan保有者にはMelodyne Essentialが提供され、ARAワークフローで音程・タイミング・長さの編集を始められる。",
+        "source_url": "https://www.bitwig.com/whats-new/"
+      },
+      {
+        "claim": "MusicRadarは、Event Modulatorsによってピアノロールがモジュレーションシーケンサーになり、ブレイクビーツの各スライスを別々のエフェクトパラメーターに割り当てたり、スライスを並べ替えてもモジュレーションを維持できる点を実制作上の変化として挙げている。",
+        "source_url": "https://www.musicradar.com/music-tech/anything-can-modulate-everything-bitwig-studio-6-2-is-here-with-new-modulation-tools-stem-separation-and-ara-2-support"
+      },
+      {
+        "claim": "Track Presetsはトラックのデバイスチェーン、トラックモジュレーター、タイムライン内容をまとめて保存・呼び出せる。グループトラックのプリセットは子トラックも含み、DashboardのTemplateセクションでトラック種別ごとの既定プリセットを設定できる。",
+        "source_url": "https://www.bitwig.com/whats-new/"
+      }
+    ],
+    "numbers": [
+      {
+        "item": "Bitwig Studio 通常価格",
+        "value": "399 USD"
+      },
+      {
+        "item": "Bitwig Studio ウィンターセール価格（2027年1月7日まで）",
+        "value": "299 USD"
+      },
+      {
+        "item": "ステム分離で作成できるステム数",
+        "value": "最大6本"
+      }
+    ],
+    "unverified": [
+      "ステム分離の音質や分離精度、処理速度、CPU負荷の実測値は確認できていない"
+    ]
+  },
+  "recent_titles": [
+    "DAWのワークフローを刷新する最新機能",
+    "音楽制作の効率を上げるプラグインとルーティング",
+    "現代のDAWにおけるモジュレーションの可能性"
+  ],
+  "image_candidates": [
+    {
+      "id": "c1",
+      "source": "commons",
+      "title": "Bitiwig interface demo song.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bitiwig_interface_demo_song.png/960px-Bitiwig_interface_demo_song.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Bitiwig_interface_demo_song.png",
+      "license": "CC BY-SA 4.0",
+      "author": "Robson Parma",
+      "credit": "Photo: Robson Parma / CC BY-SA 4.0"
+    },
+    {
+      "id": "c2",
+      "source": "wikimedia",
+      "title": "Bitiwig interface demo song",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Bitiwig_interface_demo_song.png",
+      "page": "https://commons.wikimedia.org/w/index.php?curid=49618148",
+      "license": "BY-SA 4.0",
+      "author": "Robson Parma",
+      "credit": "Photo: Robson Parma / BY-SA 4.0"
+    }
+  ],
+  "products": [],
+  "channel_notes": "はてなブログ向け：専門的かつ実践的なDAWの最新アップデート解説。"
+}

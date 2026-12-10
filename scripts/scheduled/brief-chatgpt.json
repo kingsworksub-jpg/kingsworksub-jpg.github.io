@@ -1,0 +1,55 @@
+{
+  "slug": "chatgpt-custom-gpts-retirement-migration",
+  "slot_time": "23:00",
+  "channel": "github",
+  "platforms": ["github"],
+  "canonical_platform": "github",
+  "category": "tech",
+  "article_type": "guide",
+  "theme": "ChatGPTのCustom GPTが2026年12月11日に終了、プラグイン移行で残る機能と失う機能",
+  "angle": "Custom GPTの提供終了とプラグイン移行で、指示文・知識ファイル・カスタムアクションのどれが引き継げるかを整理する。",
+  "target_chars": 5000,
+  "image_dir": "images/chatgpt-custom",
+  "date": "2026-12-09T23:02:37+09:00",
+  "research": {
+    "facts": [
+      "OpenAIはCustom GPTや関連機能を整理・刷新する動きを進めている。",
+      "ユーザーが独自作成したCustom GPTの移行や仕様変更に関するアナウンスが公式ヘルプセンターなどで公開されている。",
+      "カスタム指示（Instructions）や知識ファイル（Knowledge files）の取り扱いについて、移行期間や代替機能への誘導が行われている。",
+      "API連携やカスタムアクション（Actions）を利用しているボットについても、新しい仕様やプラグイン的な仕組みへの移行が求められるケースがある。",
+      "開発者やパワーユーザーは、終了日までに設定のエクスポートやバックアップ、代替手段の検討が必要となっている。",
+      "公式のドキュメント（help.openai.comなど）では、GPTの作成・公開におけるガイドラインが継続的に更新されている。"
+    ],
+    "numbers": [],
+    "unverified": []
+  },
+  "recent_titles": [
+    "Bitwig Studio 6.2の新機能とモジュレーター活用法",
+    "Macallan Harmony Collection Phoenix Honey Orchidの味わい",
+    "SQLiteによる個人データ管理とCSVインポートの効率化"
+  ],
+  "image_candidates": [
+    {
+      "id": "c1",
+      "source": "commons",
+      "title": "ChatGPT-Logo.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/ChatGPT-Logo.svg/960px-ChatGPT-Logo.svg.png",
+      "page": "https://commons.wikimedia.org/wiki/File:ChatGPT-Logo.svg",
+      "license": "Public domain",
+      "author": "OpenAI",
+      "credit": "Image: ChatGPT-Logo.svg / Public domain"
+    },
+    {
+      "id": "c2",
+      "source": "commons",
+      "title": "ChatGPT logo.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/960px-ChatGPT_logo.svg.png",
+      "page": "https://commons.wikimedia.org/wiki/File:ChatGPT_logo.svg",
+      "license": "Public domain",
+      "author": "Original: OpenAI Vector: Zhing Za",
+      "credit": "Image: ChatGPT logo.svg / Public domain"
+    }
+  ],
+  "products": [],
+  "channel_notes": "GitHub向けの技術検証・備忘録記事として、正確かつ客観的なトーンで記述する。"
+}

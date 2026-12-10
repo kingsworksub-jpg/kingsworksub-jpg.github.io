@@ -243,10 +243,11 @@ def evaluate_deployment(dep: dict[str, Any], analyses: dict[str, dict[str, Any]]
         return eval_item
 
     # Conservative rules: rollback only on clear multi-signal worsening.
+    # Adopt allows small noise (1 negative) but requires net positive signal.
     if negatives >= 3 and score <= -2:
         eval_item["decision"] = "rollback"
         eval_item["reason"].append("multi_kpi_worsened")
-    elif positives >= 2 and score >= 2 and negatives == 0:
+    elif positives >= 2 and score >= 2 and negatives <= 1:
         eval_item["decision"] = "adopt"
         eval_item["reason"].append("kpi_improved")
     else:

@@ -3,9 +3,9 @@
 
 モデルは次の順でフォールバックする（すべて失敗/空なら空の dict）:
   1. opencode / google/gemini-3.5-flash-lite   （メイン）
-  2. opencode / opencode/longcat-2.5-free     （フォールバック1・無料）
-  3. opencode / opencode/iceman-free          （フォールバック2・無料）
-  4. opencode / opencode/flint-40b-free       （フォールバック3・無料）
+  2. opencode / google/gemini-flash-latest     （フォールバック1）
+  3. opencode / opencode/iceman-free           （フォールバック2・無料）
+  4. opencode / opencode/flint-v1.1-free       （フォールバック3・無料）
 
 opencode の CLI は1回の呼び出しごとにシステムプロンプト（実測で約8kトークン）を
 運ぶため、1投稿ずつ呼ぶと起動オーバーヘッドが支配的になる。そこで複数の候補ツイートを
@@ -33,9 +33,9 @@ OPENCODE_FALLBACK_EXE = r"C:\Users\norio\AppData\Roaming\npm\opencode.cmd"
 # Claudeはクレジットが必要なため削除し、OpenCode内の無料モデルで代用します。
 MODEL_CHAIN = [
     {"name": "gemini-3.5-flash-lite", "engine": "opencode", "model": "google/gemini-3.5-flash-lite"},
-    {"name": "longcat-2.5-free", "engine": "opencode", "model": "opencode/longcat-2.5-free"},
+    {"name": "gemini-flash-latest", "engine": "opencode", "model": "google/gemini-flash-latest"},
     {"name": "iceman-free", "engine": "opencode", "model": "opencode/iceman-free"},
-    {"name": "flint-40b-free", "engine": "opencode", "model": "opencode/flint-40b-free"},
+    {"name": "flint-v1.1-free", "engine": "opencode", "model": "opencode/flint-v1.1-free"},
 ]
 
 TIMEOUT = int(os.environ.get("X_LLM_TIMEOUT", "180"))
@@ -144,9 +144,10 @@ def build_mention_prompt(items: list[dict]) -> str:
              "【品質】",
              "- 質問には具体的に答える、感想には短く反応する、程度でよい。",
              "- 相手が「お、この人わかってるな」と思う一言の意見や共感の理由を添える。",
+             "- 会話が自然に続く場合だけ、押しつけない短い問いかけを1つまで添えてよい（毎回は不要）。",
              "- 丁寧語（です・ます調）で、爽やかで嫌味のないトーン。",
              "- 返信元の言語に合わせる（日本語の投稿には日本語、明らかに英語なら英語）。",
-             "- 1件あたり50〜100字程度。Xの280字加重カウント（全角2字分）を超えない。",
+             "- 1件あたり40〜100字程度。Xの280字加重カウント（全角2字分）を超えない。",
              "- 本文から確認できない固有の事実（年代・製作者・背景など）を断定しない。",
              "- 返信本文だけで、余計な解説や引用符（「」）は付けない。",
              "- 補足に会話の履歴がある場合は、その流れに沿って返す。",
@@ -337,3 +338,170 @@ def generate_welcome_dms(items: list[dict]) -> tuple[dict[str, str], list[str], 
     if not items:
         return {}, [], set()
     return _generate_keyed(build_welcome_prompt(items), "dms", "DM")
+
+
+def build_normal_post_prompt(ctx: dict) -> str:
+    """「通常のつぶやき」(x-normal-post.py)用のバッチ生成プロンプト。
+
+    ctx: {count, preferred_topics, recent_topics, recent_posts, context, retry_hint}
+    話題ごとに image_query(画像検索語)も合わせて作らせる。具体的な対象物が無ければ null。
+    """
+    count = int(ctx.get("count") or 3)
+    lines = [
+        "あなたはX(Twitter)を使う一般の個人ユーザーです。",
+        f"ブログの紹介・URL・ハッシュタグは一切使わず、趣味の範囲の自然なつぶやきを{count}件作成してください。",
+        "",
+        "【話題】次の切り口から選ぶ(1件ごとに違う話題にする):",
+    ]
+    for t in ctx.get("preferred_topics") or []:
+        lines.append(f"- {t}")
+    lines += [
+        "",
+        "【必須】",
+        "- 抽象的・ぼんやりした感想(「心に残る」「いいですね」等)ではなく、"
+        "具体的な固有名詞(作品名・銘柄・機種名・著者名など)を必ず1つ入れる。",
+        "- 50〜110字程度。Xの280字加重カウント(全角2字分)を超えない。",
+        "- 絵文字は0〜1個。煽り・誇張・宣伝は禁止。",
+        "- 文末は「みんなはどう？」のような強い呼びかけではなく、自然に反応しやすい小さな余白や一言問いかけにしてよい（任意）。",
+        "- ブログ記事・URL・ハッシュタグ・「このアカウントでは」等の運用に関する言及は一切しない。",
+        "- このアカウントの自動化・運用ルール・SNS戦略・分析指標など、"
+        "内部的な仕組みの話は絶対に書かない(あくまで個人の趣味の感想)。",
+    ]
+    if ctx.get("recent_topics"):
+        lines += ["", "【重複回避】直近の話題: " + "、".join(ctx["recent_topics"])]
+    if ctx.get("recent_posts"):
+        lines.append("直近の投稿例(似た言い回し・切り口を避ける):")
+        for p in list(ctx["recent_posts"])[-6:]:
+            lines.append(f"  - {p}")
+    if ctx.get("context"):
+        lines += ["", "【参考情報(Web検索。事実確認用。本文にそのまま転記しない)】"]
+        for c in ctx["context"]:
+            lines.append(f"- {c.get('title', '')}: {c.get('snippet', '')}")
+    if ctx.get("retry_hint"):
+        lines += ["", "【前回のやり直し指示】" + str(ctx["retry_hint"])]
+    lines += [
+        "",
+        "【画像検索語(image_query)】",
+        "- その投稿の内容を撮った実写が見つかりそうな、具体的な対象物(商品名・銘柄・作品タイトル・",
+        "  機種名など。英語でも日本語でもよい)を1つ、image_query に入れる。",
+        "- 人物の顔写真やプライバシーに関わるもの、抽象的な概念、ふさわしい具体物が無い場合は null にする。",
+        "",
+        "【出力形式】次のJSONだけを出力する(コードフェンスで囲む):",
+        '{"posts": {"1": {"text": "<つぶやき本文>", "image_query": "<検索語 or null>"}, "2": {...}}}',
+        "",
+        f"{count}件作成してください。",
+    ]
+    return "\n".join(lines)
+
+
+def parse_normal_posts(text: str) -> tuple[dict[str, str], dict[str, str], set[str]]:
+    """モデル出力から ({id: 本文}, {id: 画像検索語}, スキップと判断したid) を取り出す。"""
+    texts: dict[str, str] = {}
+    image_queries: dict[str, str] = {}
+    declined: set[str] = set()
+    obj = parse_json_object(text)
+    posts = obj.get("posts") if isinstance(obj, dict) else None
+    if not isinstance(posts, dict):
+        return texts, image_queries, declined
+    for key, value in posts.items():
+        key = str(key)
+        if value is None:
+            declined.add(key)
+            continue
+        if isinstance(value, dict):
+            body = str(value.get("text") or "").strip()
+            query = value.get("image_query")
+            query = query.strip() if isinstance(query, str) else ""
+            if query.lower() in ("null", "none"):
+                query = ""
+        elif isinstance(value, str):
+            body, query = value.strip(), ""
+        else:
+            continue
+        if body:
+            texts[key] = body
+            if query:
+                image_queries[key] = query
+        else:
+            declined.add(key)
+    return texts, image_queries, declined
+
+
+def build_high_reach_comment_prompt(items: list[dict]) -> str:
+    """高インプレッション投稿への一言コメントを複数件まとめて生成するプロンプト。
+
+    items: [{id, author, text, topic, context}]
+    """
+    lines = [
+        "あなたはX(Twitter)で自然に交流する一般ユーザーです。",
+        "以下は、いま反応が集まっている他者の投稿です。各投稿に対して、その場に自然に溶け込む一言コメントを1つずつ作成してください。",
+        "",
+        "【絶対の禁止事項】",
+        "- 相手の文章・フレーズ・固有名詞をそのまま繰り返すのは禁止（引用・オウム返し禁止）。",
+        "- 「勉強になります」「さすがです」「素敵ですね」など中身のない定型賛美は禁止。",
+        "- 宣伝・誘導・リンク・ハッシュタグ・メンションは禁止。絵文字は0〜1個。",
+        "- 上から目線の講釈、過度な同意、馴れ馴れしさ、政治/炎上/攻撃的話題への踏み込みは禁止。",
+        "- 本文や参考情報から確認できない固有事実（年代・型番・人物の経歴など）を断定しない。",
+        "",
+        "【品質】",
+        "- その投稿の話題に対して、自分の視点・小さな共感理由・具体的な一点コメントを添える。",
+        "- 会話が自然に続くなら、短く答えやすい問いかけを1つまで添えてよい（押しつけない・毎回不要）。",
+        "- 返信元の言語に合わせる（日本語なら日本語、明らかに英語なら英語）。",
+        "- 1件あたり30〜90字程度。Xの280字加重カウント（全角2字分）を超えない。",
+        "- 出力はコメント本文だけ。引用符（「」）や前置きは付けない。",
+        "",
+        "【スキップ判断】",
+        "- 文脈が不明、宣伝/釣り/荒らし/攻撃的、政治・差別・センシティブ、",
+        "  事実確認が必要で安全にコメントできない場合は null を入れる。",
+        "",
+        "【出力形式】次のJSONだけを出力する（コードフェンスで囲む）:",
+        '{"comments": {"<id>": "<コメント>", "...": "..."}}',
+        "",
+        "【投稿一覧】",
+    ]
+    for it in items:
+        lines.append(f"id: {it.get('id','')}")
+        lines.append(f"投稿者: @{it.get('author','')}")
+        if it.get("topic"):
+            lines.append(f"検索トピック: {it['topic']}")
+        lines.append(f"本文: {it.get('text','')}")
+        ctx = it.get("context") or []
+        if ctx:
+            lines.append("参考情報(事実確認用。本文にそのまま転記しない):")
+            for c in ctx[:3]:
+                if isinstance(c, dict):
+                    lines.append(f"  - {c.get('title','')}: {c.get('snippet','')}")
+                else:
+                    lines.append(f"  - {c}")
+        lines.append("")
+    return "\n".join(lines)
+
+
+def generate_high_reach_comments(items: list[dict]) -> tuple[dict[str, str], list[str], set[str]]:
+    """高インプレッション投稿へのコメント生成。戻り値は ({id: コメント}, ログ, スキップid)。"""
+    if not items:
+        return {}, [], set()
+    return _generate_keyed(build_high_reach_comment_prompt(items), "comments", "高リーチコメント")
+
+
+def generate_normal_posts(ctx: dict) -> tuple[dict[str, str], dict[str, str], list[str], set[str]]:
+    """「通常のつぶやき」用のバッチ生成。
+
+    戻り値: ({id: 本文}, {id: 画像検索語}, 試行ログ, スキップと判断したid)。
+    """
+    prompt = build_normal_post_prompt(ctx)
+    log: list[str] = []
+    for spec in MODEL_CHAIN:
+        ok, payload = run_opencode(prompt, spec["model"])
+        if not ok:
+            log.append(f"[!] {spec['name']}: {payload}")
+            continue
+        texts, image_queries, declined = parse_normal_posts(payload)
+        if texts or declined:
+            log.append(
+                f"[✓] {spec['name']}: {len(texts)}件生成"
+                + (f" / {len(declined)}件はスキップと判断" if declined else "")
+            )
+            return texts, image_queries, log, declined
+        log.append(f"[!] {spec['name']}: 出力を解析できず（フォールバック）")
+    return {}, {}, log, set()

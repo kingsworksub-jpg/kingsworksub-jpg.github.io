@@ -192,6 +192,21 @@
 - `scripts/scheduled/prompts/blog-post.md`: 手順7.4に投稿前ゲート・文面ルール・URL任意を反映
 - `scripts/x_consultant.py`: promo判定シグナル（`まとめました/解説/紹介/ガイド`）は監視指標として維持
 
+### 9.5 低反応時のデススパイラル防止（2026-12-08調整）
+
+**目的**: エンゲージメント悪化時に「返信0・間隔延伸・露出減」でさらに悪化する連鎖を防ぐ。
+
+- **返信は止めない**: `X_MAX_AUTO_REPLIES_PER_DAY` / `X_MAX_REPLIES_PER_DAY` は低反応時も **フロア 4** を下回らないよう自動調整する（0へ落とさない）。返信率・会話機会の維持を優先。
+- **いいね/巡回もフロア維持**: `X_MAX_LIKES_PER_DAY` はフロア 20、`X_FOLLOWUP_MAX_LIKES_PER_DAY` はフロア 2。巡回間隔は伸ばしすぎない（day 60-120 / night 180-300 を上限目安、超過時は段階的に戻す）。
+- **投稿は1本/日を維持**: 低反応でも `X_MAX_POSTS_PER_DAY` は 0 にしない。
+- ** severe 時は"締める"より"維持"**: zero-engagement 比率が高い/表示が低い深刻局面では、間隔をこれ以上広げず、会話系の最低限を維持して露出と対話機会を確保する。
+- **回復ルール**: 返信上限がフロア未満に落ちている場合は `R_REPLY_RECOVERY` で段階的に引き上げる。
+- **コメント/返信の品質・対象選定（2026-12-08追補）**:
+  - `scripts/x_llm.py`: 高リーチコメント生成プロンプト（`build_high_reach_comment_prompt` / `generate_high_reach_comments`）を追加。引用禁止・定型賛美禁止・安全スキップ・30〜90字・自然な一言+必要時のみ軽い問いかけ。
+  - `scripts/x-high-reach-comment.py`: 対象選定を強化（本文実質30字未満除外、タグ過多/URL主体除外、宣伝・釣り・センシティブ除外、48時間超の古い投稿除外）。`MIN_VIEWS/MIN_REPLIES/返信率`のフロア + 幾何平均ランキングは維持。
+  - `scripts/x-following-reply.py`: 未分類話題の許容を `MIN_UNKNOWN_TOPIC_LEN 40→55` に引き上げ、釣り/センシティブ/タグ主体投稿を除外。会話の熱量判定（settle→いいねのみ）は維持。
+- **実装反映先**: `scripts/x_consultant.py` の `_suggest_deploy_hints()`、`data/x-consulting/managed-limits.json`（運用値）、`scripts/x_llm.py`、`scripts/x-high-reach-comment.py`、`scripts/x-following-reply.py`。
+
 ## 10. 日次実行フロー（1日1回）
 
 1. **00:xx Snapshot**: アカウント/投稿/ログ収集、日次スナップショット保存
