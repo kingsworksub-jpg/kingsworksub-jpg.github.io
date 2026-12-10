@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:01:37+09:00",
+ "updated": "2026-12-10T17:46:44+09:00",
  "items": [
   {
    "category": "gear",
@@ -17836,10 +17836,10 @@
     "total": 99
    },
    "id": "2026w48-041",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-27",
    "retry": 1,
-   "claimed_at": "2026-12-05T17:30:50+09:00",
+   "claimed_at": "2026-12-10T17:46:44+09:00",
    "channel": "ameba",
    "platforms": [
     "ameba"
