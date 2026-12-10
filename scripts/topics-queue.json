@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:03:05+09:00",
+ "updated": "2026-12-10T23:03:37+09:00",
  "items": [
   {
    "category": "gear",
@@ -20733,10 +20733,10 @@
    },
    "source_of_idea": "calendar",
    "id": "2026w50-008",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-09",
    "retry": 1,
-   "claimed_at": "2026-12-10T23:01:56+09:00",
+   "claimed_at": "2026-12-10T23:03:37+09:00",
    "channel": "note",
    "platforms": [
     "note"
