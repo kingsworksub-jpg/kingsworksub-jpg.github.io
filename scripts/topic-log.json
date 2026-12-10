@@ -5307,6 +5307,24 @@
    "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-10T12:01:37+09:00"
+  },
+  {
+   "id": "2026w48-041",
+   "category": "drink-hack",
+   "theme": "透明な氷は家庭で作れるか、一方向凍結の手順と失敗",
+   "slug": "2026w48-041",
+   "status": "published",
+   "url": "https://ameblo.jp/sfd0501/",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "canonical_url": "https://ameblo.jp/sfd0501/",
+   "hatena_entry": null,
+   "note_key": null,
+   "ameba_entry": "12986888888",
+   "engine": "gemini",
+   "at": "2026-12-10T17:58:38+09:00"
   }
  ]
 }

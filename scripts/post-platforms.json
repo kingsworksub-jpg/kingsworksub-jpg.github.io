@@ -3947,5 +3947,14 @@
   "ameba_entry": null,
   "needs_manual_review": null,
   "updated_at": "2026-12-09T00:04:37+09:00"
+ },
+ "2026w48-041": {
+  "title": "家庭の冷凍庫で澄んだ氷をつくる、一方向凍結のしくみと手順",
+  "platforms": [
+   "ameba"
+  ],
+  "canonical_platform": "ameba",
+  "ameba_entry": 12986888888,
+  "updated_at": "2026-12-10T18:00:00+09:00"
  }
 }
