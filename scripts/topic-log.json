@@ -5379,6 +5379,15 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-10T23:30:43+09:00"
+  },
+  {
+   "id": "2026w49-013",
+   "category": "dev",
+   "theme": "Gitのrebase --autostash、作業中の変更を退避して取り込む",
+   "status": "failed",
+   "reason": "Generation quota/limit exceeded on all models",
+   "engine": "gemini",
+   "at": "2026-12-11T07:35:53+09:00"
   }
  ]
 }
