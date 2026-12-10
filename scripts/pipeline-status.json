@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:18:03+09:00",
+ "updated": "2026-12-10T20:18:08+09:00",
  "queue": {
   "published": 239,
   "rejected": 46,
@@ -12,7 +12,12 @@
  "pending_requests": 0,
  "last_result": "published strong-vs-mild-sparkling-water-gv",
  "consecutive_failures": 0,
- "current_job": null,
+ "current_job": {
+  "job": "x-follow-dm",
+  "label": "Xフォローお礼DM",
+  "since": "2026-12-10T20:18:08+09:00",
+  "engine": "gemini"
+ },
  "last_run": {
   "job": "blog-post",
   "label": "投稿",
