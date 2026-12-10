@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:13:35+09:00",
+ "updated": "2026-12-10T12:01:37+09:00",
  "items": [
   {
    "category": "gear",
@@ -15479,7 +15479,17 @@
    "id": "2026w48-001",
    "status": "approved",
    "created": "2026-11-27",
-   "retry": 0
+   "retry": 1,
+   "claimed_at": "2026-12-10T12:01:28+09:00",
+   "channel": "hatena",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "content_dir": "culture",
+   "slot_time": "12:00",
+   "slot_label": "昼: テック/ソフト/制作環境",
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
   },
   {
    "category": "software",
