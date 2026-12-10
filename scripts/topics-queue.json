@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:03:37+09:00",
+ "updated": "2026-12-10T23:30:43+09:00",
  "items": [
   {
    "category": "gear",
@@ -20733,7 +20733,7 @@
    },
    "source_of_idea": "calendar",
    "id": "2026w50-008",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-12-09",
    "retry": 1,
    "claimed_at": "2026-12-10T23:03:37+09:00",
@@ -20745,7 +20745,9 @@
    "content_dir": "culture",
    "slot_time": "23:00",
    "slot_label": "就寝前: カルチャーエッセイ",
-   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "slug": "christmas-eve-supermoon-2026",
+   "published_at": "2026-12-10T23:30:43+09:00"
   },
   {
    "category": "pc",
