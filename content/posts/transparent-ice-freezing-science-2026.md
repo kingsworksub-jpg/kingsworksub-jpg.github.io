@@ -20,7 +20,7 @@ canonical_platform: "ameba"
 この記事では、透明な氷を家庭で作るための科学的なメカニズムから、断熱容器を使った具体的な手順、-10℃〜-18℃の冷却温度や12〜24時間という時間管理のポイント、よくある失敗の原因と回避策までを体系的に解説します。
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=%E9%80%8F%E6%98%8E%E6%B0%B7+%E8%A3%BD%E6%B0%B7%E5%99%A8&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/transparent-ice/ice-cubes.jpg" alt="透き通った見た目を持つ透明なキューブ状の氷" width="220" height="150" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/s?k=%E9%80%8F%E6%98%8E%E6%B0%B7+%E8%A3%BD%E6%B0%B7%E5%99%A8&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/transparent-ice/c2.jpg" alt="透き通った見た目を持つ透明なキューブ状の氷" width="220" height="150" loading="lazy"></a>
 <figcaption>気泡の閉じ込めを防いで仕上げた透明な氷のイメージ<span class="credit">Photo: בר / CC BY-SA 3.0</span></figcaption>
 </figure>
 
@@ -56,7 +56,7 @@ canonical_platform: "ameba"
 一般的な製氷皿では、プラスチックやシリコンなどの薄い素材を通じて、冷気が底面・側面・上面のあらゆる方向から均等に伝わります。そのため、水は外側全体から一斉に凍り始め、凍結の波が内側に向かって同時に進行する形になります。
 
 <figure class="photo photo--right">
-<a href="https://commons.wikimedia.org/wiki/File:Cloudy_ice_cubes.jpg" target="_blank" rel="noopener sponsored nofollow"><img src="/images/transparent-ice/cloudy-ice-cubes.jpg" alt="中心部が白く濁った一般的な製氷皿の氷" width="220" height="150" loading="lazy"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Cloudy_ice_cubes.jpg" target="_blank" rel="noopener sponsored nofollow"><img src="/images/transparent-ice/c1.jpg" alt="中心部が白く濁った一般的な製氷皿の氷" width="220" height="150" loading="lazy"></a>
 <figcaption>全方向から凍ることで中心に気泡が集まり白く濁った氷<span class="credit">Photo: liz west / CC BY 2.0</span></figcaption>
 </figure>
 

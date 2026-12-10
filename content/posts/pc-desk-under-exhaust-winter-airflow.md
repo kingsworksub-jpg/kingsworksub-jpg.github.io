@@ -20,7 +20,7 @@ canonical_platform: "hatena"
 この記事では、机下に置いたPCの排気が滞留する条件を構造面から整理し、壁面とのクリアランス確保やファンの向き、冬の暖房と対流のバランスを実測前提で整える手順を解説します。
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/s?k=PC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89+%E5%BA%8A%E7%BD%AE%E3%81%8D&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/pc-desk-exhaust/tawalkers-home-studio-gear.jpg" alt="デスク周辺の機材とデスクトップPCの配置例" width="220" height="150" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/s?k=PC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89+%E5%BA%8A%E7%BD%AE%E3%81%8D&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/pc-desk-exhaust/c1.jpg" alt="デスク周辺の機材とデスクトップPCの配置例" width="220" height="150" loading="lazy"></a>
 <figcaption>デスク周りと足元スペースの機材配置例<span class="credit">Tim Walker (CC BY 2.0)</span></figcaption>
 </figure>
 
@@ -57,7 +57,7 @@ Tom's Hardwareの解説でも指摘されているとおり、机の下にPCを�
 背面排気についても同様の注意が求められます。背面の壁とのクリアランスが不足した状態で背面ファンを強く回すと、壁面に跳ね返った排気がケースの側面や底面を伝って前面側へ回り込み、熱が逆流する現象が起きやすくなります。
 
 <figure class="photo photo--right">
-<a href="https://commons.wikimedia.org/wiki/File:2017_mid_range_pc_in_late_1990s_case.jpg" target="_blank" rel="noopener nofollow"><img src="/images/pc-desk-exhaust/2017-mid-range-pc-in-late-1990s-case.jpg" alt="デスクトップPCケース内部のエアフローとパーツ配置" width="220" height="150" loading="lazy"></a>
+<a href="https://commons.wikimedia.org/wiki/File:2017_mid_range_pc_in_late_1990s_case.jpg" target="_blank" rel="noopener nofollow"><img src="/images/pc-desk-exhaust/c2.jpg" alt="デスクトップPCケース内部のエアフローとパーツ配置" width="220" height="150" loading="lazy"></a>
 <figcaption>PCケース内部のコンポーネントと通気経路<span class="credit">Tobias "ToMar" Maier (CC BY-SA 3.0)</span></figcaption>
 </figure>
 

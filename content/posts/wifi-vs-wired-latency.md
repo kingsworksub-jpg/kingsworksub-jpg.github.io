@@ -18,7 +18,7 @@ canonical_platform: "hatena"
 無線規格の進化によって「無線でもゲームは十分遊べる」と言われる場面が増えた一方で、対戦ゲームの世界では今なお有線LANが標準とされています。本記事では、有線LANとWi-Fi 6/7のそれぞれが持つ通信メカニズムを技術面から深掘りし、同じ回線環境で比較する際に注目すべき指標や、用途に応じた合理的な選び方の目安を整理します。
 
 <figure class="photo photo--left">
-<a href="https://www.amazon.co.jp/dp/B0D123456X?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/wifi-vs-wired/wifi-router.jpg" alt="複数本のアンテナを備えた据え置き型Wi-Fiルーター" width="220" height="150" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/dp/B0D123456X?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/wifi-vs-wired/router2.jpg" alt="複数本のアンテナを備えた据え置き型Wi-Fiルーター" width="220" height="150" loading="lazy"></a>
 <figcaption>高速な無線規格と有線LANポートを備えたルーターのイメージ<span class="credit">Photo: Solijon Solayev / CC BY-SA 4.0</span></figcaption>
 </figure>
 
@@ -77,7 +77,7 @@ Wi-Fi 6で特に低遅延化に貢献しているのが、OFDMA（直交周波�
 ※現在の実売価格やセール状況は下のリンクからご確認ください。
 
 <figure class="photo photo--right">
-<a href="https://www.amazon.co.jp/s?k=ASUS+TUF+Wi-Fi+Router&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/wifi-vs-wired/asus-tuf-6500.jpg" alt="ゲーミング向けのWi-Fiルーター本体" width="220" height="150" loading="lazy"></a>
+<a href="https://www.amazon.co.jp/s?k=ASUS+TUF+Wi-Fi+Router&tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow"><img src="/images/wifi-vs-wired/router1.jpg" alt="ゲーミング向けのWi-Fiルーター本体" width="220" height="150" loading="lazy"></a>
 <figcaption>高負荷な通信処理を想定したWi-Fiルーターの外観<span class="credit">Photo: Dinkun Chen / CC BY-SA 4.0</span></figcaption>
 </figure>
 

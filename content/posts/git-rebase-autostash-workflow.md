@@ -20,7 +20,7 @@ canonical_platform: "github"
 本記事では、`--autostash` がどのタイミングで何を一時退避し、処理の完了後や中断後にどのように作業ツリーへ戻すのかを整理しました。あわせて、自動適用時にコンフリクトが起きた場合の復元手順や日常的なチェック項目も検証メモとしてまとめています。
 
 <figure class="photo photo--left">
-<a href="https://commons.wikimedia.org/wiki/File:Git-Logo-1788C.png" target="_blank" rel="noopener noreferrer"><img src="/images/git-rebase-autostash/git-logo-1788c.jpg" alt="Gitの公式ロゴマーク（オレンジ色のシンボル）" width="220" height="150" loading="lazy"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Git-Logo-1788C.png" target="_blank" rel="noopener noreferrer"><img src="/images/git-rebase-autostash/git-logo-1.png" alt="Gitの公式ロゴマーク（オレンジ色のシンボル）" width="220" height="150" loading="lazy"></a>
 <figcaption>Gitリベース時の変更退避のイメージ<span class="credit">Photo: Jason Long / CC BY 4.0</span></figcaption>
 </figure>
 
@@ -77,7 +77,7 @@ canonical_platform: "github"
 手順自体は非常にシンプルですが、普段の癖で `--autostash` を付け忘れたまま `git pull --rebase` を実行してしまう失敗はよく起きます。エラーが出た後に慌てて手動で `git stash` を叩くと、後になって「自分で退避したスタッシュを戻し忘れる」という別のミスにつながりやすい点に注意が必要です。回避策としては、最初にエラーが出た段階でコマンド履歴を呼び出し、末尾に `--autostash` を付け足して再実行する流れを定着させておくと、手動スタッシュとの混在を防げます。
 
 <figure class="photo photo--right">
-<a href="https://commons.wikimedia.org/wiki/File:Git-logo.svg" target="_blank" rel="noopener noreferrer"><img src="/images/git-rebase-autostash/git-logo-svg.jpg" alt="Gitのロゴとテキスト表記" width="220" height="150" loading="lazy"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Git-logo.svg" target="_blank" rel="noopener noreferrer"><img src="/images/git-rebase-autostash/git-logo-2.png" alt="Gitのロゴとテキスト表記" width="220" height="150" loading="lazy"></a>
 <figcaption>作業ツリーとスタッシュ管理の概念図<span class="credit">Photo: Jason Long / CC BY 3.0</span></figcaption>
 </figure>
 

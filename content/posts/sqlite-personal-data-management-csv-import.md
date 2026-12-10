@@ -16,8 +16,8 @@ canonical_platform: "github"
 日々のデータ管理において、表計算ソフトは手軽である一方、行数が数万行を超えたり複数ファイルの結合が必要になったりすると、動作が重くなり管理が難しくなります。そのような課題を解決するためには、サーバープロセスを必要とせず、軽量かつ迅速にデータを扱える1ファイルのデータベースであるSQLiteが非常に有効です。本記事では、日常的に使っているCSVデータをSQLiteのコマンドラインシェルにインポートし、SQLの基本構文を用いて効率的に集計・管理する具体的な手順を解説します。
 
 <figure class="photo photo--left">
-<img src="/images/sqlite-personal-data/c1.png" alt="SQLiteのコマンドラインシェルの実行画面" width="220" height="150" loading="lazy">
-<figcaption>SQLiteのコマンドラインシェルの実行画面<span class="credit">Photo: KlaasZ4usV / CC BY-SA 4.0</span></figcaption>
+<img src="/images/sqlite-personal-data/sql-training-hyderabad.jpg" alt="SQL????????????" width="220" height="150" loading="lazy">
+<figcaption>SQL????????????<span class="credit">Photo: Vijay sambathini / CC BY-SA 4.0</span></figcaption>
 </figure>
 
 ## SQLiteの基本概念と表計算ソフトとの違い
@@ -55,8 +55,8 @@ SQLiteのコマンドラインシェルでは、`.import`コマンドを使用�
 | ヘッダー除外 | `--skip 1` | インポート時に1行目のヘッダー行をスキップする |
 
 <figure class="photo photo--right">
-<img src="/images/sqlite-personal-data/c2.png" alt="SQLiteのアイコン画像" width="220" height="150" loading="lazy">
-<figcaption>SQLiteのアイコン画像<span class="credit">Image: Sqlite-square-icon.svg / CC BY-SA 3.0</span></figcaption>
+<img src="/images/sqlite-personal-data/database-structure.jpg" alt="??????????????" width="220" height="150" loading="lazy">
+<figcaption>??????????????<span class="credit">Photo: N Stjerna / CC BY 2.0</span></figcaption>
 </figure>
 
 ## ターゲットテーブル自動作成の挙動と注意点
