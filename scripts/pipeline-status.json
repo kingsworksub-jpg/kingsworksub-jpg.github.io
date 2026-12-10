@@ -1,33 +1,35 @@
 {
- "updated": "2026-12-10T23:03:37+09:00",
+ "updated": "2026-12-10T23:30:55+09:00",
  "queue": {
-  "published": 239,
+  "published": 240,
   "rejected": 47,
   "approved": 57,
-  "deleted": 2,
-  "in_progress": 1
+  "deleted": 2
  },
- "today_posts": 3,
+ "today_posts": 4,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "published strong-vs-mild-sparkling-water-gv",
+ "last_result": "published christmas-eve-supermoon-2026",
  "consecutive_failures": 0,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "blog-post",
   "label": "投稿",
-  "since": "2026-12-10T23:00:02+09:00",
-  "engine": "gemini"
- },
- "last_run": {
-  "job": "x-reply",
-  "label": "X返信",
   "state": "finished",
-  "at": "2026-12-10T22:45:11+09:00",
+  "at": "2026-12-10T23:30:55+09:00",
   "engine": "gemini",
-  "detail": "[i] 本日の自動返信上限(4件)に達しました。"
+  "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=failed: exit code 1 | stage3 opencode/deepseek-v4.1-flash-free=failed: Now visually verify each image."
  },
  "recent_runs": [
+  {
+   "job": "blog-post",
+   "label": "投稿",
+   "state": "finished",
+   "at": "2026-12-10T23:30:55+09:00",
+   "engine": "gemini",
+   "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=failed: exit code 1 | stage3 opencode/deepseek-v4.1-flash-free=failed: Now visually verify each image."
+  },
   {
    "job": "x-reply",
    "label": "X返信",
@@ -99,14 +101,6 @@
    "at": "2026-12-10T20:30:11+09:00",
    "engine": "gemini",
    "detail": "[i] 本日の自動返信上限(4件)に達しました。"
-  },
-  {
-   "job": "x-follow-dm",
-   "label": "Xフォローお礼DM",
-   "state": "finished",
-   "at": "2026-12-10T20:18:46+09:00",
-   "engine": "gemini",
-   "detail": "[done] フォロバのみ: 3件 / 見送り: 0件"
   }
  ],
  "engine_post": "gemini",
