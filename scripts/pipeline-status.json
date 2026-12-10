@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:18:08+09:00",
+ "updated": "2026-12-10T20:18:46+09:00",
  "queue": {
   "published": 239,
   "rejected": 46,
@@ -12,21 +12,24 @@
  "pending_requests": 0,
  "last_result": "published strong-vs-mild-sparkling-water-gv",
  "consecutive_failures": 0,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "x-follow-dm",
   "label": "Xフォローお礼DM",
-  "since": "2026-12-10T20:18:08+09:00",
-  "engine": "gemini"
- },
- "last_run": {
-  "job": "blog-post",
-  "label": "投稿",
   "state": "finished",
-  "at": "2026-12-10T20:18:03+09:00",
+  "at": "2026-12-10T20:18:46+09:00",
   "engine": "gemini",
-  "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=finished: - X (Twitter) 投稿完了: https://x.com/i/status/2130985297647391030"
+  "detail": "[done] フォロバのみ: 3件 / 見送り: 0件"
  },
  "recent_runs": [
+  {
+   "job": "x-follow-dm",
+   "label": "Xフォローお礼DM",
+   "state": "finished",
+   "at": "2026-12-10T20:18:46+09:00",
+   "engine": "gemini",
+   "detail": "[done] フォロバのみ: 3件 / 見送り: 0件"
+  },
   {
    "job": "blog-post",
    "label": "投稿",
@@ -98,14 +101,6 @@
    "at": "2026-12-10T17:59:41+09:00",
    "engine": "gemini",
    "detail": "[done] フォロバのみ: 3件 / 見送り: 0件"
-  },
-  {
-   "job": "blog-post",
-   "label": "投稿",
-   "state": "finished",
-   "at": "2026-12-10T17:58:55+09:00",
-   "engine": "gemini",
-   "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=finished: - **配信先**: Amebaブログ（正規URL: `https://ameblo.jp/sfd0501/`）"
   }
  ],
  "engine_post": "gemini",
