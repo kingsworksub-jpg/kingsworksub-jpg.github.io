@@ -5325,6 +5325,24 @@
    "ameba_entry": "12986888888",
    "engine": "gemini",
    "at": "2026-12-10T17:58:38+09:00"
+  },
+  {
+   "id": "2026w50-005",
+   "category": "drink",
+   "theme": "強炭酸と微炭酸は何が違う？GV（ガスボリューム）の数字で選ぶ炭酸水",
+   "slug": "strong-vs-mild-sparkling-water-gv",
+   "status": "published",
+   "url": "https://ameblo.jp/sfd0501/",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "canonical_url": "https://ameblo.jp/sfd0501/",
+   "hatena_entry": null,
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-10T20:17:45+09:00"
   }
  ]
 }
