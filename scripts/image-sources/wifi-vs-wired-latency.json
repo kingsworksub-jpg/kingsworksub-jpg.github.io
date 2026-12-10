@@ -1,0 +1,16 @@
+{
+ "/images/wifi-vs-wired/router1.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/ASUS_Wi-Fi_ROUTER_TUF_6500.jpg/960px-ASUS_Wi-Fi_ROUTER_TUF_6500.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ASUS_Wi-Fi_ROUTER_TUF_6500.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dinkun Chen",
+  "title": ""
+ },
+ "/images/wifi-vs-wired/router2.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Wi-fi_router.jpg/960px-Wi-fi_router.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wi-fi_router.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Solijon Solayev",
+  "title": ""
+ }
+}

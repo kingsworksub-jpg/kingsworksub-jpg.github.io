@@ -1,0 +1,30 @@
+{
+ "/images/bitwig-studio-6-2/c1.png": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bitwig3-2-1-arranger-devices-screen-sample-magic-demo.png/960px-Bitwig3-2-1-arranger-devices-screen-sample-magic-demo.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Bitwig3-2-1-arranger-devices-screen-sample-magic-demo.png",
+  "license": "CC BY-SA 4.0",
+  "author": "Kyler Chin",
+  "title": ""
+ },
+ "/images/bitwig-studio-6-2/c2.png": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ardour-screenshot-big.png/960px-Ardour-screenshot-big.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Ardour-screenshot-big.png",
+  "license": "GPL",
+  "author": "www.ardour.org",
+  "title": ""
+ },
+ "/images/bitwig-studio-6-2/Bitwig3-2-1-arranger-devices-screen-sample-magic-demo.png": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bitwig3-2-1-arranger-devices-screen-sample-magic-demo.png/960px-Bitwig3-2-1-arranger-devices-screen-sample-magic-demo.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Bitwig3-2-1-arranger-devices-screen-sample-magic-demo.png",
+  "license": "CC BY-SA 4.0",
+  "author": "Kyler Chin",
+  "title": ""
+ },
+ "/images/bitwig-studio-6-2/Ardour-screenshot-big.png": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ardour-screenshot-big.png/960px-Ardour-screenshot-big.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Ardour-screenshot-big.png",
+  "license": "GPL",
+  "author": "www.ardour.org",
+  "title": ""
+ }
+}

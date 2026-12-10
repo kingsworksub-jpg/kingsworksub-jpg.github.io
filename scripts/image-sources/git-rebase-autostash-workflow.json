@@ -1,0 +1,16 @@
+{
+ "/images/git-rebase-autostash/git-logo-1.png": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Git-Logo-1788C.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Git-Logo-1788C.png",
+  "license": "CC BY 4.0",
+  "author": "Jason Long",
+  "title": ""
+ },
+ "/images/git-rebase-autostash/git-logo-2.png": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/960px-Git-logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Git-logo.svg",
+  "license": "CC BY 3.0",
+  "author": "Jason Long",
+  "title": ""
+ }
+}

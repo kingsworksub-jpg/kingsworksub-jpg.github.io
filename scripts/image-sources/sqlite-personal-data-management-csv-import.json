@@ -1,0 +1,37 @@
+{
+ "/images/sqlite-personal-data/database-structure.jpg": {
+  "download": "https://live.staticflickr.com/5206/5313825349_6467d00943_b.jpg",
+  "page": "https://www.flickr.com/photos/24005067@N06/5313825349",
+  "license": "BY 2.0",
+  "author": "N Stjerna",
+  "title": ""
+ },
+ "/images/sqlite-personal-data/prestel-database-structure.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/d/db/Prestel_videotex_service_database_-_%22inverted_tree%22_structure.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Prestel_videotex_service_database_-_%22inverted_tree%22_structure.png",
+  "license": "CC BY-SA 4.0",
+  "author": "Protalina",
+  "title": ""
+ },
+ "/images/sqlite-personal-data/sql-training-hyderabad.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/a/ab/SQL_Training_in_Hyderabad.jpg",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=128170224",
+  "license": "BY-SA 4.0",
+  "author": "Vijay sambathini",
+  "title": ""
+ },
+ "/images/sqlite-personal-data/c1.png": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/5/5c/SQLite_3.8.10.2_Screen_Shot.png",
+  "page": "https://commons.wikimedia.org/wiki/File:SQLite_3.8.10.2_Screen_Shot.png",
+  "license": "CC BY-SA 4.0",
+  "author": "KlaasZ4usV",
+  "title": ""
+ },
+ "/images/sqlite-personal-data/c2.png": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sqlite-square-icon.svg/960px-Sqlite-square-icon.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Sqlite-square-icon.svg",
+  "license": "CC BY-SA 3.0",
+  "author": "SQLite370.svg",
+  "title": ""
+ }
+}
