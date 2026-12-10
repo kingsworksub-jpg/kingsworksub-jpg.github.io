@@ -1,0 +1,16 @@
+{
+ "/images/sparkling-water/blue-glass.jpg": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Blue_glass_with_carbonated_water.jpg/960px-Blue_glass_with_carbonated_water.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_glass_with_carbonated_water.jpg",
+  "license": "CC0",
+  "author": "W.carter",
+  "title": ""
+ },
+ "/images/sparkling-water/lisbon-glass.jpg": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Glass_of_carbonated_water%2C_Rovisco_Pais_Avenue%2C_Lisbon%2C_Portugal_julesvernex2.jpg/960px-Glass_of_carbonated_water%2C_Rovisco_Pais_Avenue%2C_Lisbon%2C_Portugal_julesvernex2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Glass_of_carbonated_water,_Rovisco_Pais_Avenue,_Lisbon,_Portugal_julesvernex2.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jules Verne Times Two",
+  "title": ""
+ }
+}
