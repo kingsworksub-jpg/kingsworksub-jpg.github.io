@@ -5441,6 +5441,15 @@
    "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-11T21:36:19+09:00"
+  },
+  {
+   "id": "2026w48-030",
+   "category": "book",
+   "theme": "『1984』が出版された1949年、監視社会の比喩が生まれた背景",
+   "status": "failed",
+   "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-11T23:06:55+09:00"
   }
  ]
 }

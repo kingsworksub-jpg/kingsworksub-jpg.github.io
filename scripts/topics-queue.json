@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:01:00+09:00",
+ "updated": "2026-12-11T23:06:55+09:00",
  "items": [
   {
    "category": "gear",
@@ -17218,9 +17218,9 @@
     "total": 85
    },
    "id": "2026w48-030",
-   "status": "in_progress",
+   "status": "rejected",
    "created": "2026-11-27",
-   "retry": 1,
+   "retry": 2,
    "claimed_at": "2026-12-11T23:01:00+09:00",
    "channel": "note",
    "platforms": [
