@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:00:02+09:00",
+ "updated": "2026-12-12T06:00:17+09:00",
  "queue": {
   "published": 240,
   "rejected": 51,
@@ -12,21 +12,24 @@
  "pending_requests": 0,
  "last_result": "failed 2026w49-013: Generation quota/limit exceeded on all models",
  "consecutive_failures": 1,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "ppp-reconcile",
   "label": "プラットフォーム同期",
-  "since": "2026-12-12T06:00:02+09:00",
-  "engine": "none"
- },
- "last_run": {
-  "job": "x-follow-dm",
-  "label": "Xフォローお礼DM",
   "state": "finished",
-  "at": "2026-12-12T05:50:48+09:00",
-  "engine": "gemini",
-  "detail": "[done] フォロバのみ: 3件 / 見送り: 0件"
+  "at": "2026-12-12T06:00:17+09:00",
+  "engine": "none",
+  "detail": "{'slugs': 0, 'added': 0, 'removed': 0, 'errors': 0, 'flagged': 0}"
  },
  "recent_runs": [
+  {
+   "job": "ppp-reconcile",
+   "label": "プラットフォーム同期",
+   "state": "finished",
+   "at": "2026-12-12T06:00:17+09:00",
+   "engine": "none",
+   "detail": "{'slugs': 0, 'added': 0, 'removed': 0, 'errors': 0, 'flagged': 0}"
+  },
   {
    "job": "x-follow-dm",
    "label": "Xフォローお礼DM",
@@ -98,14 +101,6 @@
    "at": "2026-12-12T04:00:16+09:00",
    "engine": "gemini",
    "detail": "[i] 未処理の新規返信はありません。"
-  },
-  {
-   "job": "x-follow-dm",
-   "label": "Xフォローお礼DM",
-   "state": "finished",
-   "at": "2026-12-12T03:35:44+09:00",
-   "engine": "gemini",
-   "detail": "[done] フォロバのみ: 3件 / 見送り: 0件"
   }
  ],
  "engine_post": "gemini",
