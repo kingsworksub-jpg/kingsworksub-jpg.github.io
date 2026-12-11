@@ -5388,6 +5388,15 @@
    "reason": "Generation quota/limit exceeded on all models",
    "engine": "gemini",
    "at": "2026-12-11T07:35:53+09:00"
+  },
+  {
+   "id": "2026w48-043",
+   "category": "gear",
+   "theme": "sE Electronics KLS 150、元AKGエンジニアが手がけた初のヘッドホン",
+   "status": "failed",
+   "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-11T12:01:19+09:00"
   }
  ]
 }
