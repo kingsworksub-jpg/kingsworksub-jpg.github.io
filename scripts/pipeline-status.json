@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:50:40+09:00",
+ "updated": "2026-12-11T15:00:09+09:00",
  "queue": {
   "published": 240,
   "rejected": 49,
@@ -12,7 +12,12 @@
  "pending_requests": 0,
  "last_result": "failed 2026w49-013: Generation quota/limit exceeded on all models",
  "consecutive_failures": 1,
- "current_job": null,
+ "current_job": {
+  "job": "ppp-reconcile",
+  "label": "プラットフォーム同期",
+  "since": "2026-12-11T15:00:09+09:00",
+  "engine": "none"
+ },
  "last_run": {
   "job": "x-follow-dm",
   "label": "Xフォローお礼DM",
