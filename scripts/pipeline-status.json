@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:45:03+09:00",
+ "updated": "2026-12-11T19:45:11+09:00",
  "queue": {
   "published": 240,
   "rejected": 49,
@@ -12,21 +12,24 @@
  "pending_requests": 0,
  "last_result": "failed 2026w49-013: Generation quota/limit exceeded on all models",
  "consecutive_failures": 1,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "x-reply",
   "label": "X返信",
-  "since": "2026-12-11T19:45:03+09:00",
-  "engine": "gemini"
- },
- "last_run": {
-  "job": "x-follow-dm",
-  "label": "Xフォローお礼DM",
   "state": "finished",
-  "at": "2026-12-11T19:20:39+09:00",
+  "at": "2026-12-11T19:45:11+09:00",
   "engine": "gemini",
-  "detail": "[done] フォロバのみ: 3件 / 見送り: 0件"
+  "detail": "[i] 本日の自動返信上限(4件)に達しました。"
  },
  "recent_runs": [
+  {
+   "job": "x-reply",
+   "label": "X返信",
+   "state": "finished",
+   "at": "2026-12-11T19:45:11+09:00",
+   "engine": "gemini",
+   "detail": "[i] 本日の自動返信上限(4件)に達しました。"
+  },
   {
    "job": "x-follow-dm",
    "label": "Xフォローお礼DM",
@@ -98,14 +101,6 @@
    "at": "2026-12-11T17:32:43+09:00",
    "engine": "gemini",
    "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=failed: exit code 1 | stage3 opencode/deepseek-v4.1-flash-free=finished: `python scripts/topic_plan.py health` が **4**（3以上）だったため、連続失敗による自動停止と判断し、ネタ取得・記事生成・公開は一切行っていません。"
-  },
-  {
-   "job": "x-follow-dm",
-   "label": "Xフォローお礼DM",
-   "state": "finished",
-   "at": "2026-12-11T17:05:39+09:00",
-   "engine": "gemini",
-   "detail": "[done] フォロバのみ: 3件 / 見送り: 0件"
   }
  ],
  "engine_post": "gemini",
