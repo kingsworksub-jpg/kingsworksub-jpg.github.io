@@ -1,0 +1,16 @@
+{
+ "/images/great-gatsby/cover.jpg": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Celestial_eyes-The_Great_Gatsby_cover-Francis_Cugat-1925.tif/lossy-page1-960px-Celestial_eyes-The_Great_Gatsby_cover-Francis_Cugat-1925.tif.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Celestial_eyes-The_Great_Gatsby_cover-Francis_Cugat-1925.tif",
+  "license": "Public domain",
+  "author": "Francis Cugat",
+  "title": ""
+ },
+ "/images/great-gatsby/cover2.jpg": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/The_Great_Gatsby_Cover_1925_Retouched.jpg/960px-The_Great_Gatsby_Cover_1925_Retouched.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Great_Gatsby_Cover_1925_Retouched.jpg",
+  "license": "Public domain",
+  "author": "Francis Cugat",
+  "title": ""
+ }
+}
