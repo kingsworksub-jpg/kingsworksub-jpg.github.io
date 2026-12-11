@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:35:52+09:00",
+ "updated": "2026-12-11T12:00:31+09:00",
  "items": [
   {
    "category": "gear",
@@ -17954,9 +17954,18 @@
     "total": 87
    },
    "id": "2026w48-043",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-11T12:00:31+09:00",
+   "channel": "hatena",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "content_dir": "reviews",
+   "slot_time": "12:00",
+   "slot_label": "昼: テック/ソフト/制作環境"
   },
   {
    "category": "gear",
