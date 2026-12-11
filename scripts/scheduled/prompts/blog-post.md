@@ -70,10 +70,12 @@ Android アプリで削除されたネタはここで自動的に除外され、
    - 製品・機材・ソフト・飲料など実在確認が主: `--source-policy official`
    - 音楽・エッセイ・文化・歴史・学習・理論など: `--source-policy any`
    ```
-   python scripts/oc_research.py --theme "<theme>" --angle "<angle>" --category "<category>" \
+   python scripts/oc_research.py --theme="<theme>" --angle="<angle>" --category="<category>" \
      --sources "<url1>,<url2>" --source-policy <official|any> \
      --out /tmp/<slug>-research.json
    ```
+   `--angle` の値が `--` で始まる場合（例: `--autostash` を含む切り口）は、必ず `--angle="..."` のように `=` でつなぐ。
+   `--angle "..."` と空白で区切ると argparse がオプションと誤認して `expected one argument` で失敗する。
    出力は `facts`（出典URL付き）・`entities`（current / discontinued / unverified）・`numbers`・`unverified`・
    `sources_checked` のJSON。終了コードが0で、facts 4件以上・出典URLの到達確認・言語混入チェックを通ったものだけを使う。
    実行ログは `scripts/scheduled/logs/oc-research.log` に残る（失敗理由の確認に使う）。

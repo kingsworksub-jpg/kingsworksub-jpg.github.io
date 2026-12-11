@@ -151,7 +151,9 @@ X投稿・相互リンク・他媒体の「元記事」に使う正規の投稿�
 - 消耗品・関連アクセサリへのテキストリンクを1本。
 - 価格を書いた段落の直後に「※現在の実売価格やセール状況は下のリンクからご確認ください。」を1回だけ。
 - まとめの直前に、サイズ・設置・保証・維持費などの不安を1〜2文で先回りして払拭する。
-- [CTA_BLOCK: …] / [TEXT_LINK: …] / [SUB_LINK: …] などのプレースホルダーは残さない（実リンクに置き換える）。
+- [CTA_BLOCK: …] / [TEXT_LINK: …] / [SUB_LINK: …] などのプレースホルダーは**絶対に書かない**。
+  書いた時点で記事は不合格になる。CTA もテキストリンクも最初から実リンクで書く。
+  例: <a href="https://www.amazon.co.jp/dp/XXXXXXXXXX?tag=nakimoto1-22" target="_blank" rel="noopener sponsored nofollow">Amazonで価格とレビューを見る</a>
 
 ## meta.json の形式
 {
@@ -466,11 +468,75 @@ def resolve_for_args(args: argparse.Namespace) -> list[str]:
     return MODEL_CHAIN
 
 
+CVR_PLACEHOLDER_RE = re.compile(
+    r"\[(?P<kind>CTA_BLOCK|TEXT_LINK|SUB_LINK)\s*:\s*(?P<inner>[^\[\]\n]*?)\s*\]"
+)
+CVR_URL_RE = re.compile(r"https?://[^\s<>\]\)]+")
+
+
+def _tagged_amazon_url(url: str) -> str:
+    if "amazon.co.jp" not in url or "tag=" in url:
+        return url
+    return url + ("&" if "?" in url else "?") + "tag=nakimoto1-22"
+
+
+def _resolve_placeholder(kind: str, inner: str, brief: dict) -> str | None:
+    """Return a real anchor for one placeholder, or None to let validation reject it."""
+    url_match = CVR_URL_RE.search(inner)
+    label = (inner[:url_match.start()] if url_match else inner).strip()
+    label = re.sub(r"(?:→|->|=>|[|｜])\s*$", "", label).strip()
+    if url_match:
+        url = _tagged_amazon_url(url_match.group(0).rstrip(".,;"))
+    else:
+        picked = None
+        for product in brief.get("products") or []:
+            if not isinstance(product, dict) or not product.get("asin"):
+                continue
+            name = str(product.get("name") or "")
+            if name and (name in inner or inner in name):
+                picked = product
+                break
+        if not picked:
+            return None
+        url = f"https://www.amazon.co.jp/dp/{picked['asin']}?tag=nakimoto1-22"
+        label = label or str(picked.get("name") or "")
+    if not label:
+        label = "Amazonで見る" if kind == "CTA_BLOCK" else "詳細を見る"
+    label = label.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    return (f'<a href="{url}" target="_blank" rel="noopener sponsored nofollow">'
+            f"{label}</a>")
+
+
+def resolve_cvr_placeholders(article: str, brief: dict) -> tuple[str, int]:
+    """Convert leftover CVR placeholders into real links before validation.
+
+    The generation prompt forbids them, but a model occasionally copies the
+    template form.  Resolving the ones that carry a URL (or a brief product)
+    keeps a single slip from failing an otherwise valid article; unresolved
+    placeholders are left for validate() so the chain can retry.
+    """
+    resolved = 0
+
+    def repl(m: re.Match) -> str:
+        nonlocal resolved
+        anchor = _resolve_placeholder(m.group("kind"), m.group("inner"), brief)
+        if anchor is None:
+            return m.group(0)
+        resolved += 1
+        return anchor
+
+    return CVR_PLACEHOLDER_RE.sub(repl, article), resolved
+
+
 def _check_and_write(article: str, meta, brief: dict, args: argparse.Namespace,
                      stage: int, total: int, model: str, mode: str = "") -> list[str]:
     """Validate and, when clean, write the article/meta outputs. Returns errors."""
     if not isinstance(meta, dict):
         return ["meta が JSON オブジェクトではない"]
+    article, resolved = resolve_cvr_placeholders(article, brief)
+    if resolved:
+        print(f"oc_generate: resolved {resolved} CVR placeholder(s) before validation",
+              file=sys.stderr)
     errs = validate(article, meta, brief)
     if errs:
         return errs

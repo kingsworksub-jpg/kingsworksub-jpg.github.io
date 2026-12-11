@@ -8,10 +8,14 @@ gemini-3.5-flash-lite -> gemini-3.5-flash#high -> deepseek-v4.1-flash-free ->
 longcat-2.5-free.  --model pins a single model (e.g. for a narrow retry).
 
 Usage:
-    python scripts/oc_research.py --theme "<theme>" --angle "<angle>" \
+    python scripts/oc_research.py --theme="<theme>" --angle="<angle>" \
         --category gear --sources "https://...,https://..." \
         --out /tmp/<slug>-research.json
     python scripts/oc_research.py --brief /tmp/<slug>-brief.json --out ...
+
+    --angle の値が "--autostash ..." のように "-" で始まる場合は、
+    `--angle="..."` と = でつなぐ（main() 側でも自動補正する）。
+
 
 Exit code is 0 only when the returned JSON passes the checks below:
   - facts >= --min-facts (default 4) and sources_checked >= --min-sources (5)
@@ -342,6 +346,35 @@ def research(args: argparse.Namespace) -> dict:
         + f"\n  last_text={snippet!r}")
 
 
+# argparse treats a value that starts with "-" as another option, but angles such
+# as "--autostash の挙動" are legitimate here.  Rewrite "--angle <value>" to
+# "--angle=<value>" before parsing so a Git/CLI topic does not fail immediately.
+_VALUE_OPTIONS = {
+    "--model", "--brief", "--theme", "--angle", "--category", "--sources",
+    "--subjects", "--min-sources", "--min-facts", "--source-policy",
+    "--retries", "--timeout", "--out", "--log",
+}
+_FLAG_OPTIONS = {"-h", "--help", "--check-urls", "--no-check-urls", "--no-log"}
+
+
+def normalize_dash_values(argv: list[str]) -> list[str]:
+    """Join an option with a following value that begins with '-'."""
+    out: list[str] = []
+    i = 0
+    while i < len(argv):
+        token = argv[i]
+        if token in _VALUE_OPTIONS and i + 1 < len(argv):
+            value = argv[i + 1]
+            if (value.startswith("-") and value not in _VALUE_OPTIONS
+                    and value not in _FLAG_OPTIONS):
+                out.append(f"{token}={value}")
+                i += 2
+                continue
+        out.append(token)
+        i += 1
+    return out
+
+
 def main(argv: list[str]) -> int:
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
@@ -368,7 +401,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--out", help="write JSON here instead of stdout")
     ap.add_argument("--log", default=DEFAULT_LOG, help="append run log here (default: scripts/scheduled/logs/oc-research.log)")
     ap.add_argument("--no-log", dest="log", action="store_const", const="", default=DEFAULT_LOG)
-    args = ap.parse_args(argv)
+    args = ap.parse_args(normalize_dash_values(argv))
 
     if args.brief:
         brief = json.loads(read_text(args.brief))
