@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:30:33+09:00",
+ "updated": "2026-12-12T12:00:43+09:00",
  "items": [
   {
    "category": "gear",
@@ -17281,9 +17281,9 @@
     "total": 85
    },
    "id": "2026w48-031",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-11-27",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-12T07:30:33+09:00",
    "channel": "note",
    "platforms": [
@@ -17292,7 +17292,8 @@
    "canonical_platform": "note",
    "content_dir": "culture",
    "slot_time": "07:30",
-   "slot_label": "朝: 検証メモ/個人備忘録"
+   "slot_label": "朝: 検証メモ/個人備忘録",
+   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (failed); cleaned up"
   },
   {
    "category": "book",
