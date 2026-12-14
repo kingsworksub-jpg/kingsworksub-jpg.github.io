@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T11:14:18+09:00",
+  "generated_at": "2026-12-14T18:19:55+09:00",
   "source": "countapi (cumulative post views)",
   "articles": {
     "2026-jazz-new-albums-jon-batiste-chihiro-yamanaka": {
       "slug": "2026-jazz-new-albums-jon-batiste-chihiro-yamanaka",
       "title": "Jon Batiste『Black Mozart』と山中千尋25周年、2026年のジャズ新作を聴く",
       "date": "2026-09-29T14:00:00+09:00",
-      "views": 24,
+      "views": 25,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -24,16 +24,25 @@
       "slug": "2026w45-034",
       "title": "箱と説明書を残すか迷う年末に、モノの来歴を見つめ直す",
       "date": "2026-11-20T23:04:47+09:00",
-      "views": 2,
+      "views": 3,
       "asins": 0,
       "search_links": 5,
       "amazon_links": 5
+    },
+    "2026w48-041": {
+      "slug": "2026w48-041",
+      "title": "家庭の冷凍庫で澄んだ氷をつくる、一方向凍結のしくみと手順",
+      "date": "2026-12-10T17:50:00+09:00",
+      "views": 0,
+      "asins": 0,
+      "search_links": 6,
+      "amazon_links": 6
     },
     "ableton-live-12-session-view-2026": {
       "slug": "ableton-live-12-session-view-2026",
       "title": "Ableton Live 12のセッションビューが変える作曲の順番",
       "date": "2026-10-05T09:10:00+09:00",
-      "views": 23,
+      "views": 24,
       "asins": 5,
       "search_links": 0,
       "amazon_links": 5
@@ -42,7 +51,7 @@
       "slug": "ableton-live-13-ara2-vocaloid",
       "title": "Ableton Live 13のARA 2対応がもたらすVOCALOID・Synthesizer V制作の転換点",
       "date": "2026-11-22T12:05:00+09:00",
-      "views": 2,
+      "views": 3,
       "asins": 0,
       "search_links": 8,
       "amazon_links": 8
@@ -51,7 +60,7 @@
       "slug": "ace-studio-ai-vocal-synthesis-2026",
       "title": "ACE Studioの140を超える声に、打ち込んだメロディと歌詞を渡して歌わせる",
       "date": "2026-10-18T20:00:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 0,
       "search_links": 1,
       "amazon_links": 1
@@ -60,7 +69,7 @@
       "slug": "adult-piano-learning-2026",
       "title": "大人から鍵盤を始める、指より先に決めることがある",
       "date": "2026-10-09T17:30:00+09:00",
-      "views": 35,
+      "views": 36,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -69,7 +78,7 @@
       "slug": "ai-riemann-hypothesis-verification-2026",
       "title": "Claudeによる数学の難問言及報道をどう読み解くか：一次情報の検証手順と技術的視点",
       "date": "2026-11-26T07:32:24+09:00",
-      "views": 2,
+      "views": 4,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -78,7 +87,7 @@
       "slug": "akai-mpk-mini-mk4-deep-dive-2026",
       "title": "Akai MPK Mini MK4の25鍵でできること、上位機に任せること",
       "date": "2026-10-12T17:30:00+09:00",
-      "views": 11,
+      "views": 12,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -87,7 +96,7 @@
       "slug": "akira-neotokyo-cel-1988",
       "title": "セル画16万枚と327色の夜――『AKIRA』ネオ東京の手描き画面を支えた制作構造",
       "date": "2026-11-20T21:56:03+09:00",
-      "views": 0,
+      "views": 1,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -105,7 +114,7 @@
       "slug": "amontillado-sherry-cocktails",
       "title": "アモンティリャード・シェリーが変えるカクテルの骨格：塩気とナッツ香を活かす設計術",
       "date": "2026-11-26T20:02:28+09:00",
-      "views": 1,
+      "views": 2,
       "asins": 2,
       "search_links": 2,
       "amazon_links": 4
@@ -132,7 +141,7 @@
       "slug": "anker-window-security-camera-guide-2026",
       "title": "Ankerの窓貼り防犯カメラEufy Window Camera E10の技術検証：ガラス越しの赤外線反射と夜間撮影の仕組み",
       "date": "2026-11-27T23:02:23+09:00",
-      "views": 3,
+      "views": 4,
       "asins": 0,
       "search_links": 8,
       "amazon_links": 8
@@ -141,7 +150,7 @@
       "slug": "ardbeg-trudernish-15yo",
       "title": "アードベッグ史上初の常設15年、トゥルーダーニッシュがアイラの定義を塗り替える",
       "date": "2026-11-24T07:32:52+09:00",
-      "views": 3,
+      "views": 4,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -150,7 +159,7 @@
       "slug": "arita-enka-sake-set-deep-dive-2026",
       "title": "有田焼 炎華の酒器セット、黒い炎をまとう徳利とぐい呑み",
       "date": "2026-09-21",
-      "views": 27,
+      "views": 28,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -159,7 +168,7 @@
       "slug": "arita-ware-guinomi-guide",
       "title": "冷酒が冴える理由をデータで読む有田焼ぐい呑みの選び方",
       "date": "2026-11-25T07:54:42+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 1,
       "search_links": 1,
       "amazon_links": 2
@@ -168,7 +177,7 @@
       "slug": "at-lp120xusb-deep-dive-2026",
       "title": "Audio-Technica AT-LP120XUSBは録音までこなす一台三役のターンテーブル",
       "date": "2026-09-17",
-      "views": 23,
+      "views": 24,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -177,7 +186,7 @@
       "slug": "audacity-4-guide-2026",
       "title": "Audacity 4、25年ぶりの全面刷新。Qtエンジンが開く編集の新しい流れ",
       "date": "2026-10-03T10:00:00+09:00",
-      "views": 10,
+      "views": 11,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -195,7 +204,7 @@
       "slug": "autotune-advanced-dva-pitch-correction",
       "title": "AutoTune AdvancedのDVAエンジンは、ビブラートを残したまま0.84msで補正する",
       "date": "2026-11-23T12:03:43+09:00",
-      "views": 3,
+      "views": 4,
       "asins": 0,
       "search_links": 7,
       "amazon_links": 7
@@ -204,7 +213,7 @@
       "slug": "awk-svg-radar-chart-notes",
       "title": "awkだけでSVGのレーダーチャートを描く、72度ずつ回す座標計算と壊れる入力の記録",
       "date": "2026-10-19T07:30:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -213,7 +222,7 @@
       "slug": "background-music-focus-listening-2026",
       "title": "作業中のBGMで、耳は何を聞き流しているのか。歌詞が邪魔をする理由とサティの家具の音楽",
       "date": "2026-11-06T21:30:00+09:00",
-      "views": 6,
+      "views": 8,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -222,7 +231,7 @@
       "slug": "ballantines-finest-deep-dive-2026",
       "title": "バランタイン ファイネスはなぜ世界2位のスコッチになれたのか",
       "date": "2026-09-17",
-      "views": 19,
+      "views": 20,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -249,10 +258,28 @@
       "slug": "bebop-52nd-street-nights",
       "title": "Charlie ParkerとDizzy Gillespie、ビバップが生まれた1940年代ニューヨークの5年間",
       "date": "2026-09-28T11:00:00+09:00",
-      "views": 23,
+      "views": 25,
       "asins": 4,
       "search_links": 0,
       "amazon_links": 4
+    },
+    "bernard-herrmann-taxi-driver-soundtrack-50th": {
+      "slug": "bernard-herrmann-taxi-driver-soundtrack-50th",
+      "title": "サックスの吐息と不協和音が刻む孤独、50年後に聴き直す『タクシードライバー』最後のスコア",
+      "date": "2026-12-08T23:05:30+09:00",
+      "views": 0,
+      "asins": 0,
+      "search_links": 6,
+      "amazon_links": 6
+    },
+    "bitwig-studio-6-2-event-modulators-ara2": {
+      "slug": "bitwig-studio-6-2-event-modulators-ara2",
+      "title": "Bitwig Studio 6.2が拓く次世代の音響制作：Event ModulatorsとARA 2が変革する実制作フロー",
+      "date": "2026-12-09T12:01:05+09:00",
+      "views": 0,
+      "asins": 0,
+      "search_links": 7,
+      "amazon_links": 7
     },
     "bizen-guinomi-yakishime-2026": {
       "slug": "bizen-guinomi-yakishime-2026",
@@ -276,7 +303,7 @@
       "slug": "black-nikka-clear-deep-dive-2026",
       "title": "ブラックニッカ クリアの軽さはどこから来るのか",
       "date": "2026-09-17",
-      "views": 14,
+      "views": 15,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -321,7 +348,7 @@
       "slug": "bourbon-5choice-2026",
       "title": "バーボン5本、甘さを決めるのはライ麦の比率と樽の焼き方",
       "date": "2026-10-05T18:40:00+09:00",
-      "views": 23,
+      "views": 24,
       "asins": 6,
       "search_links": 0,
       "amazon_links": 6
@@ -330,7 +357,7 @@
       "slug": "budget-whisky-10choice-2026",
       "title": "千円台の安ウイスキー10本、ハイボールにも水割りにも合う相棒探し",
       "date": "2026-09-17",
-      "views": 57,
+      "views": 58,
       "asins": 10,
       "search_links": 0,
       "amazon_links": 10
@@ -357,7 +384,7 @@
       "slug": "cafe-jazz-lounge-piano-2026",
       "title": "2026年のカフェジャズとラウンジピアノ、Moonlight Jazz Blueが紡ぐ静けさ",
       "date": "2026-09-30",
-      "views": 11,
+      "views": 12,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -375,7 +402,7 @@
       "slug": "canada-dry-ginger-ale-deep-dive-2026",
       "title": "禁酒法時代を生き延びた甘口、カナダドライ ジンジャーエール",
       "date": "2026-09-18",
-      "views": 16,
+      "views": 20,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -384,7 +411,7 @@
       "slug": "canada-dry-tansan-strong-deep-dive-2026",
       "title": "カナダドライ ザ・タンサン ストロングは泡だけで勝負する",
       "date": "2026-09-21",
-      "views": 7,
+      "views": 10,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -393,7 +420,7 @@
       "slug": "canadian-whisky-rye-4choice-2026",
       "title": "カナディアンウイスキー4本、ライ麦が少なくても「ライ」と呼ばれる造りを飲み分ける",
       "date": "2026-10-16T21:30:00+09:00",
-      "views": 10,
+      "views": 11,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -402,7 +429,7 @@
       "slug": "canned-coffee-5choice-2026",
       "title": "缶コーヒー5本を甘さ順に並べる。無糖と微糖を分けるのは100mlあたり糖類2.5gの線",
       "date": "2026-10-19T17:30:00+09:00",
-      "views": 57,
+      "views": 60,
       "asins": 5,
       "search_links": 0,
       "amazon_links": 5
@@ -411,7 +438,7 @@
       "slug": "cassette-tape-revival-2026",
       "title": "カセットテープはなぜ、すり減る媒体のまま店に戻ってきたのか",
       "date": "2026-10-11T23:00:00+09:00",
-      "views": 10,
+      "views": 14,
       "asins": 1,
       "search_links": 2,
       "amazon_links": 3
@@ -420,7 +447,7 @@
       "slug": "charlie-brown-christmas-guaraldi-trio-2026",
       "title": "『A Charlie Brown Christmas』が毎年12月に戻る理由、ガラルディのピアノトリオと子どもの合唱",
       "date": "2026-10-25T21:30:00+09:00",
-      "views": 3,
+      "views": 4,
       "asins": 0,
       "search_links": 3,
       "amazon_links": 3
@@ -429,7 +456,7 @@
       "slug": "chord-progression-learning-order-2026",
       "title": "コード進行は4つから覚える、度数と機能で耳を分ける学習の順番",
       "date": "2026-11-16T17:36:33+09:00",
-      "views": 4,
+      "views": 5,
       "asins": 4,
       "search_links": 0,
       "amazon_links": 4
@@ -438,16 +465,25 @@
       "slug": "christmas-carol-1843",
       "title": "1843年の熱狂を辿る：ディケンズ『クリスマス・キャロル』がいかにして現代の聖夜を定義したか",
       "date": "2026-11-21T21:36:00+09:00",
-      "views": 2,
+      "views": 3,
       "asins": 0,
       "search_links": 8,
       "amazon_links": 8
+    },
+    "christmas-eve-supermoon-2026": {
+      "slug": "christmas-eve-supermoon-2026",
+      "title": "冬至の三日後、クリスマスイブの月はなぜ近く見えるのか",
+      "date": "2026-12-10T23:04:00+09:00",
+      "views": 0,
+      "asins": 0,
+      "search_links": 0,
+      "amazon_links": 0
     },
     "chrome-gemini-nano-4gb-2026": {
       "slug": "chrome-gemini-nano-4gb-2026",
       "title": "Chromeが自動ダウンロードする4GBのGemini Nanoとは何か、オンデバイスAIの仕組みと停止方法",
       "date": "2026-10-11T11:00:00+09:00",
-      "views": 10,
+      "views": 12,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -456,7 +492,7 @@
       "slug": "chrome-mv3-ublock-origin-lite-2026",
       "title": "uBlock Origin Liteで広告はどこまで消えるか、Manifest V3のChromeに残った機能と手放した機能",
       "date": "2026-11-05T11:50:00+09:00",
-      "views": 29,
+      "views": 31,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -474,7 +510,7 @@
       "slug": "classic-suspender-styling-2026",
       "title": "5つのアイテムで組むクラシックスタイル：ライトブルーのシャツとブラウンのサスペンダー",
       "date": "2026-10-01T14:30:00+09:00",
-      "views": 10,
+      "views": 11,
       "asins": 0,
       "search_links": 5,
       "amazon_links": 5
@@ -483,7 +519,7 @@
       "slug": "clear-ice-directional-freezing-2026",
       "title": "透明な氷は水ではなく凍る向きで決まる。保冷ボックスで上から凍らせる方向性凍結の手順",
       "date": "2026-10-25T23:00:00+09:00",
-      "views": 5,
+      "views": 6,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -492,7 +528,7 @@
       "slug": "coca-cola-zero-deep-dive-2026",
       "title": "コカ・コーラ ゼロ、罪悪感を引き算したもうひとつの黒い炭酸",
       "date": "2026-09-19",
-      "views": 24,
+      "views": 25,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -519,7 +555,7 @@
       "slug": "compass-box-10-year-age-statement-2026",
       "title": "Compass Boxの「10年物」はなぜ全部10年か、スコッチの年数は最も若い原酒で決まる",
       "date": "2026-11-05T23:00:00+09:00",
-      "views": 3,
+      "views": 4,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -528,7 +564,7 @@
       "slug": "condenser-mic-5choice-2026",
       "title": "コンデンサーマイク5本比較 — 指向性と電源から選ぶ、宅録の最初の一本",
       "date": "2026-10-03T14:00:00+09:00",
-      "views": 39,
+      "views": 40,
       "asins": 5,
       "search_links": 0,
       "amazon_links": 5
@@ -537,7 +573,7 @@
       "slug": "cool-jazz-birth-of-the-cool",
       "title": "Miles Davis『Birth of the Cool』からChet Bakerの西海岸へ、クール・ジャズの時代",
       "date": "2026-09-27T10:30:00+09:00",
-      "views": 25,
+      "views": 26,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -573,7 +609,7 @@
       "slug": "crystal-spark-grape-deep-dive-2026",
       "title": "香りだけで満足できるか？CRYSTAL SPARK グレープソーダの無糖設計",
       "date": "2026-09-18",
-      "views": 23,
+      "views": 26,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -582,7 +618,7 @@
       "slug": "crystal-spark-ramune-deep-dive-2026",
       "title": "CRYSTAL SPARK ラムネで、果汁ゼロの瓶の記憶をたどる",
       "date": "2026-09-19",
-      "views": 11,
+      "views": 12,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -618,7 +654,7 @@
       "slug": "cutty-sark-deep-dive-2026",
       "title": "帆船の名を持つスコッチ、カティサークの軽やかさ",
       "date": "2026-09-17",
-      "views": 15,
+      "views": 16,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -636,7 +672,7 @@
       "slug": "daw-5choice-2026",
       "title": "DAW 5本を比べる、机の上のオーケストラを誰に任せるか",
       "date": "2026-09-14",
-      "views": 36,
+      "views": 38,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -645,7 +681,7 @@
       "slug": "daw-keyboard-shortcuts-workflow-order",
       "title": "DAWのショートカットは最初の20〜30個で足りる、作業の流れで覚える順番",
       "date": "2026-11-19T17:35:00+09:00",
-      "views": 4,
+      "views": 7,
       "asins": 1,
       "search_links": 1,
       "amazon_links": 2
@@ -654,7 +690,7 @@
       "slug": "ddr5-ram-daw-memory-guide-2026",
       "title": "AIがリーマン予想を解明した？最新報道の真偽を技術的側面から見極める",
       "date": "2026-11-26T07:32:24+09:00",
-      "views": 2,
+      "views": 4,
       "asins": 0,
       "search_links": 3,
       "amazon_links": 3
@@ -681,7 +717,7 @@
       "slug": "desk-cable-tray-power-signal-2026",
       "title": "デスク裏の配線整理はケーブルトレーから。電源と信号の通り道を分けて、雑音と埃を減らす",
       "date": "2026-11-06T20:05:00+09:00",
-      "views": 12,
+      "views": 15,
       "asins": 0,
       "search_links": 3,
       "amazon_links": 3
@@ -708,7 +744,7 @@
       "slug": "digital-performer-12-chunks-2026",
       "title": "Digital Performer 12のチャンクは、映画1本分のキューを1つのファイルに収める",
       "date": "2026-11-06T07:35:00+09:00",
-      "views": 23,
+      "views": 24,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -717,7 +753,7 @@
       "slug": "dither-16bit-noise-shaping-test",
       "title": "16bit化のディザを3通りで検証、ノイズシェーピングは総量で12dB増えて耳では9dB減る",
       "date": "2026-10-16T23:00:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -726,7 +762,7 @@
       "slug": "docker-compose-volumes-restart-guide",
       "title": "Docker Composeのvolumesとrestart、env_fileでローカル個人サービスの再現性を高める設定整理",
       "date": "2026-11-28T07:33:07+09:00",
-      "views": 2,
+      "views": 3,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -735,7 +771,7 @@
       "slug": "dodecamin-deep-dive-2026",
       "title": "ドデカミンはなぜ元気が出るのか、現場生まれの栄養炭酸",
       "date": "2026-09-19",
-      "views": 14,
+      "views": 16,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -762,7 +798,7 @@
       "slug": "dr-pepper-23-flavors-deep-dive-2026",
       "title": "ドクターペッパーの23種類のフレーバー、薬局生まれの味がコーラと呼ばれない理由",
       "date": "2026-10-17T17:32:00+09:00",
-      "views": 5,
+      "views": null,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -771,7 +807,7 @@
       "slug": "dtm-backup-3-2-1-ssd-hdd-cloud-2026",
       "title": "3-2-1バックアップをDTMに当てはめる。録った音はクラウドへ、サンプルは手元のHDDへ",
       "date": "2026-10-26T12:00:00+09:00",
-      "views": 4,
+      "views": null,
       "asins": 0,
       "search_links": 3,
       "amazon_links": 3
@@ -798,7 +834,7 @@
       "slug": "dynamic-mic-5choice-2026",
       "title": "ダイナミックマイク5本比較、話し声も歌も1本で録るなら必要なゲインから選ぶ",
       "date": "2026-11-07T17:00:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 5,
       "search_links": 0,
       "amazon_links": 5
@@ -816,7 +852,7 @@
       "slug": "ecm-records-silence-recording-2026",
       "title": "ECMレーベルが録った「沈黙の次に美しい音」、オスロのスタジオと残響の美学",
       "date": "2026-11-07T14:30:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -825,7 +861,7 @@
       "slug": "edo-kiriko-guinomi-cut-patterns-2026",
       "title": "魚子・矢来・菊繋ぎ、江戸切子のぐい呑みはカットの名前で光り方が変わる",
       "date": "2026-11-06T09:30:00+09:00",
-      "views": 16,
+      "views": 17,
       "asins": 4,
       "search_links": 0,
       "amazon_links": 4
@@ -852,7 +888,7 @@
       "slug": "energy-drink-caffeine-5choice-2026",
       "title": "エナジードリンクのカフェイン量を5本で比べる。1日400mgの上限はモンスター3本目で越える",
       "date": "2026-10-23T17:30:00+09:00",
-      "views": 4,
+      "views": 5,
       "asins": 6,
       "search_links": 0,
       "amazon_links": 6
@@ -861,7 +897,7 @@
       "slug": "evans-lafaro-village-vanguard-1961-2026",
       "title": "ビル・エヴァンス・トリオの1961年6月25日、ベースが伴奏をやめて会話に加わった日",
       "date": "2026-11-05T14:30:00+09:00",
-      "views": 9,
+      "views": 10,
       "asins": 1,
       "search_links": 1,
       "amazon_links": 2
@@ -870,7 +906,7 @@
       "slug": "fender-studio-pro-8-studio-one-2026",
       "title": "Studio OneがFender Studio Pro 8になって9か月、残った操作と加わったFenderのアンプ",
       "date": "2026-10-14T12:00:00+09:00",
-      "views": 8,
+      "views": 10,
       "asins": 0,
       "search_links": 3,
       "amazon_links": 3
@@ -879,7 +915,7 @@
       "slug": "fl-studio-pattern-piano-roll",
       "title": "FL Studioに移って最初に戸惑うのは、トラックではなくパターンという単位",
       "date": "2026-10-09T17:30:00+09:00",
-      "views": 8,
+      "views": 9,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -897,7 +933,7 @@
       "slug": "four-roses-yellow-deep-dive-2026",
       "title": "10種の原酒で組み上げる、フォアローゼズ イエローの手間",
       "date": "2026-09-17",
-      "views": 20,
+      "views": 21,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -915,7 +951,7 @@
       "slug": "free-plugin-mix-eq-comp-reverb-2026",
       "title": "無料プラグイン3本でミックスはどこまで作れるか、EQ・コンプ・リバーブを1本ずつ選ぶ",
       "date": "2026-10-20T12:00:00+09:00",
-      "views": 15,
+      "views": 16,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -974,6 +1010,15 @@
       "search_links": 2,
       "amazon_links": 4
     },
+    "git-rebase-autostash-workflow": {
+      "slug": "git-rebase-autostash-workflow",
+      "title": "作業中の変更を崩さず取り込むgit rebase --autostashの挙動と手順",
+      "date": "2026-12-08T07:34:12+09:00",
+      "views": 0,
+      "asins": 0,
+      "search_links": 0,
+      "amazon_links": 0
+    },
     "git-reset-revert-restore-guide": {
       "slug": "git-reset-revert-restore-guide",
       "title": "Gitの取り消しは層で選ぶ、reset・revert・restoreの場面別ガイド",
@@ -987,7 +1032,7 @@
       "slug": "git-worktree-multiple-branches-notes",
       "title": "git worktreeで作業フォルダをブランチの数だけ持つ、stashと切り替えをやめるための備忘録",
       "date": "2026-10-18T23:00:00+09:00",
-      "views": 9,
+      "views": 10,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -996,7 +1041,7 @@
       "slug": "github-actions-schedule-push-guide-2026",
       "title": "GitHub Actionsの最初の1本は、pushで動かすか時刻で動かすかを決めるところから",
       "date": "2026-10-24T07:30:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -1005,7 +1050,7 @@
       "slug": "glen-check-houndstooth-pattern-mixing-2026",
       "title": "グレンチェックと千鳥格子を重ねてよいのはどんなときか、柄の大きさと色数で見分ける",
       "date": "2026-10-17T20:00:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 5,
       "search_links": 0,
       "amazon_links": 5
@@ -1014,7 +1059,7 @@
       "slug": "google-flow-music-plugins-2026",
       "title": "Google Flow MusicのVST3/AU書き出し、言葉で作れるのはシンセとエフェクトまで",
       "date": "2026-10-14T20:00:00+09:00",
-      "views": 4,
+      "views": 6,
       "asins": 0,
       "search_links": 3,
       "amazon_links": 3
@@ -1028,11 +1073,20 @@
       "search_links": 0,
       "amazon_links": 0
     },
+    "great-gatsby-1925-jazz-age": {
+      "slug": "great-gatsby-1925-jazz-age",
+      "title": "狂騒の光が落とす影──1925年に生まれた『グレート・ギャツビー』を時代から読む",
+      "date": "2026-12-12T07:32:26+09:00",
+      "views": 0,
+      "asins": 0,
+      "search_links": 9,
+      "amazon_links": 9
+    },
     "green-cola-deep-dive-2026": {
       "slug": "green-cola-deep-dive-2026",
       "title": "グリーンコーラ（green cola）とは — 成分・価格・味を他ゼロコーラと比較",
       "date": "2026-09-20",
-      "views": 19,
+      "views": 21,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1059,7 +1113,7 @@
       "slug": "guitar-recording-amp-simulator-setup",
       "title": "アンプシミュレーターの接続とゲイン設定、リアンプまで自宅ギター録音の手順",
       "date": "2026-11-21T12:02:56+09:00",
-      "views": 2,
+      "views": 3,
       "asins": 2,
       "search_links": 2,
       "amazon_links": 4
@@ -1077,7 +1131,7 @@
       "slug": "halloween-1978-carpenter-5-4-theme-2026",
       "title": "5拍子のピアノが30万ドルの映画を救った。ジョン・カーペンター『ハロウィン』(1978)のテーマ曲",
       "date": "2026-10-26T21:30:00+09:00",
-      "views": 5,
+      "views": 7,
       "asins": 0,
       "search_links": 4,
       "amazon_links": 4
@@ -1086,7 +1140,7 @@
       "slug": "halloween-songs-monster-mash-thriller-2026",
       "title": "ハロウィンの定番曲、1962年の「Monster Mash」から「Thriller」までの21年",
       "date": "2026-10-13T23:00:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 2,
       "search_links": 2,
       "amazon_links": 4
@@ -1095,7 +1149,7 @@
       "slug": "hammond-b3-jazz-organ-2026",
       "title": "ハモンドB-3の左手はベースを弾く。ジミー・スミスが変えたジャズオルガン",
       "date": "2026-10-13T21:30:00+09:00",
-      "views": 22,
+      "views": 23,
       "asins": 2,
       "search_links": 2,
       "amazon_links": 4
@@ -1113,7 +1167,7 @@
       "slug": "headphone-hydrolysis-parts",
       "title": "加水分解でベタつくヘッドホンを、純正パーツ2点で現役に戻す",
       "date": "2026-10-05T07:10:00+09:00",
-      "views": 9,
+      "views": 10,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -1122,7 +1176,7 @@
       "slug": "headphone-speaker-switching-fatigue",
       "title": "ヘッドホンとスピーカーを時間帯で切り替えて耳の負担を分散する音響環境の設計",
       "date": "2026-11-24T12:02:39+09:00",
-      "views": 3,
+      "views": 4,
       "asins": 2,
       "search_links": 2,
       "amazon_links": 4
@@ -1158,7 +1212,7 @@
       "slug": "highball-bubbles-soda-ice-2026",
       "title": "ハイボールの泡は注ぐ前に決まっている。炭酸水の強さ、液温、氷の表面で変わる口当たり",
       "date": "2026-11-05T17:00:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1176,7 +1230,7 @@
       "slug": "home-mocktail-soda-syrup-2026",
       "title": "家で作るモクテルは、ライム果汁とシロップを同じ量にするところから始まる",
       "date": "2026-10-18T17:30:00+09:00",
-      "views": 10,
+      "views": 11,
       "asins": 4,
       "search_links": 0,
       "amazon_links": 4
@@ -1185,7 +1239,7 @@
       "slug": "home-router-security-guide-2026",
       "title": "家庭用ルーターのセキュリティを見直す3つの必須設定と古い機器の判断基準",
       "date": "2026-11-26T12:04:50+09:00",
-      "views": 8,
+      "views": 10,
       "asins": 1,
       "search_links": 1,
       "amazon_links": 2
@@ -1194,7 +1248,7 @@
       "slug": "home-studio-100k-budget-2026",
       "title": "6畳10万円の宅録、買う順番を決めるとマイクは3番目になる",
       "date": "2026-10-03T21:28:19+09:00",
-      "views": 9,
+      "views": 10,
       "asins": 6,
       "search_links": 0,
       "amazon_links": 6
@@ -1203,7 +1257,7 @@
       "slug": "hot-buttered-rum-batter-guide-2026",
       "title": "ホット・バタード・ラムの作り方、バター115gと黒砂糖100gで練る8杯分のバッター",
       "date": "2026-11-14T17:05:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 0,
       "search_links": 1,
       "amazon_links": 1
@@ -1230,7 +1284,7 @@
       "slug": "hot-wine-spice-temperature-guide-2026",
       "title": "ホットワインの鍋は何℃で火から下ろすか。70℃の理由とシナモン・クローブ・オレンジの配合",
       "date": "2026-10-26T17:00:00+09:00",
-      "views": 8,
+      "views": 9,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1239,7 +1293,7 @@
       "slug": "hugo-build-time-measure-2026",
       "title": "Hugoのビルド時間を測ったら、95秒のうちページの描画は1.3秒だった",
       "date": "2026-11-15T07:30:00+09:00",
-      "views": 8,
+      "views": 9,
       "asins": 0,
       "search_links": 2,
       "amazon_links": 2
@@ -1248,7 +1302,7 @@
       "slug": "hugo-timezone-buildfuture-notes",
       "title": "Hugoで当日の記事が朝9時まで出ない。日付をUTCで読むtimeZoneの既定とbuildFuture",
       "date": "2026-10-16T07:30:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -1257,7 +1311,7 @@
       "slug": "icy-spark-canada-dry-lemon-deep-dive-2026",
       "title": "「史上最強」の泡は本当か？アイシー・スパーク from カナダドライ レモン",
       "date": "2026-09-21",
-      "views": 4,
+      "views": 6,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1275,7 +1329,7 @@
       "slug": "indirect-lighting-room-2026",
       "title": "間接照明で部屋を広く見せる、天井を照らすか壁を照らすか",
       "date": "2026-10-28T21:30:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 0,
       "search_links": 4,
       "amazon_links": 4
@@ -1293,7 +1347,7 @@
       "slug": "ireal-pro-jazz-practice",
       "title": "iReal Proでジャズスタンダードを耳に刻む練習設計とコード進行活用法",
       "date": "2026-11-22T17:44:00+09:00",
-      "views": 1,
+      "views": 2,
       "asins": 0,
       "search_links": 5,
       "amazon_links": 5
@@ -1311,7 +1365,7 @@
       "slug": "islay-malt-5choice-2026",
       "title": "アイラの南北で変わる煙の色、5つのピート体験",
       "date": "2026-10-03T13:00:00+09:00",
-      "views": 17,
+      "views": 18,
       "asins": 6,
       "search_links": 0,
       "amazon_links": 6
@@ -1320,7 +1374,7 @@
       "slug": "itoen-mineral-strong-deep-dive-2026",
       "title": "伊藤園 ミネラルストロングと、シリカという小さなこだわり",
       "date": "2026-09-18",
-      "views": 9,
+      "views": 11,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1329,7 +1383,7 @@
       "slug": "its-a-wonderful-life-copyright-history",
       "title": "著作権の更新漏れが国民的映画を生んだ『素晴らしき哉、人生！』と1974年の転機",
       "date": "2026-11-23T07:33:08+09:00",
-      "views": 1,
+      "views": 2,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -1338,7 +1392,7 @@
       "slug": "izotope-ozone-12-master-assistant-2026",
       "title": "Ozone 12のマスタリングアシスタントは提案まで。受け入れる前に聴く低域・音量・ステレオ幅の3か所",
       "date": "2026-11-05T20:05:00+09:00",
-      "views": 11,
+      "views": 12,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -1347,7 +1401,7 @@
       "slug": "japanese-jazz-sadao-watanabe-lineage-2026",
       "title": "日本のジャズは輸入盤のコピーからどう抜け出したか、秋吉敏子・渡辺貞夫から上原ひろみまで",
       "date": "2026-11-07T21:30:00+09:00",
-      "views": 1,
+      "views": 3,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -1356,7 +1410,7 @@
       "slug": "japanese-whisky-distilleries-lineup-2026",
       "title": "ジャパニーズウイスキーの蒸溜所を7つ巡る、山崎の霧から余市の石炭の火まで",
       "date": "2026-10-24T23:00:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 7,
       "search_links": 0,
       "amazon_links": 7
@@ -1365,7 +1419,7 @@
       "slug": "jarre-oxygene-50th-2026",
       "title": "『Oxygène』50周年盤が11月に出る。ジャールが自宅で重ねたシンセの音を、宅録の原点として聴き直す",
       "date": "2026-10-17T07:30:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 1,
       "search_links": 1,
       "amazon_links": 2
@@ -1374,7 +1428,7 @@
       "slug": "jazz-festivals-2026",
       "title": "2026年のジャズフェスティバル — Newport、Montreux、New Orleansの日程と見どころ",
       "date": "2026-09-30",
-      "views": 17,
+      "views": 18,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -1392,7 +1446,7 @@
       "slug": "jazz-instruments-guide",
       "title": "リズム隊とホーンから知る、ジャズの楽器入門",
       "date": "2026-09-24T22:00:00+09:00",
-      "views": 24,
+      "views": 26,
       "asins": 4,
       "search_links": 0,
       "amazon_links": 4
@@ -1401,7 +1455,7 @@
       "slug": "jazz-kissa-culture-2026",
       "title": "大きな音を他者と聴く――日本のジャズ喫茶が育てた「場」と流儀",
       "date": "2026-11-19T21:35:00+09:00",
-      "views": 2,
+      "views": 4,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -1410,7 +1464,7 @@
       "slug": "jazz-kissa-speaker-night-2026",
       "title": "ジャズ喫茶で黙って聴いた大きな音、スピーカーの前の1時間が残していったもの",
       "date": "2026-11-06T14:30:00+09:00",
-      "views": 5,
+      "views": 7,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -1419,7 +1473,7 @@
       "slug": "jazz-listening-guide-2026",
       "title": "ジャズの名盤リストはなぜ続かないのか、聴く順番と入門書の組み立て方",
       "date": "2026-10-03T19:10:00+09:00",
-      "views": 24,
+      "views": 26,
       "asins": 4,
       "search_links": 0,
       "amazon_links": 4
@@ -1455,7 +1509,7 @@
       "slug": "jazz-style-fashion-revival-2026",
       "title": "ピンストライプとダブルブレスト、ジャズスタイルが2026年に戻ってきた",
       "date": "2026-09-30",
-      "views": 37,
+      "views": 38,
       "asins": 4,
       "search_links": 0,
       "amazon_links": 4
@@ -1464,7 +1518,7 @@
       "slug": "jazz-style-menswear-2026",
       "title": "Gen-Zが着こなすジャズ・メンズウェア、フォーマルと自由の新しい関係",
       "date": "2026-09-30T16:15:00+09:00",
-      "views": 23,
+      "views": 25,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -1491,7 +1545,7 @@
       "slug": "johnnie-walker-red-deep-dive-2026",
       "title": "ジョニーウォーカー レッドラベル、ブラックの弟分にあるスパイス感",
       "date": "2026-09-17",
-      "views": 11,
+      "views": 12,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1500,7 +1554,7 @@
       "slug": "kanzake-temperature-shukanki-2026",
       "title": "燗酒の温度は5℃刻みで名前が変わる。湯煎・電子レンジ・酒燗器でどこまで狙えるか",
       "date": "2026-10-17T21:30:00+09:00",
-      "views": 5,
+      "views": 6,
       "asins": 10,
       "search_links": 0,
       "amazon_links": 10
@@ -1518,7 +1572,7 @@
       "slug": "kawai-casio-digital-piano-black-friday-guide-2026",
       "title": "大型値引きで再考するデジタルピアノ選び：KawaiとCasioに見る鍵盤・音源・スピーカーの本質",
       "date": "2026-11-27T21:32:05+09:00",
-      "views": 4,
+      "views": 5,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -1536,7 +1590,7 @@
       "slug": "kikis-delivery-service-koriko-models",
       "title": "ストックホルムとヴィスビーの記憶が溶け合う『魔女の宅急便』コリコの背景美術",
       "date": "2026-11-20T07:33:25+09:00",
-      "views": 2,
+      "views": 5,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -1545,7 +1599,7 @@
       "slug": "kiretolemon-wlemon-deep-dive-2026",
       "title": "レモン2個分の酸味に振り切った、キレートレモン Wレモン",
       "date": "2026-09-20",
-      "views": 9,
+      "views": 11,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1554,7 +1608,7 @@
       "slug": "kirin-lemon-sparkling-deep-dive-2026",
       "title": "キリンレモン 炭酸水が無糖で受け継ぐ1928年の透明感",
       "date": "2026-09-18",
-      "views": 11,
+      "views": 14,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1563,7 +1617,7 @@
       "slug": "kobe-kyoryuchi-sparkling-water-deep-dive-2026",
       "title": "190ml缶で飲み切る強炭酸、神戸居留地 スパークリングウォーター",
       "date": "2026-09-20",
-      "views": 15,
+      "views": 16,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1572,7 +1626,7 @@
       "slug": "kontakt-8-player-and-builder-2026",
       "title": "Kontakt 8は、買った音源を鳴らす人と楽器を組む人で見える画面が違う",
       "date": "2026-10-16T12:00:00+09:00",
-      "views": 9,
+      "views": 10,
       "asins": 1,
       "search_links": 1,
       "amazon_links": 2
@@ -1581,7 +1635,7 @@
       "slug": "kurojoka-mino-deep-dive-2026",
       "title": "黒千代香で焼酎を直火にかける、国産美濃焼のもてなし",
       "date": "2026-09-21",
-      "views": 7,
+      "views": 8,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1599,7 +1653,7 @@
       "slug": "laptop-only-dtm-portable-setup-2026",
       "title": "ノートPC1台でDTMを続けるなら、据え置きから持ち出すのは4つだけ",
       "date": "2026-10-23T19:55:00+09:00",
-      "views": 7,
+      "views": 9,
       "asins": 1,
       "search_links": 3,
       "amazon_links": 4
@@ -1608,7 +1662,7 @@
       "slug": "launchkey-mk4-key-range",
       "title": "Launchkey MK4に88鍵が加わり、選ぶ基準が鍵数だけになった",
       "date": "2026-10-06T07:10:00+09:00",
-      "views": 22,
+      "views": 23,
       "asins": 7,
       "search_links": 1,
       "amazon_links": 8
@@ -1617,7 +1671,7 @@
       "slug": "leather-gloves-lining-guide-2026",
       "title": "革手袋はなぜ巻尺で選ぶのか、羊革と鹿革と裏地で変わる冬の手元",
       "date": "2026-10-10T20:00:00+09:00",
-      "views": 16,
+      "views": 18,
       "asins": 0,
       "search_links": 3,
       "amazon_links": 3
@@ -1662,7 +1716,7 @@
       "slug": "logic-pro-drummer-workflow-2026",
       "title": "Logic ProのDrummerで曲を組み立てる順番 — 最初のビートからMIDIアレンジまで",
       "date": "2026-10-22T13:30:00+09:00",
-      "views": 4,
+      "views": 5,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -1671,7 +1725,16 @@
       "slug": "logic-pro-mac-songwriting-2026",
       "title": "Logic Pro 12は3万円の買い切りで、どこまで一人で曲を作れるのか",
       "date": "2026-10-09T02:45:00+09:00",
-      "views": 19,
+      "views": 20,
+      "asins": 0,
+      "search_links": 0,
+      "amazon_links": 0
+    },
+    "logic-pro-smart-tempo-guide": {
+      "slug": "logic-pro-smart-tempo-guide",
+      "title": "Logic ProのSmart Tempoで生演奏のテンポ揺れを整える実践手順と設定別ガイド",
+      "date": "2026-12-07T20:02:57+09:00",
+      "views": 0,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -1680,7 +1743,7 @@
       "slug": "logic-pro-smart-tempo-tempo-alignment-2026",
       "title": "Logic ProのSmart Tempoで生演奏のテンポ揺れを整える実践手順",
       "date": "2026-12-05T20:01:40+09:00",
-      "views": 0,
+      "views": null,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -1703,6 +1766,15 @@
       "search_links": 3,
       "amazon_links": 4
     },
+    "macallan-harmony-phoenix-honey-orchid": {
+      "slug": "macallan-harmony-phoenix-honey-orchid",
+      "title": "鳳凰単叢茶と響き合う限定モルト「マッカラン ハーモニー コレクション V」の香味・素材・飲み方ガイド",
+      "date": "2026-12-09T17:34:44+09:00",
+      "views": 0,
+      "asins": 1,
+      "search_links": 5,
+      "amazon_links": 6
+    },
     "masu-sake-cup-hinoki-2026": {
       "slug": "masu-sake-cup-hinoki-2026",
       "title": "枡で日本酒を冷やで飲む理由、江戸の量り売りの道具が祝いの器になるまで",
@@ -1716,7 +1788,7 @@
       "slug": "max-for-live-device-guide-2026",
       "title": "Max for Liveの使い方は、自作より先にLFOのMapボタンから覚える",
       "date": "2026-10-21T12:00:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1725,7 +1797,7 @@
       "slug": "melodyne-5-pitch-correction-basics-2026",
       "title": "Melodyne 5のピッチ補正、ノートの切れ目を直してから音程を揃える3つの手順",
       "date": "2026-11-06T12:05:00+09:00",
-      "views": 7,
+      "views": 9,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -1734,7 +1806,7 @@
       "slug": "mesh-wifi-vs-extender-wifi7-guide-2026",
       "title": "中継機を足すと速度が半分になる理由、メッシュWi-FiとWi-Fi 7のMLOは何を変えたか",
       "date": "2026-10-25T20:00:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 0,
       "search_links": 3,
       "amazon_links": 3
@@ -1757,11 +1829,20 @@
       "search_links": 0,
       "amazon_links": 4
     },
+    "michael-giles-king-crimson-drumming": {
+      "slug": "michael-giles-king-crimson-drumming",
+      "title": "Michael Gilesが刻んだ1969年の緊張感：King Crimson初期サウンドを形作ったジャズ流儀の拍構造",
+      "date": "2026-12-08T21:34:16+09:00",
+      "views": 0,
+      "asins": 0,
+      "search_links": 6,
+      "amazon_links": 6
+    },
     "midi-keyboard-5choice-2026": {
       "slug": "midi-keyboard-5choice-2026",
       "title": "MIDIキーボード5台比較、指先が最初に触れる相手を選ぶ",
       "date": "2026-09-15",
-      "views": 34,
+      "views": 35,
       "asins": 5,
       "search_links": 0,
       "amazon_links": 5
@@ -1779,7 +1860,7 @@
       "slug": "mineral-water-hardness-guide",
       "title": "ミネラルウォーターの硬度表示を読む！軟水・中硬水・硬水の数値と用途別の選び方",
       "date": "2026-11-28T20:05:00+09:00",
-      "views": 3,
+      "views": 5,
       "asins": 2,
       "search_links": 1,
       "amazon_links": 3
@@ -1788,7 +1869,7 @@
       "slug": "minipc-dtm-ryzen-7730u-guide-2026",
       "title": "ミニPCでDTMは足りるのか。Ryzen 7 7730UのGEEKOM A5 2027で、音切れが出る手前の線を引く",
       "date": "2026-10-27T12:00:00+09:00",
-      "views": 13,
+      "views": 14,
       "asins": 0,
       "search_links": 2,
       "amazon_links": 2
@@ -1797,7 +1878,7 @@
       "slug": "mitsuya-cider-original-deep-dive-2026",
       "title": "三ツ矢サイダーの透明な甘さは140年でどう守られてきたか",
       "date": "2026-09-21",
-      "views": 17,
+      "views": 18,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1815,7 +1896,7 @@
       "slug": "mix-practice-1month",
       "title": "ミックス独学の1か月、同じ曲でEQ・コンプ・リバーブを1週ずつ",
       "date": "2026-10-05T17:20:00+09:00",
-      "views": 15,
+      "views": 16,
       "asins": 4,
       "search_links": 1,
       "amazon_links": 5
@@ -1824,7 +1905,7 @@
       "slug": "modal-jazz-challenge",
       "title": "モーダル・ジャズ入門 — Kind of BlueからA Love Supremeへ、コードを手放した即興の流れ",
       "date": "2026-09-24T10:00:00+09:00",
-      "views": 39,
+      "views": 41,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -1833,7 +1914,7 @@
       "slug": "modern-spiritual-jazz-2026",
       "title": "Kamasi WashingtonとDinner Partyが拓く、スピリチュアルジャズの新潮流",
       "date": "2026-09-30T11:30:00+09:00",
-      "views": 26,
+      "views": 27,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -1842,7 +1923,7 @@
       "slug": "monitor-arm-vesa-desk-depth-2026",
       "title": "モニターアームで画面を浮かせると、机の奥行きとスピーカーの響きはどう変わるのか",
       "date": "2026-11-07T12:00:00+09:00",
-      "views": 11,
+      "views": 12,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -1860,7 +1941,7 @@
       "slug": "monitor-placement-room-tuning-6jo-2026",
       "title": "モニタースピーカーの置き方、6畳なら机を短い壁に向けるところから",
       "date": "2026-10-16T20:00:00+09:00",
-      "views": 15,
+      "views": 16,
       "asins": 2,
       "search_links": 1,
       "amazon_links": 3
@@ -1869,7 +1950,7 @@
       "slug": "monitor-stand-isolation-pads-guide",
       "title": "机の共振を断つモニタースタンドとアイソレーションパッドの選び方",
       "date": "2026-11-24T17:47:36+09:00",
-      "views": 2,
+      "views": 3,
       "asins": 2,
       "search_links": 1,
       "amazon_links": 3
@@ -1878,7 +1959,7 @@
       "slug": "monster-pipeline-punch-deep-dive-2026",
       "title": "ノースショアの波からコンビニの棚へ、モンスターエナジー パイプラインパンチ",
       "date": "2026-09-20",
-      "views": 7,
+      "views": 8,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1887,7 +1968,7 @@
       "slug": "music-theory-3month-plan",
       "title": "音楽理論を3か月で一周するなら、最初から読む本は1冊だけ",
       "date": "2026-10-06T14:02:00+09:00",
-      "views": 14,
+      "views": 16,
       "asins": 2,
       "search_links": 3,
       "amazon_links": 5
@@ -1896,7 +1977,7 @@
       "slug": "nanbu-tetsubin-kanzake-yusen",
       "title": "南部鉄器の鉄瓶を燗の湯煎に使うと、なぜ温度が落ちにくいのか",
       "date": "2026-10-10T07:30:00+09:00",
-      "views": 11,
+      "views": 12,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -1905,7 +1986,7 @@
       "slug": "nea-jazz-masters-2026",
       "title": "NEAジャズマスターズ2026、カルメン・ランディとアイルト・モレイラ、パトリス・ラッシェンの光彩",
       "date": "2026-09-30",
-      "views": 17,
+      "views": 18,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1914,7 +1995,7 @@
       "slug": "nearfield-monitors-5choice-2026",
       "title": "モニタースピーカー5台、机の上の低音はバスレフポートの向きで変わる",
       "date": "2026-10-10T12:00:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 1,
       "search_links": 15,
       "amazon_links": 16
@@ -1932,7 +2013,7 @@
       "slug": "nengajou-jimai-letter-time",
       "title": "届くまでの時間をやりとりする――年賀状じまいと、85円の手紙に残る余白",
       "date": "2026-11-18T23:03:17+09:00",
-      "views": 4,
+      "views": 5,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -1941,7 +2022,7 @@
       "slug": "new-scotch-distilleries-young-whisky-2026",
       "title": "新しいスコッチ蒸溜所は12年を待たずに何を売るのか、ハリス島とウルフバーンの答え",
       "date": "2026-10-18T07:30:00+09:00",
-      "views": 10,
+      "views": 11,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1977,7 +2058,7 @@
       "slug": "obsidian-knowledge-base-plain-text-2026",
       "title": "Obsidianのメモはただのテキストファイル。10年後も開ける知識の置き場を作る",
       "date": "2026-10-19T12:00:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 0,
       "search_links": 2,
       "amazon_links": 2
@@ -1986,7 +2067,7 @@
       "slug": "odate-akita-sugi-sake-set-deep-dive-2026",
       "title": "秋田杉の香りをまとう日本酒、大館工芸社の酒器3点セット",
       "date": "2026-09-21",
-      "views": 54,
+      "views": 55,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -1995,7 +2076,7 @@
       "slug": "ollama-vram-memory-guide-2026",
       "title": "OllamaのVRAM目安は「パラメータ数×0.6GB」から、制作PCで7Bから70Bまでを見積もる",
       "date": "2026-10-12T12:00:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 0,
       "search_links": 2,
       "amazon_links": 2
@@ -2004,7 +2085,7 @@
       "slug": "one-room-streaming-setup-2026",
       "title": "ワンルームの狭さを活かす、生活と共存する配信デスクの配置術",
       "date": "2026-10-09T10:00:00+09:00",
-      "views": 11,
+      "views": 12,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -2022,7 +2103,7 @@
       "slug": "otsuka-match-deep-dive-2026",
       "title": "部活帰りの喉が覚えている黄色い一本、大塚食品 MATCH(マッチ)",
       "date": "2026-09-21",
-      "views": 13,
+      "views": 14,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2031,7 +2112,7 @@
       "slug": "oza-soda-deep-dive-2026",
       "title": "OZA SODAの改名に込められた二つの意味",
       "date": "2026-09-18",
-      "views": 17,
+      "views": 19,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2040,7 +2121,7 @@
       "slug": "parker-blues-ear-training-1week",
       "title": "ジャズブルースのコード進行は、パーカーの3曲を順に聴けば1週間で耳に入る",
       "date": "2026-10-15T17:30:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -2058,16 +2139,25 @@
       "slug": "password-manager-migration-guide-2026",
       "title": "パスワードマネージャーを乗り換えると、CSVに乗らずに置いていかれるもの",
       "date": "2026-10-24T12:00:00+09:00",
-      "views": 5,
+      "views": 8,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
+    },
+    "pc-desk-under-exhaust-winter-airflow": {
+      "slug": "pc-desk-under-exhaust-winter-airflow",
+      "title": "冬の机下PCが熱くなる理由と排気・暖房・壁面距離の整え方",
+      "date": "2026-12-07T12:03:22+09:00",
+      "views": 0,
+      "asins": 0,
+      "search_links": 5,
+      "amazon_links": 5
     },
     "pc-ups-power-protection-guide-2026": {
       "slug": "pc-ups-power-protection-guide-2026",
       "title": "音楽制作PCを守る電源対策：停電や瞬停から作品を守るUPSの選び方と容量計算",
       "date": "2026-11-25T12:15:00+09:00",
-      "views": 3,
+      "views": 4,
       "asins": 1,
       "search_links": 3,
       "amazon_links": 4
@@ -2076,7 +2166,7 @@
       "slug": "peacock-acf38-sake-set-deep-dive-2026",
       "title": "温度を止める徳利、ピーコックの真空二重構造 酒器セット",
       "date": "2026-09-20",
-      "views": 12,
+      "views": null,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2103,7 +2193,7 @@
       "slug": "piano-practice-apps-3choice-2026",
       "title": "flowkeyだけにある「待ってくれるモード」、ピアノ練習アプリ3つの続け方",
       "date": "2026-10-12T15:50:00+09:00",
-      "views": 83,
+      "views": 84,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2112,16 +2202,25 @@
       "slug": "pillow-batch-image-compress-2026",
       "title": "PythonとPillowで画像を効率的に一括圧縮するスクリプトの実装と例外処理のポイント",
       "date": "2026-11-18T07:34:08+09:00",
-      "views": 3,
+      "views": 6,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
+    },
+    "pink-floyd-dark-side-1000-weeks": {
+      "slug": "pink-floyd-dark-side-1000-weeks",
+      "title": "半世紀を越えて響き続ける『狂気』が1000週に届いた背景",
+      "date": "2026-12-10T21:35:00+09:00",
+      "views": 0,
+      "asins": 0,
+      "search_links": 8,
+      "amazon_links": 8
     },
     "pixel-adaptive-charging-guide": {
       "slug": "pixel-adaptive-charging-guide",
       "title": "Pixelの充電を長持ちさせる、アダプティブ充電と80%制限の使い分け",
       "date": "2026-12-03T12:32:14+09:00",
-      "views": 0,
+      "views": 1,
       "asins": 0,
       "search_links": 4,
       "amazon_links": 4
@@ -2130,7 +2229,7 @@
       "slug": "playwright-persistent-profile-login-notes",
       "title": "Playwrightの永続プロファイルを活用したログイン保持手法と運用時の注意点",
       "date": "2026-11-17T23:08:36+09:00",
-      "views": 4,
+      "views": 5,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -2148,7 +2247,7 @@
       "slug": "portable-ssd-usb4-sample-library-2026",
       "title": "ポータブルSSDをUSB4にすると音源の読み込みは速くなるのか、10Gbpsと40Gbpsで変わるもの",
       "date": "2026-11-08T07:30:00+09:00",
-      "views": 4,
+      "views": 5,
       "asins": 2,
       "search_links": 1,
       "amazon_links": 3
@@ -2157,7 +2256,7 @@
       "slug": "power-strip-hum-noise-guide-2026",
       "title": "電源タップを替えてもハムノイズが消えない理由、機材と家電のコンセントの分け方",
       "date": "2026-10-23T11:55:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 2,
       "search_links": 2,
       "amazon_links": 4
@@ -2166,7 +2265,7 @@
       "slug": "powershell-import-csv-aggregate-notes",
       "title": "PowerShellのImport-Csvで集計すると、なぜ「12」が「7」より下に並ぶのか",
       "date": "2026-11-15T09:30:00+09:00",
-      "views": 4,
+      "views": 6,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -2184,7 +2283,7 @@
       "slug": "powershell-utf8-bom-notes",
       "title": "PowerShell 5.1がBOMなしUTF-8の.ps1を読み違えるとき、消えるのは引用符と改行だった",
       "date": "2026-10-12T07:30:00+09:00",
-      "views": 7,
+      "views": 9,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2202,7 +2301,7 @@
       "slug": "python-venv-uv-first-environment-2026",
       "title": "Pythonの仮想環境、venvとuvの違いは「箱」と「記録」の分担にある",
       "date": "2026-10-25T12:00:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -2211,7 +2310,7 @@
       "slug": "quiet-music-pc-fan-noise-2026",
       "title": "制作PCのファン音を録音に入れない、静音ケースより先に効く距離とマイクの向き",
       "date": "2026-10-11T12:00:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 3,
       "search_links": 4,
       "amazon_links": 7
@@ -2220,7 +2319,7 @@
       "slug": "ramune-5choice-2026",
       "title": "ラムネはびんと缶で何が変わるのか。ビー玉の栓とねじ蓋で5本を比べる",
       "date": "2026-10-20T17:30:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 4,
       "search_links": 0,
       "amazon_links": 4
@@ -2238,7 +2337,7 @@
       "slug": "rc-20-retro-color-v2",
       "title": "10年ぶりの刷新となったRC-20 Retro Color v2、EchoとVarispeedが広げるローファイ処理",
       "date": "2026-11-19T20:10:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -2247,7 +2346,7 @@
       "slug": "real-gold-deep-dive-2026",
       "title": "リアルゴールドはカフェインなしで元気を配る",
       "date": "2026-09-20",
-      "views": 8,
+      "views": 9,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2256,7 +2355,7 @@
       "slug": "record-stylus-lifespan-guide-2026",
       "title": "レコード針の寿命と交換時期 — 1,000時間の目安、針圧、MM/MCの違い",
       "date": "2026-10-13T17:30:00+09:00",
-      "views": 41,
+      "views": 44,
       "asins": 5,
       "search_links": 0,
       "amazon_links": 5
@@ -2265,7 +2364,7 @@
       "slug": "rega-planar3-deep-dive-2026",
       "title": "Rega Planar 3が半世紀守る「軽さと剛性」の設計思想",
       "date": "2026-09-17",
-      "views": 20,
+      "views": 21,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2274,7 +2373,7 @@
       "slug": "rental-soundproofing-booth-2026",
       "title": "賃貸の防音は吸音材では解決しない。遮音との違いと、組み立て式ブースの値段",
       "date": "2026-10-05T11:20:00+09:00",
-      "views": 11,
+      "views": 12,
       "asins": 4,
       "search_links": 2,
       "amazon_links": 6
@@ -2337,7 +2436,7 @@
       "slug": "sangaria-kireina-tansansui-deep-dive-2026",
       "title": "サンガリア きれいな炭酸水、名古屋発のクセのない一本",
       "date": "2026-09-20",
-      "views": 12,
+      "views": 13,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2346,7 +2445,7 @@
       "slug": "satsuma-kiriko-guinomi-bokashi-2026",
       "title": "薩摩切子のぐい呑みは色ガラスが約3mm。削って生まれる「ぼかし」が冷酒の色を変える",
       "date": "2026-11-04T23:00:00+09:00",
-      "views": 15,
+      "views": 16,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -2364,7 +2463,7 @@
       "slug": "scarf-styling-trend-2026",
       "title": "スカーフ一枚で装いが変わる、2026年のスカーフスタイリング",
       "date": "2026-09-30T19:45:00+09:00",
-      "views": 18,
+      "views": 20,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2373,7 +2472,7 @@
       "slug": "scarlett-2i2-deep-dive-2026",
       "title": "Focusrite Scarlett 2i2(4th Gen)を一台だけ、とことん検分する",
       "date": "2026-09-16",
-      "views": 32,
+      "views": 34,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2382,7 +2481,7 @@
       "slug": "scotch-whisky-5choice-2026",
       "title": "スコッチウイスキー5本を飲み比べ、グラスの中のもうひとつの制作環境",
       "date": "2026-09-15",
-      "views": 29,
+      "views": 30,
       "asins": 5,
       "search_links": 0,
       "amazon_links": 5
@@ -2391,7 +2490,7 @@
       "slug": "sherry-cask-5choice-2026",
       "title": "シェリー樽のスコッチを5本選ぶなら、オロロソとペドロヒメネスの違いから",
       "date": "2026-10-05T00:30:00+09:00",
-      "views": 12,
+      "views": 14,
       "asins": 7,
       "search_links": 0,
       "amazon_links": 7
@@ -2400,7 +2499,7 @@
       "slug": "shiboritate-sake-winter-namazake-2026",
       "title": "しぼりたての日本酒は11月から春までしか並ばない。寒造りと火入れ0回の生酒を数字で読む",
       "date": "2026-11-14T16:50:00+09:00",
-      "views": 12,
+      "views": 14,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -2409,7 +2508,7 @@
       "slug": "shigaraki-guinomi-hiiro",
       "title": "信楽焼のぐい呑みは、なぜ土のざらつきを残したまま焼かれるのか",
       "date": "2026-10-14T21:30:00+09:00",
-      "views": 7,
+      "views": 9,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -2418,7 +2517,7 @@
       "slug": "sidechain-kick-bass-guide-2026",
       "title": "サイドチェイン・コンプでキックとベースを譲り合わせる、リリースはテンポから逆算する",
       "date": "2026-10-23T07:30:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -2427,7 +2526,7 @@
       "slug": "sodastream-terra-carbonation-guide-2026",
       "title": "炭酸水メーカーは元が取れるのか、ソーダストリームTERRAとE-TERRAのガス代と強さの決め方",
       "date": "2026-10-13T19:50:00+09:00",
-      "views": 53,
+      "views": 54,
       "asins": 4,
       "search_links": 0,
       "amazon_links": 4
@@ -2436,7 +2535,7 @@
       "slug": "sony-ecm-ax10-spatial-mic-2026",
       "title": "ソニーECM-AX10は、スマホを空間オーディオの録音機にできるか",
       "date": "2026-10-11T17:30:00+09:00",
-      "views": 9,
+      "views": 10,
       "asins": 1,
       "search_links": 3,
       "amazon_links": 4
@@ -2472,7 +2571,7 @@
       "slug": "splice-create-daw-workflow-guide-2026",
       "title": "Splice Createは従来DAWの代替になるか？サンプル起点の制作フローと連携手順を整理",
       "date": "2026-11-28T12:03:08+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -2486,11 +2585,20 @@
       "search_links": 7,
       "amazon_links": 7
     },
+    "sqlite-personal-data-management-csv-import": {
+      "slug": "sqlite-personal-data-management-csv-import",
+      "title": "SQLiteで個人のデータを管理する、Excelの表から1ファイルのデータベースへ",
+      "date": "2026-12-07T23:01:40+09:00",
+      "views": 1,
+      "asins": 0,
+      "search_links": 0,
+      "amazon_links": 0
+    },
     "statement-hat-trend-2026": {
       "slug": "statement-hat-trend-2026",
       "title": "帽子が主役になる秋冬2026、ステートメントハットの選び方",
       "date": "2026-09-30T15:00:00+09:00",
-      "views": 29,
+      "views": 31,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -2499,7 +2607,7 @@
       "slug": "statement-hat-trends-autumn-2026",
       "title": "ミニマルから最大主義へ、秋冬2026のステートメントハット最前線",
       "date": "2026-09-30T10:00:00+09:00",
-      "views": 38,
+      "views": 40,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -2512,6 +2620,15 @@
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
+    },
+    "strong-vs-mild-sparkling-water-gv": {
+      "slug": "strong-vs-mild-sparkling-water-gv",
+      "title": "炭酸水の強さはGVで決まる：強炭酸と微炭酸を数字で使い分ける",
+      "date": "2026-12-10T20:03:25+09:00",
+      "views": 0,
+      "asins": 2,
+      "search_links": 1,
+      "amazon_links": 3
     },
     "studio-gear-year-end-inventory-2026": {
       "slug": "studio-gear-year-end-inventory-2026",
@@ -2544,7 +2661,7 @@
       "slug": "suntory-kakubin-deep-dive-2026",
       "title": "ハイボール文化の原点、サントリー角瓶を飲み直す",
       "date": "2026-09-17",
-      "views": 18,
+      "views": null,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2553,7 +2670,7 @@
       "slug": "suntory-trys-deep-dive-2026",
       "title": "トリスウイスキーとトリスバーの時代、いま飲む一本として",
       "date": "2026-09-17",
-      "views": 13,
+      "views": 14,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2562,7 +2679,7 @@
       "slug": "suzu-chirori-kanzake-2026",
       "title": "錫のちろりで燗をつける。陶器の徳利より熱を速く渡す、大阪浪華錫器の酒器",
       "date": "2026-10-20T21:30:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -2607,7 +2724,7 @@
       "slug": "technics-sl1200mk7-deep-dive-2026",
       "title": "Technics SL-1200MK7、半世紀の現場が選び続けた基準機",
       "date": "2026-09-17",
-      "views": 28,
+      "views": 30,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2625,7 +2742,7 @@
       "slug": "temperature-kettle-tea-coffee-oyuwari-2026",
       "title": "70℃と90℃を使い分ける。温度調節ケトルでお茶・コーヒー・焼酎お湯割りの湯温を設計する",
       "date": "2026-11-16T20:03:56+09:00",
-      "views": 5,
+      "views": 7,
       "asins": 5,
       "search_links": 0,
       "amazon_links": 5
@@ -2639,11 +2756,20 @@
       "search_links": 9,
       "amazon_links": 9
     },
+    "tin-sake-cup-winter-enjoyment": {
+      "slug": "tin-sake-cup-winter-enjoyment",
+      "title": "冬の燗酒・ぬる燗が変わる錫製ぐい呑みの選び方：熱伝導の速さとまろやかな口当たりの理由",
+      "date": "2026-12-06T17:30:00+09:00",
+      "views": 0,
+      "asins": 1,
+      "search_links": 2,
+      "amazon_links": 3
+    },
     "titanium-sakeware-guide-2026": {
       "slug": "titanium-sakeware-guide-2026",
       "title": "日本酒の温度と香りを科学する：チタン製酒器が冷酒体験を変える物理的理由",
       "date": "2026-11-26T21:34:44+09:00",
-      "views": 4,
+      "views": 6,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -2661,7 +2787,7 @@
       "slug": "topre-hhkb-realforce-capacitive-keyboard-2026",
       "title": "静電容量無接点のHHKBとREALFORCE、同じ東プレのスイッチでも押下圧と配列で打ち心地が分かれる",
       "date": "2026-10-25T07:30:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -2679,16 +2805,25 @@
       "slug": "toyo-sasaki-katakuchi-deep-dive-2026",
       "title": "東洋佐々木ガラスの片口 冷酒カラフェ、注ぎ口に宿る千三百年の知恵",
       "date": "2026-09-21",
-      "views": 9,
+      "views": 10,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
+    },
+    "transparent-ice-freezing-science-2026": {
+      "slug": "transparent-ice-freezing-science-2026",
+      "title": "透明な氷を家庭で作る方法：一方向凍結の仕組みと失敗しない温度・時間管理",
+      "date": "2026-12-05T17:32:54+09:00",
+      "views": 0,
+      "asins": 0,
+      "search_links": 5,
+      "amazon_links": 5
     },
     "tsugaru-vidro-katakuchi-ajisai-deep-dive-2026": {
       "slug": "tsugaru-vidro-katakuchi-ajisai-deep-dive-2026",
       "title": "津軽びいどろ 片口あじさいに写した龍飛崎の紫陽花",
       "date": "2026-09-21",
-      "views": 13,
+      "views": 14,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2697,7 +2832,7 @@
       "slug": "tsugaru-vidro-mizubasho-sake-set-deep-dive-2026",
       "title": "湿地に咲く白い花を青いガラスに、津軽びいどろ みずばしょう酒器セット",
       "date": "2026-09-21",
-      "views": 8,
+      "views": 9,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2715,7 +2850,7 @@
       "slug": "tsundoku-antilibrary-2026",
       "title": "積読は悪くない、読まない本が本棚で果たしている役割",
       "date": "2026-10-28T14:30:00+09:00",
-      "views": 1,
+      "views": 2,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -2733,7 +2868,7 @@
       "slug": "turntable-5choice-2026",
       "title": "アナログターンテーブル5台比較、針を落とすという儀式のために",
       "date": "2026-09-15",
-      "views": 41,
+      "views": 42,
       "asins": 5,
       "search_links": 0,
       "amazon_links": 5
@@ -2742,7 +2877,7 @@
       "slug": "turtleneck-jacket-layering-2026",
       "title": "タートルネックとジャケットの重ね着は、ニットのゲージと下襟の開きで決まる",
       "date": "2026-10-16T17:30:00+09:00",
-      "views": 10,
+      "views": 11,
       "asins": 5,
       "search_links": 0,
       "amazon_links": 5
@@ -2751,7 +2886,7 @@
       "slug": "tweed-jacket-street-style-2026",
       "title": "ツイードジャケットの着こなし、目の粗いヘビーウェイト生地を街でまとう美学",
       "date": "2026-10-11T18:00:00+09:00",
-      "views": 16,
+      "views": 17,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2760,7 +2895,7 @@
       "slug": "two-factor-auth-migration-guide",
       "title": "機種変更で二段階認証を失わないための引継ぎ術：GoogleとMicrosoft Authenticatorの正しい移行手順",
       "date": "2026-11-21T20:07:32+09:00",
-      "views": 15,
+      "views": 17,
       "asins": 0,
       "search_links": 5,
       "amazon_links": 5
@@ -2778,7 +2913,7 @@
       "slug": "u-he-zebra-3-modular-synth-guide-2026",
       "title": "u-he Zebra 3が描くモジュラー設計の思想と実装",
       "date": "2026-11-27T12:04:11+09:00",
-      "views": 2,
+      "views": 3,
       "asins": 0,
       "search_links": 10,
       "amazon_links": 10
@@ -2796,7 +2931,7 @@
       "slug": "urushi-sakazuki-shu-kuro",
       "title": "漆の盃で燗を飲む夜、輪島塗の朱と黒が口当たりを変える",
       "date": "2026-10-10T23:00:00+09:00",
-      "views": 7,
+      "views": 8,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -2805,7 +2940,7 @@
       "slug": "usb-microphone-comparison-2026",
       "title": "USBマイク5タイプ比較、配信と宅録で指向性と付属ソフトから選ぶ基準",
       "date": "2026-11-20T17:39:53+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 2,
       "search_links": 2,
       "amazon_links": 4
@@ -2814,10 +2949,19 @@
       "slug": "uv-python-dependency-management-guide-2026",
       "title": "venvとpipからuvへ：Python依存管理の移行手順と設計の違い",
       "date": "2026-11-27T07:34:51+09:00",
-      "views": 3,
+      "views": 4,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
+    },
+    "vending-machine-hot-cold-switching-science": {
+      "slug": "vending-machine-hot-cold-switching-science",
+      "title": "自販機のホットとコールド切り替え基準：気温予測と55度保温の裏側",
+      "date": "2026-12-06T20:03:28+09:00",
+      "views": 0,
+      "asins": 0,
+      "search_links": 5,
+      "amazon_links": 5
     },
     "vertigo-dolly-zoom-hitchcock-2026": {
       "slug": "vertigo-dolly-zoom-hitchcock-2026",
@@ -2850,7 +2994,7 @@
       "slug": "vocalign-7-multitrack",
       "title": "VocAlign 7のマルチトラック編集でハモリとダブルをまとめて揃える",
       "date": "2026-10-06T09:20:00+09:00",
-      "views": 10,
+      "views": 12,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -2868,7 +3012,7 @@
       "slug": "vscode-dev-containers-docker-guide-2026",
       "title": "VS CodeのDev ContainersでPCを汚さない開発環境を作る、devcontainer.jsonは4行から",
       "date": "2026-10-26T20:00:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -2877,7 +3021,7 @@
       "slug": "waon-ear-copy-1month-2026",
       "title": "WaoNの自動耳コピは答え合わせに使う、ベースからメロディまで耳で取る1か月",
       "date": "2026-10-14T17:30:00+09:00",
-      "views": 6,
+      "views": 7,
       "asins": 3,
       "search_links": 1,
       "amazon_links": 4
@@ -2909,11 +3053,20 @@
       "search_links": 0,
       "amazon_links": 1
     },
+    "wifi-vs-wired-latency": {
+      "slug": "wifi-vs-wired-latency",
+      "title": "Wi-Fi 6/7と有線LANで遅延はどう変わるのか：ゲーム用途における応答速度と安定性の技術検証",
+      "date": "2026-12-08T12:03:03+09:00",
+      "views": 0,
+      "asins": 1,
+      "search_links": 2,
+      "amazon_links": 3
+    },
     "wilkinson-ginger-ale-dry-deep-dive-2026": {
       "slug": "wilkinson-ginger-ale-dry-deep-dive-2026",
       "title": "ウィルキンソン ジンジャエール辛口が1904年から守る、生姜の辛さの出し方",
       "date": "2026-10-12T15:30:00+09:00",
-      "views": 4,
+      "views": 5,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -2922,7 +3075,7 @@
       "slug": "wilkinson-tansan-deep-dive-2026",
       "title": "強炭酸の元祖、ウィルキンソン タンサンが教えるシンプルさ",
       "date": "2026-09-18",
-      "views": 21,
+      "views": 22,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -2940,7 +3093,7 @@
       "slug": "windows-11-26h2-memory-daw-2026",
       "title": "Windows 11 26H2で減った起動時メモリ、DAWの制作PCで効く設定と効かない設定",
       "date": "2026-10-13T12:00:00+09:00",
-      "views": 31,
+      "views": 34,
       "asins": 0,
       "search_links": 4,
       "amazon_links": 4
@@ -2949,7 +3102,7 @@
       "slug": "windows-asio-wasapi-latency-troubleshooting",
       "title": "ASIOとWASAPIの音切れ、疑う順番はドライバ方式・バッファ・DPCの3段階",
       "date": "2026-10-14T07:30:00+09:00",
-      "views": 8,
+      "views": 11,
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
@@ -2967,7 +3120,7 @@
       "slug": "windows-symbolic-link-mklink-notes",
       "title": "Windowsのシンボリックリンクをmklinkで作る、ジャンクションとの違いとrmdirで消す理由",
       "date": "2026-10-20T07:30:00+09:00",
-      "views": 9,
+      "views": 10,
       "asins": 2,
       "search_links": 0,
       "amazon_links": 2
@@ -2985,7 +3138,7 @@
       "slug": "winter-coat-5types-2026",
       "title": "トレンチからピーコートまで、秋冬のコート5型を肩のラインで選ぶ",
       "date": "2026-10-12T15:40:00+09:00",
-      "views": 5,
+      "views": 6,
       "asins": 0,
       "search_links": 10,
       "amazon_links": 10
@@ -3003,7 +3156,7 @@
       "slug": "winter-studio-humidity",
       "title": "冬の制作部屋で最初に買うのは暖房ではなく湿度計",
       "date": "2026-10-06T11:22:06+09:00",
-      "views": 12,
+      "views": 14,
       "asins": 1,
       "search_links": 3,
       "amazon_links": 4
@@ -3012,7 +3165,7 @@
       "slug": "yamaha-ag03mk2-deep-dive-2026",
       "title": "Yamaha AG03MK2が配信と宅録をつなぐ理由、ループバックと操作性の全貌",
       "date": "2026-10-11T14:00:00+09:00",
-      "views": 10,
+      "views": 11,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -3021,7 +3174,7 @@
       "slug": "yawaragi-mizu-sake-guide-2026",
       "title": "和らぎ水はなぜ日本酒と同量以上なのか？酔い方と味の解像度が変わる飲酒ハック",
       "date": "2026-11-26T17:37:01+09:00",
-      "views": 3,
+      "views": 4,
       "asins": 1,
       "search_links": 1,
       "amazon_links": 2
@@ -3030,7 +3183,7 @@
       "slug": "yojohan-dtm-bedside-desk-2026",
       "title": "ベッドの隣に机を置く4畳半のDTM環境、264cm四方の割り振り方と低音の癖",
       "date": "2026-10-20T19:50:00+09:00",
-      "views": 6,
+      "views": 8,
       "asins": 2,
       "search_links": 1,
       "amazon_links": 3
@@ -3039,7 +3192,7 @@
       "slug": "yosa-soda-deep-dive-2026",
       "title": "ヨサソーダの飲み切りサイズが正解だった理由",
       "date": "2026-09-18",
-      "views": 18,
+      "views": 20,
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
@@ -3048,7 +3201,7 @@
       "slug": "yubikey-security-key-backup-guide-2026",
       "title": "物理セキュリティキーで二段階認証を強固にする：YubiKeyの仕組みと型選び・保存数・予備キーの重要性",
       "date": "2026-11-17T12:03:54+09:00",
-      "views": 13,
+      "views": 14,
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
@@ -3111,5 +3264,5 @@
     "note": "GitHub Actions が毎週自動取得。媒体別はUIフィルタ変更が必要。コード側 affiliate_tag.py の TAGS には5つ（X含む）を登録済み。",
     "last_collected_at": "2026-11-20T18:45:57+09:00"
   },
-  "errors": 0
+  "errors": 5
 }
