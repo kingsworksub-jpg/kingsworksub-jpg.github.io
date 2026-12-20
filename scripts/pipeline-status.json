@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:45:18+09:00",
+ "updated": "2026-12-20T09:02:04+09:00",
  "queue": {
   "published": 240,
   "rejected": 54,
@@ -13,9 +13,9 @@
  "last_result": "failed 2026w49-013: Generation quota/limit exceeded on all models",
  "consecutive_failures": 1,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-20T07:45:18+09:00",
+  "job": "x-follow-dm",
+  "label": "Xフォローお礼DM",
+  "since": "2026-12-20T09:02:04+09:00",
   "engine": "gemini"
  },
  "last_run": {
