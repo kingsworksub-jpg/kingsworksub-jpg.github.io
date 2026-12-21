@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:01:27+09:00",
+ "updated": "2026-12-22T08:04:27+09:00",
  "items": [
   {
    "category": "gear",
@@ -20898,6 +20898,94 @@
    "status": "approved",
    "created": "2026-12-09",
    "retry": 0
+  },
+  {
+   "category": "lab",
+   "new_category": null,
+   "theme": "部屋のCO2濃度を測って換気を決める、1000ppmを境にした目安の作り方",
+   "angle": "CO2モニターの数値をどう読むか、換気のタイミングと回数を判断する基準を、測定ログの形でまとめる。",
+   "article_type": "guide",
+   "keywords": [
+    "CO2濃度 換気",
+    "二酸化炭素 1000ppm",
+    "CO2モニター 選び方"
+   ],
+   "subjects": [
+    {
+     "name": "CO2モニター",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carbon_dioxide_sensor",
+    "https://en.wikipedia.org/wiki/Indoor_air_quality",
+    "https://www.epa.gov/indoor-air-quality-iaq/introduction-indoor-air-quality",
+    "https://en.wikipedia.org/wiki/Ventilation_(architecture)",
+    "https://www.mhlw.go.jp/bunya/kenkou/seikatsu-eisei10/"
+   ],
+   "images": [
+    {
+     "url": "https://live.staticflickr.com/65535/52522080469_1b8e39f20c_b.jpg",
+     "page": "https://www.flickr.com/photos/53326337@N00/52522080469",
+     "license": "BY-SA 2.0",
+     "author": "quinn.anya"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/CO2Mini_monitor_TFA_Dostmann.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=78859093",
+     "license": "BY-SA 4.0",
+     "author": "Morn"
+    },
+    {
+     "url": "https://live.staticflickr.com/7016/6471707209_cd8b1489d8_b.jpg",
+     "page": "https://www.flickr.com/photos/61368956@N00/6471707209",
+     "license": "BY 2.0",
+     "author": "bfishadow"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Air_Purifier_%28Levoit_LV-H133%29_%2849317867758%29.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=128817932",
+     "license": "BY-SA 2.0",
+     "author": "Home Air Quality Guides"
+    },
+    {
+     "url": "https://live.staticflickr.com/2700/4438929395_c0cb5d62cd_b.jpg",
+     "page": "https://www.flickr.com/photos/75218757@N00/4438929395",
+     "license": "BY 2.0",
+     "author": "ljguitar"
+    },
+    {
+     "url": "https://live.staticflickr.com/2729/4369116360_201924068a_b.jpg",
+     "page": "https://www.flickr.com/photos/22809317@N04/4369116360",
+     "license": "BY-SA 2.0",
+     "author": "drewgstephens"
+    }
+   ],
+   "season": 15,
+   "score": {
+    "novelty": 25,
+    "verifiable": 20,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 95
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w52-001",
+   "status": "in_progress",
+   "created": "2026-12-22",
+   "retry": 0,
+   "claimed_at": "2026-12-22T08:04:27+09:00",
+   "channel": "github",
+   "platforms": [
+    "github"
+   ],
+   "canonical_platform": "github",
+   "content_dir": "tech",
+   "slot_time": "07:30",
+   "slot_label": "朝: 検証メモ/個人備忘録"
   }
  ]
 }
