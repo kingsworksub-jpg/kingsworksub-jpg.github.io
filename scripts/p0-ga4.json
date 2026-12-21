@@ -1,92 +1,97 @@
 {
-  "generated_at": "2026-12-14T18:19:34+09:00",
+  "generated_at": "2026-12-21T09:07:26+09:00",
   "property_id": "555729014",
   "date_range": "30daysAgo 〜 yesterday",
   "totals": {
-    "screenPageViews": "2078",
-    "activeUsers": "1171",
-    "eventCount": "5917",
-    "sessions": "1483",
-    "keyEvents": "10"
+    "screenPageViews": "2220",
+    "activeUsers": "1402",
+    "eventCount": "6412",
+    "sessions": "1681",
+    "keyEvents": "14"
   },
   "host_totals": [
     {
       "host": "ameblo.jp",
-      "screenPageViews": "1131",
-      "activeUsers": "576",
-      "sessions": "774"
+      "screenPageViews": "995",
+      "activeUsers": "506",
+      "sessions": "692"
     },
     {
       "host": "kinbro.hatenablog.com",
-      "screenPageViews": "628",
-      "activeUsers": "376",
-      "sessions": "443"
+      "screenPageViews": "934",
+      "activeUsers": "672",
+      "sessions": "745"
     },
     {
       "host": "kingsworksub-jpg.github.io",
-      "screenPageViews": "319",
-      "activeUsers": "219",
-      "sessions": "266"
+      "screenPageViews": "291",
+      "activeUsers": "224",
+      "sessions": "246"
     }
   ],
   "github_totals": {
-    "screenPageViews": "319",
-    "activeUsers": "219",
-    "sessions": "266"
+    "screenPageViews": "291",
+    "activeUsers": "224",
+    "sessions": "246"
   },
   "posts_totals": {
-    "screenPageViews": "137",
-    "activeUsers": "101",
-    "eventCount": "517"
+    "screenPageViews": "117",
+    "activeUsers": "94",
+    "eventCount": "474"
   },
   "event_totals": [
     {
       "event": "page_view",
-      "count": "2078"
+      "count": "2220"
     },
     {
       "event": "session_start",
-      "count": "1483"
+      "count": "1687"
     },
     {
       "event": "first_visit",
-      "count": "1163"
+      "count": "1401"
     },
     {
       "event": "user_engagement",
-      "count": "591"
+      "count": "522"
     },
     {
       "event": "scroll",
-      "count": "313"
+      "count": "263"
     },
     {
       "event": "click",
-      "count": "205"
+      "count": "204"
     },
     {
       "event": "article_progress",
-      "count": "59"
+      "count": "81"
     },
     {
       "event": "internal_link_click",
-      "count": "15"
+      "count": "20"
     },
     {
       "event": "article_read",
-      "count": "10"
+      "count": "14"
     }
   ],
   "top_pages": [
     {
       "page": "/sfd0501/",
-      "screenPageViews": "760",
-      "activeUsers": "458"
+      "screenPageViews": "669",
+      "activeUsers": "399"
     },
     {
       "page": "/",
-      "screenPageViews": "300",
-      "activeUsers": "93"
+      "screenPageViews": "272",
+      "activeUsers": "85"
+    },
+    {
+      "page": "/entry/2026/12/05/120900",
+      "screenPageViews": "42",
+      "activeUsers": "29"
     },
     {
       "page": "/sfd0501/entry-12985467222.html",
@@ -94,24 +99,19 @@
       "activeUsers": "22"
     },
     {
-      "page": "/sfd0501/entry-12984700035.html",
-      "screenPageViews": "31",
-      "activeUsers": "15"
-    },
-    {
       "page": "/sfd0501/entry-12986400604.html",
-      "screenPageViews": "29",
-      "activeUsers": "16"
+      "screenPageViews": "34",
+      "activeUsers": "20"
     },
     {
       "page": "/sfd0501/entrylist.html",
       "screenPageViews": "28",
-      "activeUsers": "23"
+      "activeUsers": "24"
     },
     {
-      "page": "/entry/2026/12/05/120900",
-      "screenPageViews": "23",
-      "activeUsers": "14"
+      "page": "/sfd0501/entry-12984700035.html",
+      "screenPageViews": "25",
+      "activeUsers": "11"
     },
     {
       "page": "/entry/2026/11/29/121254",
@@ -124,19 +124,34 @@
       "activeUsers": "18"
     },
     {
-      "page": "/sfd0501/page-2.html",
+      "page": "/entry/2026/11/16/142653",
       "screenPageViews": "18",
-      "activeUsers": "7"
+      "activeUsers": "18"
+    },
+    {
+      "page": "/categories/software/",
+      "screenPageViews": "17",
+      "activeUsers": "2"
     },
     {
       "page": "/sfd0501/entry-12986346763.html",
       "screenPageViews": "17",
-      "activeUsers": "15"
+      "activeUsers": "16"
     },
     {
-      "page": "/sfd0501/entry-12984512324.html",
+      "page": "/sfd0501/entry-12986347026.html",
       "screenPageViews": "16",
       "activeUsers": "11"
+    },
+    {
+      "page": "/sfd0501/page-2.html",
+      "screenPageViews": "16",
+      "activeUsers": "6"
+    },
+    {
+      "page": "/entry/2026/09/16/175531",
+      "screenPageViews": "15",
+      "activeUsers": "15"
     },
     {
       "page": "/entry/2026/12/05/114924",
@@ -144,9 +159,9 @@
       "activeUsers": "15"
     },
     {
-      "page": "/sfd0501/entry-12986347026.html",
-      "screenPageViews": "15",
-      "activeUsers": "9"
+      "page": "/entry/2026/10/24/121328",
+      "screenPageViews": "14",
+      "activeUsers": "14"
     },
     {
       "page": "/entry/2026/12/05/115938",
@@ -159,14 +174,34 @@
       "activeUsers": "12"
     },
     {
-      "page": "/sfd0501/entry-12983734526.html",
-      "screenPageViews": "12",
-      "activeUsers": "6"
+      "page": "/archive/2026",
+      "screenPageViews": "11",
+      "activeUsers": "11"
     },
     {
-      "page": "/categories/software/",
+      "page": "/archive/2026/10",
       "screenPageViews": "11",
-      "activeUsers": "2"
+      "activeUsers": "11"
+    },
+    {
+      "page": "/entry/2026/09/24/124123",
+      "screenPageViews": "11",
+      "activeUsers": "11"
+    },
+    {
+      "page": "/entry/2026/09/30/092501",
+      "screenPageViews": "11",
+      "activeUsers": "11"
+    },
+    {
+      "page": "/entry/2026/10/03/213122",
+      "screenPageViews": "11",
+      "activeUsers": "11"
+    },
+    {
+      "page": "/entry/2026/10/05/092559",
+      "screenPageViews": "11",
+      "activeUsers": "11"
     },
     {
       "page": "/entry/2026/10/18/201852",
@@ -179,6 +214,16 @@
       "activeUsers": "10"
     },
     {
+      "page": "/entry/2026/11/17/121500",
+      "screenPageViews": "10",
+      "activeUsers": "10"
+    },
+    {
+      "page": "/sfd0501/entry-12983734526.html",
+      "screenPageViews": "10",
+      "activeUsers": "4"
+    },
+    {
       "page": "/about",
       "screenPageViews": "9",
       "activeUsers": "9"
@@ -189,9 +234,34 @@
       "activeUsers": "9"
     },
     {
+      "page": "/archive/2026/10/27",
+      "screenPageViews": "9",
+      "activeUsers": "9"
+    },
+    {
+      "page": "/archive/2026/12/05",
+      "screenPageViews": "9",
+      "activeUsers": "9"
+    },
+    {
+      "page": "/entry/2026/09/16/175534",
+      "screenPageViews": "9",
+      "activeUsers": "9"
+    },
+    {
+      "page": "/entry/2026/09/16/175537",
+      "screenPageViews": "9",
+      "activeUsers": "9"
+    },
+    {
       "page": "/entry/2026/09/17/094413",
       "screenPageViews": "9",
       "activeUsers": "8"
+    },
+    {
+      "page": "/entry/2026/09/18/144205",
+      "screenPageViews": "9",
+      "activeUsers": "9"
     },
     {
       "page": "/entry/2026/09/20/212123",
@@ -204,19 +274,19 @@
       "activeUsers": "9"
     },
     {
-      "page": "/entry/2026/11/17/121500",
-      "screenPageViews": "9",
-      "activeUsers": "9"
-    },
-    {
       "page": "/posts/two-factor-auth-migration-guide/",
       "screenPageViews": "9",
       "activeUsers": "9"
     },
     {
-      "page": "/sfd0501/entry-12983697400.html",
+      "page": "/sfd0501/entry-12984512324.html",
       "screenPageViews": "9",
-      "activeUsers": "3"
+      "activeUsers": "5"
+    },
+    {
+      "page": "/sfd0501/reader.html",
+      "screenPageViews": "9",
+      "activeUsers": "5"
     },
     {
       "page": "/archive",
@@ -229,12 +299,27 @@
       "activeUsers": "7"
     },
     {
+      "page": "/entry/2026/09/17/094443",
+      "screenPageViews": "8",
+      "activeUsers": "8"
+    },
+    {
       "page": "/entry/2026/09/17/223238",
       "screenPageViews": "8",
       "activeUsers": "8"
     },
     {
+      "page": "/entry/2026/09/18/075054",
+      "screenPageViews": "8",
+      "activeUsers": "8"
+    },
+    {
       "page": "/entry/2026/09/30/142209",
+      "screenPageViews": "8",
+      "activeUsers": "8"
+    },
+    {
+      "page": "/entry/2026/10/01/144357",
       "screenPageViews": "8",
       "activeUsers": "8"
     },
@@ -249,9 +334,9 @@
       "activeUsers": "8"
     },
     {
-      "page": "/posts/mic-preamp-gain-compare-2026/",
+      "page": "/entry/2026/11/29/121240",
       "screenPageViews": "8",
-      "activeUsers": "8"
+      "activeUsers": "4"
     },
     {
       "page": "/sfd0501/entry-12984489443.html",
@@ -259,8 +344,8 @@
       "activeUsers": "3"
     },
     {
-      "page": "/sfd0501/entry-12984502731.html",
-      "screenPageViews": "8",
+      "page": "/archive/2026/11/29",
+      "screenPageViews": "7",
       "activeUsers": "7"
     },
     {
@@ -269,7 +354,27 @@
       "activeUsers": "7"
     },
     {
+      "page": "/entry/2026/09/18/124252",
+      "screenPageViews": "7",
+      "activeUsers": "7"
+    },
+    {
+      "page": "/entry/2026/09/24/124117",
+      "screenPageViews": "7",
+      "activeUsers": "7"
+    },
+    {
       "page": "/entry/2026/09/30/172203",
+      "screenPageViews": "7",
+      "activeUsers": "7"
+    },
+    {
+      "page": "/entry/2026/10/16/121422",
+      "screenPageViews": "7",
+      "activeUsers": "7"
+    },
+    {
+      "page": "/entry/2026/10/27/200930",
       "screenPageViews": "7",
       "activeUsers": "7"
     },
@@ -284,29 +389,34 @@
       "activeUsers": "7"
     },
     {
-      "page": "/entry/2026/11/29/121240",
-      "screenPageViews": "7",
-      "activeUsers": "3"
-    },
-    {
       "page": "/posts/green-cola-deep-dive-2026/",
       "screenPageViews": "7",
       "activeUsers": "6"
     },
     {
-      "page": "/sfd0501/entry-12982451423.html",
+      "page": "/sfd0501/entry-12983697400.html",
       "screenPageViews": "7",
+      "activeUsers": "1"
+    },
+    {
+      "page": "/entry/2026/09/21/012339",
+      "screenPageViews": "6",
       "activeUsers": "6"
     },
     {
-      "page": "/sfd0501/entry-12984777895.html",
-      "screenPageViews": "7",
-      "activeUsers": "7"
+      "page": "/entry/2026/10/01/092155",
+      "screenPageViews": "6",
+      "activeUsers": "6"
     },
     {
-      "page": "/sfd0501/reader.html",
-      "screenPageViews": "7",
-      "activeUsers": "4"
+      "page": "/entry/2026/10/16/201240",
+      "screenPageViews": "6",
+      "activeUsers": "6"
+    },
+    {
+      "page": "/entry/2026/10/23/202941",
+      "screenPageViews": "6",
+      "activeUsers": "6"
     },
     {
       "page": "/entry/2026/11/05/074835",
@@ -314,19 +424,9 @@
       "activeUsers": "5"
     },
     {
-      "page": "/sfd0501/entry-12983768235.html",
-      "screenPageViews": "6",
-      "activeUsers": "4"
-    },
-    {
-      "page": "/sfd0501/entry-12983785056.html",
+      "page": "/sfd0501/entry-12984502731.html",
       "screenPageViews": "6",
       "activeUsers": "5"
-    },
-    {
-      "page": "/sfd0501/entry-12984583346.html",
-      "screenPageViews": "6",
-      "activeUsers": "6"
     },
     {
       "page": "/archive/2026/11/05",
@@ -335,6 +435,16 @@
     },
     {
       "page": "/entry/2026/09/16/201704",
+      "screenPageViews": "5",
+      "activeUsers": "5"
+    },
+    {
+      "page": "/entry/2026/09/17/223241",
+      "screenPageViews": "5",
+      "activeUsers": "5"
+    },
+    {
+      "page": "/entry/2026/09/30/112243",
       "screenPageViews": "5",
       "activeUsers": "5"
     },
@@ -349,7 +459,22 @@
       "activeUsers": "5"
     },
     {
+      "page": "/entry/2026/10/15/131257",
+      "screenPageViews": "5",
+      "activeUsers": "5"
+    },
+    {
       "page": "/entry/2026/10/22/201353",
+      "screenPageViews": "5",
+      "activeUsers": "5"
+    },
+    {
+      "page": "/entry/2026/10/22/203106",
+      "screenPageViews": "5",
+      "activeUsers": "5"
+    },
+    {
+      "page": "/entry/2026/10/23/074329",
       "screenPageViews": "5",
       "activeUsers": "5"
     },
@@ -359,9 +484,24 @@
       "activeUsers": "5"
     },
     {
-      "page": "/sfd0501/entry-12983708433.html",
+      "page": "/entry/2026/11/25/201714",
       "screenPageViews": "5",
-      "activeUsers": "2"
+      "activeUsers": "5"
+    },
+    {
+      "page": "/entry/2026/11/28/121845",
+      "screenPageViews": "5",
+      "activeUsers": "5"
+    },
+    {
+      "page": "/sfd0501/entry-12981847669.html",
+      "screenPageViews": "5",
+      "activeUsers": "5"
+    },
+    {
+      "page": "/sfd0501/entry-12984777895.html",
+      "screenPageViews": "5",
+      "activeUsers": "5"
     },
     {
       "page": "/sfd0501/popularrecentlist.html",
@@ -379,17 +519,7 @@
       "activeUsers": "4"
     },
     {
-      "page": "/entry/2026/09/17/223241",
-      "screenPageViews": "4",
-      "activeUsers": "4"
-    },
-    {
       "page": "/entry/2026/09/20/232111",
-      "screenPageViews": "4",
-      "activeUsers": "4"
-    },
-    {
-      "page": "/entry/2026/09/30/112243",
       "screenPageViews": "4",
       "activeUsers": "4"
     },
@@ -409,9 +539,9 @@
       "activeUsers": "4"
     },
     {
-      "page": "/entry/2026/11/28/121845",
+      "page": "/entry/2026/11/29/101115",
       "screenPageViews": "4",
-      "activeUsers": "4"
+      "activeUsers": "3"
     },
     {
       "page": "/entry/2026/12/02/212239",
@@ -429,154 +559,24 @@
       "activeUsers": "4"
     },
     {
+      "page": "/posts/splice-create-daw-workflow-guide-2026/",
+      "screenPageViews": "4",
+      "activeUsers": "4"
+    },
+    {
       "page": "/posts/teenage-engineering-op1-synth-essay-2026/",
       "screenPageViews": "4",
       "activeUsers": "4"
     },
     {
-      "page": "/posts/yubikey-security-key-backup-guide-2026/",
+      "page": "/sfd0501/entry-12982451423.html",
       "screenPageViews": "4",
       "activeUsers": "3"
-    },
-    {
-      "page": "/sfd0501/entry-12981847669.html",
-      "screenPageViews": "4",
-      "activeUsers": "4"
-    },
-    {
-      "page": "/sfd0501/entry-12982217087.html",
-      "screenPageViews": "4",
-      "activeUsers": "4"
-    },
-    {
-      "page": "/sfd0501/entry-12982393451.html",
-      "screenPageViews": "4",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/sfd0501/entry-12982760061.html",
-      "screenPageViews": "4",
-      "activeUsers": "4"
     },
     {
       "page": "/sfd0501/entry-12982860591.html",
       "screenPageViews": "4",
       "activeUsers": "4"
-    },
-    {
-      "page": "/sfd0501/entry-12985314209.html",
-      "screenPageViews": "4",
-      "activeUsers": "4"
-    },
-    {
-      "page": "/sfd0501/page-3.html",
-      "screenPageViews": "4",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/archive/2026/10/23",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/entry/2026/09/17/094433",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/entry/2026/09/17/223228",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/entry/2026/09/24/232320",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/entry/2026/10/03/132101",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/entry/2026/10/03/152106",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/entry/2026/10/03/192950",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/entry/2026/10/27/074220",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/entry/2026/10/27/121118",
-      "screenPageViews": "3",
-      "activeUsers": "2"
-    },
-    {
-      "page": "/entry/2026/11/18/121402",
-      "screenPageViews": "3",
-      "activeUsers": "2"
-    },
-    {
-      "page": "/entry/2026/11/29/101115",
-      "screenPageViews": "3",
-      "activeUsers": "2"
-    },
-    {
-      "page": "/entry/2026/12/03/124857",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/posts/hugo-build-time-measure-2026/",
-      "screenPageViews": "3",
-      "activeUsers": "2"
-    },
-    {
-      "page": "/posts/logic-pro-13-ai-assistant-drum-split-2026/",
-      "screenPageViews": "3",
-      "activeUsers": "1"
-    },
-    {
-      "page": "/posts/splice-create-daw-workflow-guide-2026/",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/posts/taiwan-india-whisky-climate-2026/",
-      "screenPageViews": "3",
-      "activeUsers": "1"
-    },
-    {
-      "page": "/sfd0501/entry-12982391957.html",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/sfd0501/entry-12982392138.html",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/sfd0501/entry-12982479092.html",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/sfd0501/entry-12982653114.html",
-      "screenPageViews": "3",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/sfd0501/entry-12982684053.html",
-      "screenPageViews": "3",
-      "activeUsers": "3"
     }
   ],
   "invalid_page_paths": [],
