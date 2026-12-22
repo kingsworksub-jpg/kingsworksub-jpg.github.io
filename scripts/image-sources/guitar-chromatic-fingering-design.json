@@ -1,0 +1,16 @@
+{
+ "/images/guitar-chromatic/img1.png": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Classical_Guitar_two_views.jpg/960px-Classical_Guitar_two_views.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Classical_Guitar_two_views.jpg",
+  "license": "CC BY-SA 2.0 de",
+  "author": "Martin Möller",
+  "title": ""
+ },
+ "/images/guitar-chromatic/img2.png": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Guitar_May_2009-1.jpg/960px-Guitar_May_2009-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Guitar_May_2009-1.jpg",
+  "license": "CC BY 3.0",
+  "author": "Alvesgaspar (talk)",
+  "title": ""
+ }
+}
