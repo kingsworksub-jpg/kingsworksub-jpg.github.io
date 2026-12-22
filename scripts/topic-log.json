@@ -5565,6 +5565,15 @@
    "reason": "stage 3 (opencode/deepseek-v4.1-flash-free) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-22T18:15:24+09:00"
+  },
+  {
+   "id": "2026w49-016",
+   "category": "sakeware",
+   "theme": "冬の晩酌を彩る錫器のぐい呑み選び、熱伝導の速さと口当たりの丸さ",
+   "status": "failed",
+   "reason": "Research tools and sources failed repeatedly during automated cron run.",
+   "engine": "gemini",
+   "at": "2026-12-22T20:07:40+09:00"
   }
  ]
 }
