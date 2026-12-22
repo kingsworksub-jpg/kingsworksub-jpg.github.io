@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:45:46+09:00",
+ "updated": "2026-12-22T17:46:11+09:00",
  "items": [
   {
    "category": "gear",
@@ -20578,10 +20578,10 @@
    },
    "source_of_idea": "news",
    "id": "2026w50-004",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-09",
    "retry": 1,
-   "claimed_at": "2026-12-09T17:32:44+09:00",
+   "claimed_at": "2026-12-22T17:46:11+09:00",
    "channel": "ameba",
    "platforms": [
     "ameba"
