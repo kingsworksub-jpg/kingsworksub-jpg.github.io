@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:46:11+09:00",
+ "updated": "2026-12-22T18:05:43+09:00",
  "items": [
   {
    "category": "gear",
@@ -19892,9 +19892,18 @@
    },
    "source_of_idea": "search",
    "id": "2026w49-009",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-05",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-22T18:05:43+09:00",
+   "channel": "ameba",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "content_dir": "culture",
+   "slot_time": "17:30",
+   "slot_label": "夕: 機材レビュー/学習体験談"
   },
   {
    "category": "drink",
@@ -20578,7 +20587,7 @@
    },
    "source_of_idea": "news",
    "id": "2026w50-004",
-   "status": "in_progress",
+   "status": "rejected",
    "created": "2026-12-09",
    "retry": 1,
    "claimed_at": "2026-12-22T17:46:11+09:00",
@@ -20590,7 +20599,7 @@
    "content_dir": "culture",
    "slot_time": "17:30",
    "slot_label": "夕: 機材レビュー/学習体験談",
-   "last_error": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up"
+   "last_error": "既存記事 macallan-harmony-phoenix-honey-orchid（2026-12-09公開・同じ商品と同じ切り口）と重複"
   },
   {
    "category": "drink",
