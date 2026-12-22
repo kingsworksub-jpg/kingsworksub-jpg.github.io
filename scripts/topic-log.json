@@ -5556,6 +5556,15 @@
    "status": "rejected",
    "reason": "既存記事 macallan-harmony-phoenix-honey-orchid（2026-12-09公開・同じ商品と同じ切り口）と重複",
    "at": "2026-12-22T18:05:37+09:00"
+  },
+  {
+   "id": "2026w49-009",
+   "category": "whisky",
+   "theme": "ウイスキーのテイスティンググラス、形で香りはどう変わるか",
+   "status": "failed",
+   "reason": "stage 3 (opencode/deepseek-v4.1-flash-free) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-22T18:15:24+09:00"
   }
  ]
 }
