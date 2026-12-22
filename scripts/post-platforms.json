@@ -3980,5 +3980,32 @@
   "ameba_entry": null,
   "needs_manual_review": null,
   "updated_at": "2026-12-10T23:29:32+09:00"
+ },
+ "color-temperature-led-guide": {
+  "title": "電球色と昼光色、部屋の色温度を時間帯で切り替える",
+  "platforms": [
+   "github",
+   "note"
+  ],
+  "hatena_entry": null,
+  "hatena_series": null,
+  "hatena_series_no": null,
+  "note_key": "na7418a3ac4dd",
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-22T09:00:14+09:00"
+ },
+ "room-co2-ventilation-1000ppm": {
+  "title": "室内のCO2濃度を記録して換気のタイミングを決める手順",
+  "platforms": [
+   "github"
+  ],
+  "hatena_entry": null,
+  "hatena_series": null,
+  "hatena_series_no": null,
+  "note_key": null,
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-22T09:00:09+09:00"
  }
 }
