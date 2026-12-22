@@ -5530,6 +5530,15 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-22T08:31:56+09:00"
+  },
+  {
+   "id": "2026w49-003",
+   "category": "gear",
+   "theme": "Arturia KeyLab Essential mk3、49鍵と61鍵の違いを寸法と画面で見る",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-22T17:43:56+09:00"
   }
  ]
 }

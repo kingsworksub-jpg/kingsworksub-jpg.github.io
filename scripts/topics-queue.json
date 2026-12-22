@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:00:57+09:00",
+ "updated": "2026-12-22T17:43:56+09:00",
  "items": [
   {
    "category": "gear",
@@ -19507,9 +19507,9 @@
    },
    "source_of_idea": "gap",
    "id": "2026w49-003",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-12-01",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-22T12:00:57+09:00",
    "channel": "hatena",
    "platforms": [
@@ -19518,7 +19518,8 @@
    "canonical_platform": "hatena",
    "content_dir": "reviews",
    "slot_time": "12:00",
-   "slot_label": "昼: テック/ソフト/制作環境"
+   "slot_label": "昼: テック/ソフト/制作環境",
+   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (failed); cleaned up"
   },
   {
    "category": "learning",
