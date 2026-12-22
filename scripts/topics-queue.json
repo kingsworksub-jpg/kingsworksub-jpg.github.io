@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:15:24+09:00",
+ "updated": "2026-12-22T20:00:34+09:00",
  "items": [
   {
    "category": "gear",
@@ -19892,18 +19892,18 @@
    },
    "source_of_idea": "search",
    "id": "2026w49-009",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-05",
    "retry": 1,
-   "claimed_at": "2026-12-22T18:05:43+09:00",
+   "claimed_at": "2026-12-22T20:00:34+09:00",
    "channel": "ameba",
    "platforms": [
     "ameba"
    ],
    "canonical_platform": "ameba",
    "content_dir": "culture",
-   "slot_time": "17:30",
-   "slot_label": "夕: 機材レビュー/学習体験談",
+   "slot_time": "20:00",
+   "slot_label": "夜: ファッション/飲料",
    "last_error": "stage 3 (opencode/deepseek-v4.1-flash-free) did not publish (failed); cleaned up"
   },
   {
