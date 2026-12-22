@@ -1,33 +1,35 @@
 {
- "updated": "2026-12-22T23:01:39+09:00",
+ "updated": "2026-12-22T23:23:25+09:00",
  "queue": {
-  "published": 242,
+  "published": 243,
   "rejected": 58,
   "approved": 44,
-  "deleted": 2,
-  "in_progress": 1
+  "deleted": 2
  },
- "today_posts": 2,
+ "today_posts": 3,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "failed 2026w49-016: Research tools and sources failed repeatedly during automated cron run.",
- "consecutive_failures": 4,
- "current_job": {
+ "last_result": "published desk-height-ergonomics-guide",
+ "consecutive_failures": 0,
+ "current_job": null,
+ "last_run": {
   "job": "blog-post",
   "label": "投稿",
-  "since": "2026-12-22T23:00:33+09:00",
-  "engine": "gemini"
- },
- "last_run": {
-  "job": "ppp-reconcile",
-  "label": "プラットフォーム同期",
   "state": "finished",
-  "at": "2026-12-22T23:00:26+09:00",
-  "engine": "none",
-  "detail": "{'slugs': 0, 'added': 0, 'removed': 0, 'errors': 0, 'flagged': 0}"
+  "at": "2026-12-22T23:23:25+09:00",
+  "engine": "gemini",
+  "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=failed: exit code 1"
  },
  "recent_runs": [
+  {
+   "job": "blog-post",
+   "label": "投稿",
+   "state": "finished",
+   "at": "2026-12-22T23:23:25+09:00",
+   "engine": "gemini",
+   "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=failed: exit code 1"
+  },
   {
    "job": "ppp-reconcile",
    "label": "プラットフォーム同期",
@@ -97,14 +99,6 @@
    "label": "Xフォローお礼DM",
    "state": "failed",
    "at": "2026-12-22T20:50:29+09:00",
-   "engine": "gemini",
-   "detail": "exit code 1:   - waiting for locator('[data-testid=\\'AppTabBar_Profile_Link\\']') to be visible"
-  },
-  {
-   "job": "x-reply",
-   "label": "X返信",
-   "state": "failed",
-   "at": "2026-12-22T20:30:29+09:00",
    "engine": "gemini",
    "detail": "exit code 1:   - waiting for locator('[data-testid=\\'AppTabBar_Profile_Link\\']') to be visible"
   }
