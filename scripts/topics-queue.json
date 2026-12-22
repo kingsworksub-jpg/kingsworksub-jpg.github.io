@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:01:39+09:00",
+ "updated": "2026-12-22T23:21:52+09:00",
  "items": [
   {
    "category": "gear",
@@ -17475,7 +17475,7 @@
     "total": 85
    },
    "id": "2026w48-034",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-11-27",
    "retry": 1,
    "claimed_at": "2026-12-22T23:01:39+09:00",
@@ -17487,7 +17487,9 @@
    "content_dir": "culture",
    "slot_time": "23:00",
    "slot_label": "就寝前: カルチャーエッセイ",
-   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "slug": "desk-height-ergonomics-guide",
+   "published_at": "2026-12-22T23:21:52+09:00"
   },
   {
    "category": "interior",

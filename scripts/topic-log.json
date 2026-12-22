@@ -5592,6 +5592,24 @@
    "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-22T21:36:40+09:00"
+  },
+  {
+   "id": "2026w48-034",
+   "category": "interior",
+   "theme": "デスクと椅子の高さは身長から決まる、姿勢を崩さない寸法の出し方",
+   "slug": "desk-height-ergonomics-guide",
+   "status": "published",
+   "url": "https://note.com/shining_finger01",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "canonical_url": "https://note.com/shining_finger01",
+   "hatena_entry": null,
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-22T23:21:52+09:00"
   }
  ]
 }
