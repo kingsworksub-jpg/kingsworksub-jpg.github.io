@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:50:50+09:00",
+ "updated": "2026-12-23T07:51:03+09:00",
  "queue": {
   "published": 244,
   "rejected": 58,
@@ -12,21 +12,24 @@
  "pending_requests": 0,
  "last_result": "published guitar-chromatic-fingering-design",
  "consecutive_failures": 0,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "blog-post",
   "label": "投稿",
-  "since": "2026-12-23T07:30:03+09:00",
-  "engine": "gemini"
- },
- "last_run": {
-  "job": "blog-consulting",
-  "label": "blog-consulting",
   "state": "finished",
-  "at": "2026-12-23T07:28:19+09:00",
+  "at": "2026-12-23T07:51:03+09:00",
   "engine": "gemini",
-  "detail": "[ok] dashboard: C:\\Users\\norio\\my-github-blog\\xaccounting-reports.html | deploy: } | verify: }"
+  "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=finished: - **ステータス**: キューからクレームし、リサーチ、生成、画像取得、バリデーション、noteへの下書き・投稿連携、完了記録のプッシュまで正常に完了しました。"
  },
  "recent_runs": [
+  {
+   "job": "blog-post",
+   "label": "投稿",
+   "state": "finished",
+   "at": "2026-12-23T07:51:03+09:00",
+   "engine": "gemini",
+   "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=finished: - **ステータス**: キューからクレームし、リサーチ、生成、画像取得、バリデーション、noteへの下書き・投稿連携、完了記録のプッシュまで正常に完了しました。"
+  },
   {
    "job": "blog-consulting",
    "label": "blog-consulting",
@@ -96,14 +99,6 @@
    "label": "Xフォローお礼DM",
    "state": "failed",
    "at": "2026-12-23T05:50:28+09:00",
-   "engine": "gemini",
-   "detail": "exit code 1:   - waiting for locator('[data-testid=\\'AppTabBar_Profile_Link\\']') to be visible"
-  },
-  {
-   "job": "x-reply",
-   "label": "X返信",
-   "state": "failed",
-   "at": "2026-12-23T05:30:29+09:00",
    "engine": "gemini",
    "detail": "exit code 1:   - waiting for locator('[data-testid=\\'AppTabBar_Profile_Link\\']') to be visible"
   }
