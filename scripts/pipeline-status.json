@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:20:02+09:00",
+ "updated": "2026-12-23T10:20:29+09:00",
  "queue": {
   "published": 244,
   "rejected": 58,
@@ -12,21 +12,24 @@
  "pending_requests": 0,
  "last_result": "published guitar-chromatic-fingering-design",
  "consecutive_failures": 0,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "x-follow-dm",
   "label": "Xフォローお礼DM",
-  "since": "2026-12-23T10:20:02+09:00",
-  "engine": "gemini"
- },
- "last_run": {
-  "job": "x-reply",
-  "label": "X返信",
   "state": "failed",
-  "at": "2026-12-23T10:00:50+09:00",
+  "at": "2026-12-23T10:20:29+09:00",
   "engine": "gemini",
   "detail": "exit code 1:  visible"
  },
  "recent_runs": [
+  {
+   "job": "x-follow-dm",
+   "label": "Xフォローお礼DM",
+   "state": "failed",
+   "at": "2026-12-23T10:20:29+09:00",
+   "engine": "gemini",
+   "detail": "exit code 1:  visible"
+  },
   {
    "job": "x-reply",
    "label": "X返信",
@@ -98,14 +101,6 @@
    "at": "2026-12-23T08:00:22+09:00",
    "engine": "none",
    "detail": "{'slugs': 0, 'added': 0, 'removed': 0, 'errors': 0, 'flagged': 0}"
-  },
-  {
-   "job": "x-reply",
-   "label": "X返信",
-   "state": "failed",
-   "at": "2026-12-23T07:57:30+09:00",
-   "engine": "gemini",
-   "detail": "exit code 1:  visible"
   }
  ],
  "engine_post": "gemini",
