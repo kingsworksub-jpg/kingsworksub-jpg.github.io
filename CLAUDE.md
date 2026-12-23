@@ -1402,6 +1402,7 @@ note.com には投稿用の公開 API がなく（はてなブログは AtomPub 
 | 銀幕に息づく即興の輪郭――『Round Midnight』『Bird』『Whiplash』に見る実録と創作の境界 | https://note.com/shining_finger01/n/n129c69a8a1ad | `n129c69a8a1ad` | **公開済(2026-11-18・note専用)** |
 | 12月に第九が鳴るまで、1918年の徳島から1万人の合唱へ | https://note.com/shining_finger01/n/na48ef4b73c19 | `na48ef4b73c19` | **公開済(2026-11-16・note専用)** |
 | 冬の朝、かじかむ手で木製のトグルを紐に通す。海軍の防寒着が街の日常着になるまで | https://note.com/shining_finger01/n/n6e9215c401a0 | `n6e9215c401a0` | **公開済(2026-12-02・note専用)** |
+| 『千と千尋の神隠し』を読み解く、湯屋の建築的着想と名前をめぐる掟 | https://note.com/shining_finger01/n/n458210d703f9 | `n458210d703f9` | **公開済(2026-12-23・note専用)** |
 
 **変換・投稿の追加仕様(2026-10-01)**:
 - `convert-to-note.py` は figure のクレジットが `<figcaption>` の内側・直後どちらでも画像を拾う(以前は直後にある形式の図版を丸ごと削除していた)。画像を `<a href="https://www.amazon...">` で包んだ図版は、画像の後に `Amazonで見る: URL` の行を足す(note は画像にリンクを付けられないため)。

@@ -1,17 +1,16 @@
 {
- "updated": "2026-12-23T21:31:51+09:00",
+ "updated": "2026-12-23T21:59:42+09:00",
  "queue": {
-  "published": 246,
+  "published": 247,
   "rejected": 60,
   "approved": 38,
-  "deleted": 2,
-  "in_progress": 1
+  "deleted": 2
  },
- "today_posts": 4,
+ "today_posts": 5,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "published ice-shape-melting-speed",
+ "last_result": "published spirited-away-bathhouse-world-rules",
  "consecutive_failures": 0,
  "current_job": {
   "job": "blog-post",
