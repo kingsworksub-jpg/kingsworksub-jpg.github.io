@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:14:58+09:00",
+ "updated": "2026-12-23T20:16:09+09:00",
  "items": [
   {
    "category": "gear",
@@ -16753,10 +16753,10 @@
     "total": 89
    },
    "id": "2026w48-022",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-27",
    "retry": 1,
-   "claimed_at": "2026-12-23T20:01:15+09:00",
+   "claimed_at": "2026-12-23T20:16:09+09:00",
    "channel": "hatena",
    "platforms": [
     "hatena"
