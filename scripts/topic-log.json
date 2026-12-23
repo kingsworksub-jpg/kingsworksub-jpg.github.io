@@ -5725,6 +5725,15 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-23T21:59:42+09:00"
+  },
+  {
+   "id": "2026w48-017",
+   "category": "fashion",
+   "theme": "ニット帽の形と素材、ウールとアクリルで何が違うのか",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-24T07:30:14+09:00"
   }
  ]
 }
