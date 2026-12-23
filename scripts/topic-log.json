@@ -5645,6 +5645,32 @@
    "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-23T17:43:18+09:00"
+  },
+  {
+   "id": "2026w49-011",
+   "category": "sakeware",
+   "theme": "九谷焼のぐい呑み、五彩と金襴手の違い",
+   "status": "rejected",
+   "reason": "oc_research timeout",
+   "at": "2026-12-23T17:48:06+09:00"
+  },
+  {
+   "id": "2026w48-042",
+   "category": "drink-hack",
+   "theme": "開けたウイスキーの酸化、ボトル内の空気をどう減らすか",
+   "slug": "whisky-oxidation-prevention-2026",
+   "status": "published",
+   "url": "https://ameblo.jp/sfd0501/",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "canonical_url": "https://ameblo.jp/sfd0501/",
+   "hatena_entry": null,
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-23T17:59:06+09:00"
   }
  ]
 }
