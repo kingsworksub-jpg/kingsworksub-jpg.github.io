@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:30:14+09:00",
+ "updated": "2026-12-24T07:30:30+09:00",
  "items": [
   {
    "category": "gear",
@@ -16579,18 +16579,18 @@
     "total": 85
    },
    "id": "2026w48-019",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-27",
    "retry": 1,
-   "claimed_at": "2026-12-08T21:30:24+09:00",
+   "claimed_at": "2026-12-24T07:30:30+09:00",
    "channel": "note",
    "platforms": [
     "note"
    ],
    "canonical_platform": "note",
    "content_dir": "culture",
-   "slot_time": "21:30",
-   "slot_label": "夜ピーク: ウイスキー/音楽/酒器",
+   "slot_time": "07:30",
+   "slot_label": "朝: 検証メモ/個人備忘録",
    "last_error": "stage 1 (google/gemini-3.5-flash#high) did not publish (failed); cleaned up"
   },
   {
