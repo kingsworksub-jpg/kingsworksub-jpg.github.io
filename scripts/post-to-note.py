@@ -139,18 +139,18 @@ def exit_image_caption(page):
         cap.scroll_into_view_if_needed(timeout=5000)
         page.wait_for_timeout(250)
         cap.click()
-        page.wait_for_timeout(450)
+        page.wait_for_timeout(300)
     except Exception as e:  # noqa: BLE001
         print(f"    [warn] figcaption のクリック失敗: {e}")
         return False
 
     page.keyboard.press("Escape")
-    page.wait_for_timeout(300)
+    page.wait_for_timeout(100)
     for _ in range(2):
         page.keyboard.press("Enter")
-        page.wait_for_timeout(300)
+        page.wait_for_timeout(100)
     page.keyboard.press("Backspace")   # 図版直下の空 <p> を潰す
-    page.wait_for_timeout(300)
+    page.wait_for_timeout(100)
 
     escaped = page.evaluate("""() => {
         const s = window.getSelection();
@@ -639,6 +639,9 @@ def publish_note(page, timeout=120):
     1段目だけで止めると公開されないので、2段目まで実行する。
     公開済みarticle では 1段目のボタンが「更新する」になる。
     """
+    # 内部のデフォルトタイムアウトを 300秒 に引き上げ
+    if timeout == 120:
+        timeout = 300
     # 現在の下書きkey（編集URLから取り出す）
     # key は "n" 始まり（例 n0893de9eb19f）なので [a-z0-9] で拾う
     m = re.search(r"/notes/([a-z0-9]{12,})", page.url)
