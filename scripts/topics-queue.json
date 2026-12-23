@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:02:49+09:00",
+ "updated": "2026-12-23T12:02:55+09:00",
  "items": [
   {
    "category": "gear",
@@ -19659,9 +19659,18 @@
    },
    "source_of_idea": "search",
    "id": "2026w49-005",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-05",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-23T12:02:55+09:00",
+   "channel": "hatena",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "content_dir": "culture",
+   "slot_time": "12:00",
+   "slot_label": "昼: テック/ソフト/制作環境"
   },
   {
    "category": "software",
