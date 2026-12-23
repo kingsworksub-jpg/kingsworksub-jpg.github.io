@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:31:44+09:00",
+ "updated": "2026-12-23T20:32:58+09:00",
  "queue": {
   "published": 246,
   "rejected": 60,
@@ -12,21 +12,24 @@
  "pending_requests": 0,
  "last_result": "published ice-shape-melting-speed",
  "consecutive_failures": 0,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "blog-post",
   "label": "投稿",
-  "since": "2026-12-23T20:00:56+09:00",
-  "engine": "gemini"
- },
- "last_run": {
-  "job": "ppp-reconcile",
-  "label": "プラットフォーム同期",
   "state": "finished",
-  "at": "2026-12-23T20:00:52+09:00",
-  "engine": "none",
-  "detail": "{'slugs': 0, 'added': 0, 'removed': 0, 'errors': 0, 'flagged': 0}"
+  "at": "2026-12-23T20:32:58+09:00",
+  "engine": "gemini",
+  "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=failed: exit code 1 | stage3 opencode/deepseek-v4.1-flash-free=failed: exit code 1 | stage4 opencode/iceman-free=finished: - 検査・画像取得・OGP・hugo_build・distribution plan は通過。GitHub配信なし（platforms=[hatena]）。X投"
  },
  "recent_runs": [
+  {
+   "job": "blog-post",
+   "label": "投稿",
+   "state": "finished",
+   "at": "2026-12-23T20:32:58+09:00",
+   "engine": "gemini",
+   "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=failed: exit code 1 | stage3 opencode/deepseek-v4.1-flash-free=failed: exit code 1 | stage4 opencode/iceman-free=finished: - 検査・画像取得・OGP・hugo_build・distribution plan は通過。GitHub配信なし（platforms=[hatena]）。X投"
+  },
   {
    "job": "ppp-reconcile",
    "label": "プラットフォーム同期",
@@ -98,14 +101,6 @@
    "at": "2026-12-23T18:00:13+09:00",
    "engine": "gemini",
    "detail": "exit code 1:  visible"
-  },
-  {
-   "job": "blog-post",
-   "label": "投稿",
-   "state": "finished",
-   "at": "2026-12-23T17:59:17+09:00",
-   "engine": "gemini",
-   "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=finished: - 配信先: Ameba (`https://ameblo.jp/sfd0501/`)"
   }
  ],
  "engine_post": "gemini",
