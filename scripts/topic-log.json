@@ -5734,6 +5734,15 @@
    "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-24T07:30:14+09:00"
+  },
+  {
+   "id": "2026w48-019",
+   "category": "jazz",
+   "theme": "Michael Gilesのリズム感、King Crimson初期の拍を組み立てたドラマー",
+   "status": "failed",
+   "reason": "Generation quota/validation failed across all models",
+   "engine": "gemini",
+   "at": "2026-12-24T07:37:12+09:00"
   }
  ]
 }
