@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:59:42+09:00",
+ "updated": "2026-12-23T23:00:53+09:00",
  "items": [
   {
    "category": "gear",
@@ -16458,9 +16458,18 @@
     "total": 98
    },
    "id": "2026w48-017",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-23T23:00:53+09:00",
+   "channel": "note",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "content_dir": "culture",
+   "slot_time": "23:00",
+   "slot_label": "就寝前: 検証メモ/個人備忘録(隔日)"
   },
   {
    "category": "fashion",
