@@ -5628,6 +5628,14 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-23T07:50:50+09:00"
+  },
+  {
+   "id": "2026w48-001",
+   "category": "drink-lab",
+   "theme": "エナジードリンクのカフェイン量を比べる、1日400mgの目安と表示の読み方",
+   "status": "rejected",
+   "reason": "oc_research timed out or failed across all models",
+   "at": "2026-12-23T12:02:49+09:00"
   }
  ]
 }
