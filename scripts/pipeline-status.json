@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:00:35+09:00",
+ "updated": "2026-12-24T04:01:11+09:00",
  "queue": {
   "published": 247,
   "rejected": 60,
@@ -13,21 +13,24 @@
  "pending_requests": 0,
  "last_result": "published spirited-away-bathhouse-world-rules",
  "consecutive_failures": 0,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "topic-topup",
   "label": "ネタ補充",
-  "since": "2026-12-24T04:00:35+09:00",
-  "engine": "big-pickle"
- },
- "last_run": {
-  "job": "x-reply",
-  "label": "X返信",
   "state": "failed",
-  "at": "2026-12-24T04:00:28+09:00",
-  "engine": "gemini",
-  "detail": "exit code 1:  visible"
+  "at": "2026-12-24T04:01:11+09:00",
+  "engine": "big-pickle",
+  "detail": "stage1 opencode/big-pickle=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=failed: exit code 1 | stage3 google/gemini-flash-latest=failed: exit code 1 | stage4 opencode/deepseek-v4.1-flash-free=failed: exit code 1"
  },
  "recent_runs": [
+  {
+   "job": "topic-topup",
+   "label": "ネタ補充",
+   "state": "failed",
+   "at": "2026-12-24T04:01:11+09:00",
+   "engine": "big-pickle",
+   "detail": "stage1 opencode/big-pickle=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=failed: exit code 1 | stage3 google/gemini-flash-latest=failed: exit code 1 | stage4 opencode/deepseek-v4.1-flash-free=failed: exit code 1"
+  },
   {
    "job": "x-reply",
    "label": "X返信",
@@ -97,14 +100,6 @@
    "label": "X返信",
    "state": "failed",
    "at": "2026-12-24T01:45:28+09:00",
-   "engine": "gemini",
-   "detail": "exit code 1:  visible"
-  },
-  {
-   "job": "x-follow-dm",
-   "label": "Xフォローお礼DM",
-   "state": "failed",
-   "at": "2026-12-24T01:20:29+09:00",
    "engine": "gemini",
    "detail": "exit code 1:  visible"
   }
