@@ -903,6 +903,7 @@ Ameba の `ameba-auto-engage.py` と同じ方式を note / はてなにも追加
 
 | 記事 | はてなブログURL | Entry ID(更新に必要) |
 |---|---|---|
+| 氷の形で変わる溶けにくさ、角氷・球氷・クラッシュアイスの選び分け | https://kinbro.hatenablog.com/entry/2026/12/23/202959 | 14729835035359422066 |
 | 赤ワイン750mlに香辛料は何粒、ホットワインの配合を数字で組み立てる | https://kinbro.hatenablog.com/entry/2026/12/05/120900 | 14729835035348879106 |
 | 金属板の響きから4本マレットへ、ヴィブラフォンがジャズの主役になるまで | https://kinbro.hatenablog.com/entry/2026/12/05/115938 | 14729835035348875209 |
 | Sunoの集団訴訟にThe Chicksら16人、AI音楽の争点は著作権の外へ広がった | https://kinbro.hatenablog.com/entry/2026/12/05/114924 | 14729835035348861556 |
@@ -1336,6 +1337,7 @@ note.com には投稿用の公開 API がなく（はてなブログは AtomPub 
 
 | 記事 | note 公開URL | 下書きkey | 状態 |
 |---|---|---|---|
+| 身長で決めるデスクと椅子の高さ、無理のない姿勢をつくる寸法の考え方 | https://note.com/shining_finger01 | - | **公開済(2026-12-22・note専用)** |
 | 新雪が音を飲み込む朝、雪面と気温が静けさを作る仕組み | https://note.com/shining_finger01/n/n7c8b0f5b0a47 | `n7c8b0f5b0a47` | **公開済(2026-12-05)** |
 | 冬の朝、かじかむ手で木製のトグルを紐に通す。海軍の防寒着が街の日常着になるまで | https://note.com/shining_finger01/n/n6e9215c401a0 | `n6e9215c401a0` | **公開済(2026-12-02)** |
 | ハードバップとブルー・ノート黄金時代 | https://note.com/shining_finger01/n/n4551a5b4bb6d | `n4551a5b4bb6d` | **公開済(2026-09-29)** |

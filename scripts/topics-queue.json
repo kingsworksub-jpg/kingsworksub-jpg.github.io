@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:16:09+09:00",
+ "updated": "2026-12-23T20:31:44+09:00",
  "items": [
   {
    "category": "gear",
@@ -16753,7 +16753,7 @@
     "total": 89
    },
    "id": "2026w48-022",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-11-27",
    "retry": 1,
    "claimed_at": "2026-12-23T20:16:09+09:00",
@@ -16765,7 +16765,9 @@
    "content_dir": "culture",
    "slot_time": "20:00",
    "slot_label": "夜: テック/ソフト/制作環境(隔日)",
-   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "slug": "ice-shape-melting-speed",
+   "published_at": "2026-12-23T20:31:44+09:00"
   },
   {
    "category": "music",

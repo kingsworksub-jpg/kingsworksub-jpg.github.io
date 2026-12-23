@@ -5680,6 +5680,24 @@
    "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-23T20:14:58+09:00"
+  },
+  {
+   "id": "2026w48-022",
+   "category": "drink-tools",
+   "theme": "氷の形で融解速度はどれだけ変わるか、製氷型を比べる",
+   "slug": "ice-shape-melting-speed",
+   "status": "published",
+   "url": "https://kinbro.hatenablog.com/entry/14729835035359422066",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "canonical_url": "https://kinbro.hatenablog.com/entry/14729835035359422066",
+   "hatena_entry": "14729835035359422066",
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-23T20:31:44+09:00"
   }
  ]
 }
