@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:37:12+09:00",
+ "updated": "2026-12-24T07:37:27+09:00",
  "queue": {
   "published": 247,
   "rejected": 61,
@@ -12,21 +12,24 @@
  "pending_requests": 0,
  "last_result": "failed 2026w48-019: Generation quota/validation failed across all models",
  "consecutive_failures": 2,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "blog-post",
   "label": "投稿",
-  "since": "2026-12-24T07:30:02+09:00",
-  "engine": "gemini"
- },
- "last_run": {
-  "job": "blog-consulting",
-  "label": "blog-consulting",
   "state": "finished",
-  "at": "2026-12-24T07:25:26+09:00",
+  "at": "2026-12-24T07:37:27+09:00",
   "engine": "gemini",
-  "detail": "[ok] dashboard: C:\\Users\\norio\\my-github-blog\\xaccounting-reports.html | deploy: } | verify: }"
+  "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=finished: ブログ記事の自動投稿処理を実行しましたが、今回のスロット（07:30 / note）で選ばれたネタ「Michael Gilesのリズム感」の生成において、モデルのAPI制限および検証エラー（文字数・重複画像）がすべてのモデルチェーンで発生したため、該当タスクを安全に `fail` ステータスへ移行させました。"
  },
  "recent_runs": [
+  {
+   "job": "blog-post",
+   "label": "投稿",
+   "state": "finished",
+   "at": "2026-12-24T07:37:27+09:00",
+   "engine": "gemini",
+   "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=finished: ブログ記事の自動投稿処理を実行しましたが、今回のスロット（07:30 / note）で選ばれたネタ「Michael Gilesのリズム感」の生成において、モデルのAPI制限および検証エラー（文字数・重複画像）がすべてのモデルチェーンで発生したため、該当タスクを安全に `fail` ステータスへ移行させました。"
+  },
   {
    "job": "blog-consulting",
    "label": "blog-consulting",
@@ -96,14 +99,6 @@
    "label": "Xフォローお礼DM",
    "state": "failed",
    "at": "2026-12-24T05:50:28+09:00",
-   "engine": "gemini",
-   "detail": "exit code 1:  visible"
-  },
-  {
-   "job": "x-reply",
-   "label": "X返信",
-   "state": "failed",
-   "at": "2026-12-24T05:30:28+09:00",
    "engine": "gemini",
    "detail": "exit code 1:  visible"
   }
