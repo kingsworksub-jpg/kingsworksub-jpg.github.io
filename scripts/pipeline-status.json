@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:20:03+09:00",
+ "updated": "2026-12-25T00:20:32+09:00",
  "queue": {
   "published": 248,
   "rejected": 62,
@@ -13,21 +13,24 @@
  "pending_requests": 0,
  "last_result": "published gerry-mulligan-chet-baker-cool-jazz-2026",
  "consecutive_failures": 0,
- "current_job": {
-  "job": "x-reply",
-  "label": "X返信",
-  "since": "2026-12-25T00:20:03+09:00",
-  "engine": "gemini"
- },
+ "current_job": null,
  "last_run": {
   "job": "x-reply",
   "label": "X返信",
   "state": "failed",
-  "at": "2026-12-24T22:55:41+09:00",
+  "at": "2026-12-25T00:20:32+09:00",
   "engine": "gemini",
   "detail": "exit code 1:  visible"
  },
  "recent_runs": [
+  {
+   "job": "x-reply",
+   "label": "X返信",
+   "state": "failed",
+   "at": "2026-12-25T00:20:32+09:00",
+   "engine": "gemini",
+   "detail": "exit code 1:  visible"
+  },
   {
    "job": "x-reply",
    "label": "X返信",
@@ -97,14 +100,6 @@
    "label": "X返信",
    "state": "failed",
    "at": "2026-12-24T19:46:50+09:00",
-   "engine": "gemini",
-   "detail": "exit code 1:  visible"
-  },
-  {
-   "job": "x-follow-dm",
-   "label": "Xフォローお礼DM",
-   "state": "failed",
-   "at": "2026-12-24T19:20:29+09:00",
    "engine": "gemini",
    "detail": "exit code 1:  visible"
   }
