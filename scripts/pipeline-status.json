@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:01:29+09:00",
+ "updated": "2026-12-24T10:01:40+09:00",
  "queue": {
   "published": 247,
   "rejected": 61,
@@ -12,21 +12,24 @@
  "pending_requests": 0,
  "last_result": "failed 2026w48-019: Generation quota/validation failed across all models",
  "consecutive_failures": 2,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "ppp-reconcile",
   "label": "プラットフォーム同期",
-  "since": "2026-12-24T10:01:29+09:00",
-  "engine": "none"
- },
- "last_run": {
-  "job": "x-follow-dm",
-  "label": "Xフォローお礼DM",
-  "state": "failed",
-  "at": "2026-12-24T09:35:30+09:00",
-  "engine": "gemini",
-  "detail": "exit code 1:  visible"
+  "state": "finished",
+  "at": "2026-12-24T10:01:40+09:00",
+  "engine": "none",
+  "detail": "{'slugs': 0, 'added': 0, 'removed': 0, 'errors': 0, 'flagged': 0}"
  },
  "recent_runs": [
+  {
+   "job": "ppp-reconcile",
+   "label": "プラットフォーム同期",
+   "state": "finished",
+   "at": "2026-12-24T10:01:40+09:00",
+   "engine": "none",
+   "detail": "{'slugs': 0, 'added': 0, 'removed': 0, 'errors': 0, 'flagged': 0}"
+  },
   {
    "job": "x-follow-dm",
    "label": "Xフォローお礼DM",
@@ -98,14 +101,6 @@
    "at": "2026-12-24T07:45:35+09:00",
    "engine": "gemini",
    "detail": "exit code 1:  visible"
-  },
-  {
-   "job": "blog-post",
-   "label": "投稿",
-   "state": "finished",
-   "at": "2026-12-24T07:37:27+09:00",
-   "engine": "gemini",
-   "detail": "stage1 google/gemini-flash-latest#high=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=finished: ブログ記事の自動投稿処理を実行しましたが、今回のスロット（07:30 / note）で選ばれたネタ「Michael Gilesのリズム感」の生成において、モデルのAPI制限および検証エラー（文字数・重複画像）がすべてのモデルチェーンで発生したため、該当タスクを安全に `fail` ステータスへ移行させました。"
   }
  ],
  "engine_post": "gemini",
