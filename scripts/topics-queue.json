@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:42:13+09:00",
+ "updated": "2026-12-25T04:06:07+09:00",
  "items": [
   {
    "category": "gear",
@@ -21138,6 +21138,165 @@
    "slot_label": "朝: 検証メモ/個人備忘録",
    "slug": "room-co2-ventilation-1000ppm",
    "published_at": "2026-12-22T08:31:56+09:00"
+  },
+  {
+   "category": "setup",
+   "new_category": null,
+   "theme": "6畳間のデスク配置と機材のレイアウト、スピーカーと机の距離が生む低音の精度",
+   "angle": "狭い空間でモニタースピーカーの特性を最大限に引き出すための具体的な机の向きと距離の割り出し方。",
+   "article_type": "guide",
+   "keywords": [
+    "宅録 デスク 配置",
+    "モニタースピーカー 6畳",
+    "DTM ルームアコースティック"
+   ],
+   "subjects": [
+    {
+     "name": "モニタースピーカー",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Studio_monitor",
+    "https://commons.wikimedia.org/wiki/File:MOTU_Audio_Interfaces_7849.jpg",
+    "https://commons.wikimedia.org/wiki/File:Universal_Audio_Apollo_Twin_-_High-Resolution_Interface_with_Realtime_UAD_Processing_-_2014_NAMM_Show.jpg"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/MOTU_Audio_Interfaces_7849.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:MOTU_Audio_Interfaces_7849.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Ashley Pomeroy"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Universal_Audio_Apollo_Twin_-_High-Resolution_Interface_with_Realtime_UAD_Processing_-_2014_NAMM_Show.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Universal_Audio_Apollo_Twin_-_High-Resolution_Interface_with_Realtime_UAD_Processing_-_2014_NAMM_Show.jpg",
+     "license": "CC BY-SA 2.0",
+     "author": "Brandon Daniel"
+    }
+   ],
+   "season": "1月",
+   "score": {
+    "novelty": 25,
+    "verifiable": 20,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 95
+   },
+   "source_of_idea": "calendar",
+   "id": "2026w52-002",
+   "status": "approved",
+   "created": "2026-12-25",
+   "retry": 0
+  },
+  {
+   "category": "software",
+   "new_category": null,
+   "theme": "Cubaseのコードトラックとアレンジトラックで楽曲の構成を5分で組み替える手順",
+   "angle": "制作途中の構成変更をスムーズに行うための、DAWの機能を使った効率的なアレンジの進め方。",
+   "article_type": "guide",
+   "keywords": [
+    "Cubase コードトラック",
+    "アレンジトラック 使い方",
+    "DAW 楽曲構成"
+   ],
+   "subjects": [
+    {
+     "name": "Cubase",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Steinberg",
+    "https://commons.wikimedia.org/wiki/File:AVID_Audio_Interface_(48964856277).jpg",
+    "https://commons.wikimedia.org/wiki/File:Audio-interface-tastcam-tdif-alesis-adat.jpg"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/AVID_Audio_Interface_%2848964856277%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:AVID_Audio_Interface_(48964856277).jpg",
+     "license": "CC BY 2.0",
+     "author": "David Podosek"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Audio-interface-tastcam-tdif-alesis-adat.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Audio-interface-tastcam-tdif-alesis-adat.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "Musicproducer"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 25,
+    "verifiable": 20,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 95
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w52-003",
+   "status": "approved",
+   "created": "2026-12-25",
+   "retry": 0
+  },
+  {
+   "category": "whisky",
+   "new_category": null,
+   "theme": "アイラモルトのピート香を紐解く、フェノール値と麦汁の仕込み水が生む違い",
+   "angle": "スモーキーさの指標となるフェノール値だけでは語れない、蒸溜所ごとの個性の源泉に迫る。",
+   "article_type": "deep-dive",
+   "keywords": [
+    "アイラウイスキー ピート",
+    "フェノール値 スコッチ",
+    "シングルモルト 違い"
+   ],
+   "subjects": [
+    {
+     "name": "アイラウイスキー",
+     "status": "current",
+     "amazon_asin": "B001TZHXG6"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scotch_whisky",
+    "https://commons.wikimedia.org/wiki/File:Focusrite_Scarlett_2i2,_2i4,_6i6_USB2.0_Audio_Interfaces_with_Focusrite_Mic_Preamps_-_2014_NAMM_Show_(by_Matt_Vanacoro).jpg",
+    "https://commons.wikimedia.org/wiki/File:Interface_audio_M-Audio_FireWire_Solo.jpg"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Focusrite_Scarlett_2i2%2C_2i4%2C_6i6_USB2.0_Audio_Interfaces_with_Focusrite_Mic_Preamps_-_2014_NAMM_Show_%28by_Matt_Vanacoro%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Focusrite_Scarlett_2i2,_2i4,_6i6_USB2.0_Audio_Interfaces_with_Focusrite_Mic_Preamps_-_2014_NAMM_Show_(by_Matt_Vanacoro).jpg",
+     "license": "CC BY 2.0",
+     "author": "Matt Vanacoro"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Interface_audio_M-Audio_FireWire_Solo.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Interface_audio_M-Audio_FireWire_Solo.jpg",
+     "license": "CC BY 2.0",
+     "author": "Nicolas Esposito"
+    }
+   ],
+   "season": "1月",
+   "score": {
+    "novelty": 25,
+    "verifiable": 20,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 10,
+    "total": 100
+   },
+   "source_of_idea": "calendar",
+   "id": "2026w52-004",
+   "status": "approved",
+   "created": "2026-12-25",
+   "retry": 0
   }
  ]
 }
