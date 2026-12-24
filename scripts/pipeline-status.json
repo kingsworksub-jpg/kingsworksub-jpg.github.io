@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:01:34+09:00",
+ "updated": "2026-12-25T00:20:03+09:00",
  "queue": {
   "published": 248,
   "rejected": 62,
@@ -14,9 +14,9 @@
  "last_result": "published gerry-mulligan-chet-baker-cool-jazz-2026",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-24T23:00:03+09:00",
+  "job": "x-reply",
+  "label": "X返信",
+  "since": "2026-12-25T00:20:03+09:00",
   "engine": "gemini"
  },
  "last_run": {
