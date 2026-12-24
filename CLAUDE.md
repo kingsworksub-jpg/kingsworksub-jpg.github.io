@@ -1337,7 +1337,7 @@ note.com には投稿用の公開 API がなく（はてなブログは AtomPub 
 
 | 記事 | note 公開URL | 下書きkey | 状態 |
 |---|---|---|---|
-| 身長で決めるデスクと椅子の高さ、無理のない姿勢をつくる寸法の考え方 | https://note.com/shining_finger01 | - | **公開済(2026-12-22・note専用)** |
+| Gerry MulliganとChet Bakerが描いた、西海岸クールジャズの輪郭 | https://note.com/shining_finger01/n/na7db5953140c | `na7db5953140c` | **公開済(2026-12-24・note専用)** |
 | 新雪が音を飲み込む朝、雪面と気温が静けさを作る仕組み | https://note.com/shining_finger01/n/n7c8b0f5b0a47 | `n7c8b0f5b0a47` | **公開済(2026-12-05)** |
 | 冬の朝、かじかむ手で木製のトグルを紐に通す。海軍の防寒着が街の日常着になるまで | https://note.com/shining_finger01/n/n6e9215c401a0 | `n6e9215c401a0` | **公開済(2026-12-02)** |
 | ハードバップとブルー・ノート黄金時代 | https://note.com/shining_finger01/n/n4551a5b4bb6d | `n4551a5b4bb6d` | **公開済(2026-09-29)** |
