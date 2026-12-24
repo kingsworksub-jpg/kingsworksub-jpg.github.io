@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:40:25+09:00",
+ "updated": "2026-12-24T17:41:02+09:00",
  "items": [
   {
    "category": "gear",
@@ -20354,9 +20354,9 @@
    },
    "source_of_idea": "search",
    "id": "2026w49-015",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-12-05",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-24T17:40:25+09:00",
    "channel": "ameba",
    "platforms": [
@@ -20365,7 +20365,8 @@
    "canonical_platform": "ameba",
    "content_dir": "culture",
    "slot_time": "17:30",
-   "slot_label": "夕: 機材レビュー/学習体験談"
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
   },
   {
    "category": "sakeware",
