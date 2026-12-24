@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:33:01+09:00",
+ "updated": "2026-12-24T22:55:12+09:00",
  "queue": {
   "published": 247,
   "rejected": 62,
@@ -14,9 +14,9 @@
  "last_result": "failed 2026w48-019: Generation quota/validation failed across all models",
  "consecutive_failures": 2,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-24T21:30:02+09:00",
+  "job": "x-reply",
+  "label": "X返信",
+  "since": "2026-12-24T22:55:12+09:00",
   "engine": "gemini"
  },
  "last_run": {
