@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:04:41+09:00",
+ "updated": "2026-12-24T22:33:01+09:00",
  "items": [
   {
    "category": "gear",
@@ -16710,9 +16710,18 @@
     "total": 82
    },
    "id": "2026w48-021",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-24T22:33:01+09:00",
+   "channel": "note",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "content_dir": "culture",
+   "slot_time": "23:00",
+   "slot_label": "就寝前: カルチャーエッセイ"
   },
   {
    "category": "drink-tools",
