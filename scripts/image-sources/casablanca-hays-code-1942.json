@@ -1,0 +1,16 @@
+{
+ "/images/casablanca/poster.jpg": {
+  "download": "https://live.staticflickr.com/65535/50067486577_d87680f667_b.jpg",
+  "page": "https://www.flickr.com/photos/72185053@N00/50067486577",
+  "license": "CC0 1.0",
+  "author": "Halloween HJB",
+  "title": ""
+ },
+ "/images/casablanca/gold.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/b/b3/CasablancaPoster-Gold.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CasablancaPoster-Gold.jpg",
+  "license": "Public domain",
+  "author": "Bill Gold",
+  "title": ""
+ }
+}

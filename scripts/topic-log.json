@@ -5788,6 +5788,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-24T23:08:13+09:00"
+  },
+  {
+   "id": "2026w48-028",
+   "category": "film",
+   "theme": "『カサブランカ』を作った検閲と難民、ハリウッドが戦時中に描いた理想",
+   "slug": "casablanca-hays-code-1942",
+   "status": "published",
+   "url": "https://note.com/shining_finger01/n/n863dd12ec985",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "canonical_url": "https://note.com/shining_finger01/n/n863dd12ec985",
+   "hatena_entry": null,
+   "note_key": "n863dd12ec985",
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-25T00:42:13+09:00"
   }
  ]
 }
