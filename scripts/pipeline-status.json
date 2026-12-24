@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:00:49+09:00",
+ "updated": "2026-12-24T19:20:03+09:00",
  "queue": {
   "published": 247,
   "rejected": 61,
@@ -12,7 +12,12 @@
  "pending_requests": 0,
  "last_result": "failed 2026w48-019: Generation quota/validation failed across all models",
  "consecutive_failures": 2,
- "current_job": null,
+ "current_job": {
+  "job": "x-follow-dm",
+  "label": "Xフォローお礼DM",
+  "since": "2026-12-24T19:20:03+09:00",
+  "engine": "gemini"
+ },
  "last_run": {
   "job": "ppp-reconcile",
   "label": "プラットフォーム同期",
