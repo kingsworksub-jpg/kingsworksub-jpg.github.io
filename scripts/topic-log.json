@@ -5806,6 +5806,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-25T00:42:13+09:00"
+  },
+  {
+   "id": "2026w48-031",
+   "category": "book",
+   "theme": "『グレート・ギャツビー』の1925年、 ジャズ・エイジ の華やかさと虚無",
+   "slug": "great-gatsby-1925-jazz-age",
+   "status": "published",
+   "url": "https://note.com/shining_finger01/n/na7db5953140c",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "canonical_url": "https://note.com/shining_finger01/n/na7db5953140c",
+   "hatena_entry": null,
+   "note_key": "na7db5953140c",
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-25T08:59:13+09:00"
   }
  ]
 }
