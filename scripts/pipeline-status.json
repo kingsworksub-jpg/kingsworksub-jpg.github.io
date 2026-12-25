@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:33:04+09:00",
+ "updated": "2026-12-25T19:00:02+09:00",
  "queue": {
   "published": 251,
   "rejected": 62,
@@ -14,10 +14,10 @@
  "last_result": "published room-monitor-placement-6tatami",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-25T17:30:29+09:00",
-  "engine": "gemini"
+  "job": "ppp-reconcile",
+  "label": "プラットフォーム同期",
+  "since": "2026-12-25T19:00:02+09:00",
+  "engine": "none"
  },
  "last_run": {
   "job": "x-reply",
