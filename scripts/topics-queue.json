@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:00:11+09:00",
+ "updated": "2026-12-25T13:01:35+09:00",
  "items": [
   {
    "category": "gear",
@@ -21190,9 +21190,18 @@
    },
    "source_of_idea": "calendar",
    "id": "2026w52-002",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-25",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-25T13:01:35+09:00",
+   "channel": "hatena",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "content_dir": "reviews",
+   "slot_time": "12:00",
+   "slot_label": "昼: テック/ソフト/制作環境"
   },
   {
    "category": "software",
