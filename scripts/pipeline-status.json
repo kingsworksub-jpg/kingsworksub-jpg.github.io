@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:03:03+09:00",
+ "updated": "2026-12-26T00:20:03+09:00",
  "queue": {
   "published": 253,
   "rejected": 62,
@@ -14,9 +14,9 @@
  "last_result": "published bookshelf-depth-dimension-2026",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-25T23:00:31+09:00",
+  "job": "x-reply",
+  "label": "X返信",
+  "since": "2026-12-26T00:20:03+09:00",
   "engine": "gemini"
  },
  "last_run": {
