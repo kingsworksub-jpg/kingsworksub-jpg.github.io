@@ -5896,6 +5896,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-25T21:52:04+09:00"
+  },
+  {
+   "id": "2026w48-037",
+   "category": "pc",
+   "theme": "USB-C充電器は100Wと140Wで何が違う、ノートPCの充電速度を測る",
+   "slug": "usb-c-charger-100w-vs-140w",
+   "status": "published",
+   "url": "https://kinbro.hatenablog.com/entry/2026/12/26/010902",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "canonical_url": "https://kinbro.hatenablog.com/entry/2026/12/26/010902",
+   "hatena_entry": "14729835035360596356",
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-26T01:17:07+09:00"
   }
  ]
 }

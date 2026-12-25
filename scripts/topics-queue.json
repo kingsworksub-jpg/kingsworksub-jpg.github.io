@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:03:03+09:00",
+ "updated": "2026-12-26T01:17:06+09:00",
  "items": [
   {
    "category": "gear",
@@ -17715,7 +17715,7 @@
     "total": 90
    },
    "id": "2026w48-037",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-11-27",
    "retry": 1,
    "claimed_at": "2026-12-26T00:03:03+09:00",
@@ -17727,7 +17727,9 @@
    "content_dir": "tech",
    "slot_time": "07:30",
    "slot_label": "朝: 検証メモ/個人備忘録",
-   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
+   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
+   "slug": "usb-c-charger-100w-vs-140w",
+   "published_at": "2026-12-26T01:17:06+09:00"
   },
   {
    "category": "dev",
