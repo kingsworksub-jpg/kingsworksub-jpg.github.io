@@ -5860,6 +5860,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-25T17:49:07+09:00"
+  },
+  {
+   "id": "2026w52-004",
+   "category": "whisky",
+   "theme": "アイラモルトのピート香を紐解く、フェノール値と麦汁の仕込み水が生む違い",
+   "slug": "islay-peat-phenols-2026",
+   "status": "published",
+   "url": "https://ameblo.jp/sfd0501/",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "canonical_url": "https://ameblo.jp/sfd0501/",
+   "hatena_entry": null,
+   "note_key": null,
+   "ameba_entry": "12986500000",
+   "engine": "gemini",
+   "at": "2026-12-25T19:18:01+09:00"
   }
  ]
 }
