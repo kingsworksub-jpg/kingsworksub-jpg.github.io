@@ -5878,6 +5878,24 @@
    "ameba_entry": "12986500000",
    "engine": "gemini",
    "at": "2026-12-25T19:18:01+09:00"
+  },
+  {
+   "id": "2026w48-060",
+   "category": "interior",
+   "theme": "本棚の奥行きは25cm、本と壁の無駄をなくす寸法",
+   "slug": "bookshelf-depth-dimension-2026",
+   "status": "published",
+   "url": "https://note.com/shining_finger01/n/nb773e17e8cd2",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "canonical_url": "https://note.com/shining_finger01/n/nb773e17e8cd2",
+   "hatena_entry": null,
+   "note_key": "nb773e17e8cd2",
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-25T21:52:04+09:00"
   }
  ]
 }
