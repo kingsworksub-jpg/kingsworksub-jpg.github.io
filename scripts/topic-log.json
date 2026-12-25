@@ -5842,6 +5842,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-25T09:00:11+09:00"
+  },
+  {
+   "id": "2026w52-002",
+   "category": "setup",
+   "theme": "6畳間のデスク配置と機材のレイアウト、スピーカーと机の距離が生む低音の精度",
+   "slug": "room-monitor-placement-6tatami",
+   "status": "published",
+   "url": "https://kinbro.hatenablog.com/entry/2026/12/25/173914",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "canonical_url": "https://kinbro.hatenablog.com/entry/2026/12/25/173914",
+   "hatena_entry": "14729835035360411147",
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-25T17:49:07+09:00"
   }
  ]
 }

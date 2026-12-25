@@ -1,17 +1,16 @@
 {
- "updated": "2026-12-25T17:30:29+09:00",
+ "updated": "2026-12-25T17:49:07+09:00",
  "queue": {
-  "published": 250,
+  "published": 251,
   "rejected": 62,
   "approved": 35,
-  "deleted": 2,
-  "in_progress": 1
+  "deleted": 2
  },
  "today_posts": 3,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "published great-gatsby-1925-jazz-age",
+ "last_result": "published room-monitor-placement-6tatami",
  "consecutive_failures": 0,
  "current_job": {
   "job": "blog-post",

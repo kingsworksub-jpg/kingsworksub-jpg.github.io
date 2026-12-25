@@ -4091,5 +4091,18 @@
   "ameba_entry": null,
   "needs_manual_review": null,
   "updated_at": "2026-12-25T09:00:09+09:00"
+ },
+ "room-monitor-placement-6tatami": {
+  "platforms": [
+   "hatena"
+  ],
+  "hatena_entry": 14729835035360411147,
+  "hatena_series": "選ぶときの目安",
+  "hatena_series_no": 3,
+  "note_key": null,
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-25T17:39:14+09:00",
+  "title": "6畳デスクで低音を整える、スピーカー距離と机の向きの決め方"
  }
 }
