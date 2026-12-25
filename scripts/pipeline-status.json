@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:01:35+09:00",
+ "updated": "2026-12-25T13:20:50+09:00",
  "queue": {
   "published": 250,
   "rejected": 62,
@@ -14,9 +14,9 @@
  "last_result": "published great-gatsby-1925-jazz-age",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-25T12:00:02+09:00",
+  "job": "x-follow-dm",
+  "label": "Xフォローお礼DM",
+  "since": "2026-12-25T13:20:50+09:00",
   "engine": "gemini"
  },
  "last_run": {
