@@ -5914,6 +5914,15 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-26T01:17:07+09:00"
+  },
+  {
+   "id": "2026w48-040",
+   "category": "net",
+   "theme": "Wi-Fi 6/7と有線LAN、ゲーム用途で遅延はどちらが有利か",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-26T13:10:32+09:00"
   }
  ]
 }
