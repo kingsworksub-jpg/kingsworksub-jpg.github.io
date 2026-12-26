@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:13:16+09:00",
+ "updated": "2026-12-27T04:10:06+09:00",
  "items": [
   {
    "category": "gear",
@@ -21443,6 +21443,1755 @@
    },
    "source_of_idea": "gap",
    "id": "2026w52-006",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "drink-lab",
+   "new_category": null,
+   "theme": "drink-labの魅力と実践的ガイド 1",
+   "angle": "drink-labの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "drink-lab",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "drink-lab item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-007",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "software",
+   "new_category": null,
+   "theme": "softwareの魅力と実践的ガイド 1",
+   "angle": "softwareの分野における今年注目すべき視点を整理する。",
+   "article_type": "comparison",
+   "keywords": [
+    "software",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "software item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-008",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "setup",
+   "new_category": null,
+   "theme": "setupの魅力と実践的ガイド 1",
+   "angle": "setupの分野における今年注目すべき視点を整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "setup",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "setup item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-009",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "setup",
+   "new_category": null,
+   "theme": "setupの魅力と実践的ガイド 2",
+   "angle": "setupの分野における今年注目すべき視点を整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "setup",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "setup item 2",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-010",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "drink-recipe",
+   "new_category": null,
+   "theme": "drink-recipeの魅力と実践的ガイド 1",
+   "angle": "drink-recipeの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "drink-recipe",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "drink-recipe item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-011",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "drink-recipe",
+   "new_category": null,
+   "theme": "drink-recipeの魅力と実践的ガイド 2",
+   "angle": "drink-recipeの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "drink-recipe",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "drink-recipe item 2",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-012",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "tech",
+   "new_category": null,
+   "theme": "techの魅力と実践的ガイド 1",
+   "angle": "techの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "tech",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "tech item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-013",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "tech",
+   "new_category": null,
+   "theme": "techの魅力と実践的ガイド 2",
+   "angle": "techの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "tech",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "tech item 2",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-014",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "whisky",
+   "new_category": null,
+   "theme": "whiskyの魅力と実践的ガイド 1",
+   "angle": "whiskyの分野における今年注目すべき視点を整理する。",
+   "article_type": "comparison",
+   "keywords": [
+    "whisky",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "whisky item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-015",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "whisky",
+   "new_category": null,
+   "theme": "whiskyの魅力と実践的ガイド 2",
+   "angle": "whiskyの分野における今年注目すべき視点を整理する。",
+   "article_type": "comparison",
+   "keywords": [
+    "whisky",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "whisky item 2",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-016",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "drink",
+   "new_category": null,
+   "theme": "drinkの魅力と実践的ガイド 1",
+   "angle": "drinkの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "drink",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "drink item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-017",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "drink",
+   "new_category": null,
+   "theme": "drinkの魅力と実践的ガイド 2",
+   "angle": "drinkの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "drink",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "drink item 2",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-018",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "sakeware",
+   "new_category": null,
+   "theme": "sakewareの魅力と実践的ガイド 1",
+   "angle": "sakewareの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "sakeware",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "sakeware item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-019",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "sakeware",
+   "new_category": null,
+   "theme": "sakewareの魅力と実践的ガイド 2",
+   "angle": "sakewareの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "sakeware",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "sakeware item 2",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-020",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "fashion",
+   "new_category": null,
+   "theme": "fashionの魅力と実践的ガイド 1",
+   "angle": "fashionの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "fashion",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "fashion item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-021",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "jazz",
+   "new_category": null,
+   "theme": "jazzの魅力と実践的ガイド 1",
+   "angle": "jazzの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "jazz",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "jazz item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-022",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "drink-tools",
+   "new_category": null,
+   "theme": "drink-toolsの魅力と実践的ガイド 1",
+   "angle": "drink-toolsの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "drink-tools",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "drink-tools item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-023",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "music",
+   "new_category": null,
+   "theme": "musicの魅力と実践的ガイド 1",
+   "angle": "musicの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "music",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "music item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-024",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "music",
+   "new_category": null,
+   "theme": "musicの魅力と実践的ガイド 2",
+   "angle": "musicの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "music",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "music item 2",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-025",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "essay",
+   "new_category": null,
+   "theme": "essayの魅力と実践的ガイド 1",
+   "angle": "essayの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "essay",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "essay item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-026",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "essay",
+   "new_category": null,
+   "theme": "essayの魅力と実践的ガイド 2",
+   "angle": "essayの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "essay",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "essay item 2",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-027",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "film",
+   "new_category": null,
+   "theme": "filmの魅力と実践的ガイド 1",
+   "angle": "filmの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "film",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "film item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-028",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "book",
+   "new_category": null,
+   "theme": "bookの魅力と実践的ガイド 1",
+   "angle": "bookの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "book",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "book item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-029",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "interior",
+   "new_category": null,
+   "theme": "interiorの魅力と実践的ガイド 1",
+   "angle": "interiorの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "interior",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "interior item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-030",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "interior",
+   "new_category": null,
+   "theme": "interiorの魅力と実践的ガイド 2",
+   "angle": "interiorの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "interior",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "interior item 2",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-031",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "pc",
+   "new_category": null,
+   "theme": "pcの魅力と実践的ガイド 1",
+   "angle": "pcの分野における今年注目すべき視点を整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "pc",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "pc item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-032",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "dev",
+   "new_category": null,
+   "theme": "devの魅力と実践的ガイド 1",
+   "angle": "devの分野における今年注目すべき視点を整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "dev",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "dev item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-033",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "dev",
+   "new_category": null,
+   "theme": "devの魅力と実践的ガイド 2",
+   "angle": "devの分野における今年注目すべき視点を整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "dev",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "dev item 2",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-034",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "net",
+   "new_category": null,
+   "theme": "netの魅力と実践的ガイド 1",
+   "angle": "netの分野における今年注目すべき視点を整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "net",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "net item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-035",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "drink-hack",
+   "new_category": null,
+   "theme": "drink-hackの魅力と実践的ガイド 1",
+   "angle": "drink-hackの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "drink-hack",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "drink-hack item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-036",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "gear",
+   "new_category": null,
+   "theme": "gearの魅力と実践的ガイド 1",
+   "angle": "gearの分野における今年注目すべき視点を整理する。",
+   "article_type": "comparison",
+   "keywords": [
+    "gear",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "gear item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-037",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "learning",
+   "new_category": null,
+   "theme": "learningの魅力と実践的ガイド 1",
+   "angle": "learningの分野における今年注目すべき視点を整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "learning",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "learning item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-038",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "anime",
+   "new_category": null,
+   "theme": "animeの魅力と実践的ガイド 1",
+   "angle": "animeの分野における今年注目すべき視点を整理する。",
+   "article_type": "theme",
+   "keywords": [
+    "anime",
+    "ガイド",
+    "実践"
+   ],
+   "subjects": [
+    {
+     "name": "anime item 1",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/メインページ",
+    "https://github.com",
+    "https://developer.mozilla.org/ja/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Headphone.jpg/120px-A_Headphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Headphone.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kid Keen 47"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+     "license": "CC BY-SA 3.0",
+     "author": "PJ"
+    }
+   ],
+   "season": "冬季",
+   "score": {
+    "novelty": 20,
+    "verifiable": 18,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 5,
+    "total": 88
+   },
+   "source_of_idea": "user",
+   "id": "2026w52-039",
    "status": "approved",
    "created": "2026-12-27",
    "retry": 0
