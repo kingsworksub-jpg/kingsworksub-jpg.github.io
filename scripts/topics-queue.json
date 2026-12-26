@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:33:02+09:00",
+ "updated": "2026-12-26T22:52:01+09:00",
  "items": [
   {
    "category": "gear",
@@ -18286,9 +18286,9 @@
     "total": 84
    },
    "id": "2026w48-046",
-   "status": "in_progress",
+   "status": "rejected",
    "created": "2026-11-27",
-   "retry": 1,
+   "retry": 2,
    "claimed_at": "2026-12-26T22:33:02+09:00",
    "channel": "note",
    "platforms": [
@@ -18298,7 +18298,7 @@
    "content_dir": "reviews",
    "slot_time": "23:00",
    "slot_label": "就寝前: カルチャーエッセイ",
-   "last_error": "All generate models failed (free limit / timeout)"
+   "last_error": "Generation timed out / API limit reached"
   },
   {
    "category": "anime",
