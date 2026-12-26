@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:03:04+09:00",
+ "updated": "2026-12-27T00:20:03+09:00",
  "queue": {
   "published": 254,
   "rejected": 64,
@@ -14,9 +14,9 @@
  "last_result": "failed 2026w48-046: Generation timed out / API limit reached",
  "consecutive_failures": 2,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-26T23:00:25+09:00",
+  "job": "x-reply",
+  "label": "X返信",
+  "since": "2026-12-27T00:20:03+09:00",
   "engine": "gemini"
  },
  "last_run": {
