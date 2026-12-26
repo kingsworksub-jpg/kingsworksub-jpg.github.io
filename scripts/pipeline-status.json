@@ -1,18 +1,17 @@
 {
- "updated": "2026-12-27T00:20:27+09:00",
+ "updated": "2026-12-27T00:25:04+09:00",
  "queue": {
   "published": 254,
-  "rejected": 64,
+  "rejected": 65,
   "approved": 29,
-  "deleted": 2,
-  "in_progress": 1
+  "deleted": 2
  },
  "today_posts": 0,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "failed 2026w48-046: Generation timed out / API limit reached",
- "consecutive_failures": 2,
+ "last_result": "failed 2026w49-003: 生成された本文が3045字と短く、画像ファイルも未取得のため",
+ "consecutive_failures": 3,
  "current_job": null,
  "last_run": {
   "job": "x-reply",

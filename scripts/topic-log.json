@@ -5958,6 +5958,15 @@
    "reason": "Generation timed out / API limit reached",
    "engine": "gemini",
    "at": "2026-12-26T22:52:02+09:00"
+  },
+  {
+   "id": "2026w49-003",
+   "category": "gear",
+   "theme": "Arturia KeyLab Essential mk3、49鍵と61鍵の違いを寸法と画面で見る",
+   "status": "failed",
+   "reason": "生成された本文が3045字と短く、画像ファイルも未取得のため",
+   "engine": "gemini",
+   "at": "2026-12-27T00:25:04+09:00"
   }
  ]
 }
