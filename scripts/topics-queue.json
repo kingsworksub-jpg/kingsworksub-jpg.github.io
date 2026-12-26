@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:10:32+09:00",
+ "updated": "2026-12-26T18:33:03+09:00",
  "items": [
   {
    "category": "gear",
@@ -15203,9 +15203,18 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w47-028",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-22",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-26T18:33:03+09:00",
+   "channel": "ameba",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "content_dir": "culture",
+   "slot_time": "17:30",
+   "slot_label": "夕: 機材レビュー/学習体験談"
   },
   {
    "category": "gear",
