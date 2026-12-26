@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:25:03+09:00",
+ "updated": "2026-12-27T03:13:16+09:00",
  "items": [
   {
    "category": "gear",
@@ -21354,6 +21354,98 @@
    "slot_label": "夕: 機材レビュー/学習体験談",
    "slug": "islay-peat-phenols-2026",
    "published_at": "2026-12-25T19:18:01+09:00"
+  },
+  {
+   "category": "gear",
+   "new_category": null,
+   "theme": "ポータブルオーディオプレーヤーと高感度IEMの組み合わせ、ノイズフロアを読む",
+   "angle": "高感度なイヤホンを繋いだときに現れる微小なホワイトノイズの原因と、プレーヤーの出力インピーダンスの関係を整理する。",
+   "article_type": "guide",
+   "keywords": [
+    "ポータブルオーディオ IEM ノイズ",
+    "出力インピーダンス イヤホン"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://www.head-fi.org/",
+    "https://www.innerfidelity.com/",
+    "https://www.soundonsound.com/"
+   ],
+   "images": [
+    {
+     "url": "https://live.staticflickr.com/8506/8449824755_06a4385ff7_b.jpg",
+     "page": "https://www.flickr.com/photos/57796686@N00/8449824755",
+     "license": "BY-SA 2.0",
+     "author": "pilonjea"
+    },
+    {
+     "url": "https://live.staticflickr.com/3804/10245583413_0b9f10c61b_b.jpg",
+     "page": "https://www.flickr.com/photos/55856449@N04/10245583413",
+     "license": "BY-SA 2.0",
+     "author": "Infomastern"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 23,
+    "verifiable": 18,
+    "images": 16,
+    "season": 10,
+    "demand": 8,
+    "amazon": 7,
+    "total": 82
+   },
+   "source_of_idea": "gap",
+   "id": "2026w52-005",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
+  },
+  {
+   "category": "software",
+   "new_category": null,
+   "theme": "プラグインのオーサライズ管理、iLokとNative Accessの使い分けとトラブル回避",
+   "angle": "複数のライセンス管理ソフトが混在する制作環境で、PC移行時やオフライン環境でのトラブルを防ぐための整理法。",
+   "article_type": "guide",
+   "keywords": [
+    "iLok Native Access 管理",
+    "DTM プラグイン 認証"
+   ],
+   "subjects": [],
+   "sources": [
+    "https://www.ilok.com/",
+    "https://www.native-instruments.com/",
+    "https://www.soundonsound.com/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Glencairn_Whisky_Glass_Silhouette.svg",
+     "page": "https://commons.wikimedia.org/wiki/File:Glencairn_Whisky_Glass_Silhouette.svg",
+     "license": "CC0 1.0",
+     "author": "Offnfopt"
+    },
+    {
+     "url": "https://live.staticflickr.com/2871/13783192695_137e3e51e2_b.jpg",
+     "page": "https://www.flickr.com/photos/79341641@N08/13783192695",
+     "license": "BY-SA 2.0",
+     "author": "bomme"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 22,
+    "verifiable": 18,
+    "images": 16,
+    "season": 10,
+    "demand": 9,
+    "amazon": 6,
+    "total": 81
+   },
+   "source_of_idea": "gap",
+   "id": "2026w52-006",
+   "status": "approved",
+   "created": "2026-12-27",
+   "retry": 0
   }
  ]
 }
