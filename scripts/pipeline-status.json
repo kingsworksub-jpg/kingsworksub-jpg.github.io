@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:54:36+09:00",
+ "updated": "2026-12-26T19:00:02+09:00",
  "queue": {
   "published": 254,
   "rejected": 63,
@@ -11,12 +11,12 @@
  "engine_today": "gemini",
  "pending_requests": 0,
  "last_result": "failed 2026w47-028: oc_generate timeout",
- "consecutive_failures": 2,
+ "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-26T17:30:03+09:00",
-  "engine": "gemini"
+  "job": "ppp-reconcile",
+  "label": "プラットフォーム同期",
+  "since": "2026-12-26T19:00:02+09:00",
+  "engine": "none"
  },
  "last_run": {
   "job": "x-follow-dm",
