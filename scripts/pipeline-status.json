@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:33:02+09:00",
+ "updated": "2026-12-26T22:50:55+09:00",
  "queue": {
   "published": 254,
   "rejected": 63,
@@ -14,9 +14,9 @@
  "last_result": "failed 2026w48-046: All generate models failed (free limit / timeout)",
  "consecutive_failures": 1,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-26T21:30:02+09:00",
+  "job": "x-reply",
+  "label": "X返信",
+  "since": "2026-12-26T22:50:55+09:00",
   "engine": "gemini"
  },
  "last_run": {
