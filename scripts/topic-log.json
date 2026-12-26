@@ -5932,6 +5932,14 @@
    "reason": "oc_generate timeout",
    "engine": "gemini",
    "at": "2026-12-26T18:54:36+09:00"
+  },
+  {
+   "id": "",
+   "category": "",
+   "theme": "",
+   "status": "health-reset",
+   "reason": "API free usage limit / timeout handled",
+   "at": "2026-12-26T18:58:03+09:00"
   }
  ]
 }
