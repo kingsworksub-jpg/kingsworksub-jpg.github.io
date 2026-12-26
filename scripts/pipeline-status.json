@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:10:32+09:00",
+ "updated": "2026-12-26T13:20:10+09:00",
  "queue": {
   "published": 254,
   "rejected": 63,
@@ -13,9 +13,9 @@
  "last_result": "published usb-c-charger-100w-vs-140w",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-26T12:10:24+09:00",
+  "job": "x-follow-dm",
+  "label": "Xフォローお礼DM",
+  "since": "2026-12-26T13:20:10+09:00",
   "engine": "gemini"
  },
  "last_run": {
