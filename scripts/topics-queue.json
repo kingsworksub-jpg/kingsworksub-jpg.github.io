@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:17:32+09:00",
+ "updated": "2026-12-26T22:33:02+09:00",
  "items": [
   {
    "category": "gear",
@@ -18286,18 +18286,18 @@
     "total": 84
    },
    "id": "2026w48-046",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-27",
    "retry": 1,
-   "claimed_at": "2026-12-26T21:03:05+09:00",
+   "claimed_at": "2026-12-26T22:33:02+09:00",
    "channel": "note",
    "platforms": [
     "note"
    ],
    "canonical_platform": "note",
    "content_dir": "reviews",
-   "slot_time": "21:30",
-   "slot_label": "夜ピーク: ウイスキー/音楽/酒器",
+   "slot_time": "23:00",
+   "slot_label": "就寝前: カルチャーエッセイ",
    "last_error": "All generate models failed (free limit / timeout)"
   },
   {
