@@ -5940,6 +5940,15 @@
    "status": "health-reset",
    "reason": "API free usage limit / timeout handled",
    "at": "2026-12-26T18:58:03+09:00"
+  },
+  {
+   "id": "2026w48-046",
+   "category": "learning",
+   "theme": "ピアノのスケール、指の跨ぎ方を先に決めると速く上手くなる",
+   "status": "failed",
+   "reason": "All generate models failed (free limit / timeout)",
+   "engine": "gemini",
+   "at": "2026-12-26T21:17:32+09:00"
   }
  ]
 }
