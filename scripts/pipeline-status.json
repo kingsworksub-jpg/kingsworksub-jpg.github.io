@@ -1,17 +1,18 @@
 {
- "updated": "2026-12-27T07:30:02+09:00",
+ "updated": "2026-12-27T08:33:31+09:00",
  "queue": {
   "published": 254,
   "rejected": 65,
-  "approved": 64,
-  "deleted": 2
+  "approved": 63,
+  "deleted": 2,
+  "in_progress": 1
  },
  "today_posts": 0,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
  "last_result": "failed 2026w49-003: 生成された本文が3045字と短く、画像ファイルも未取得のため",
- "consecutive_failures": 3,
+ "consecutive_failures": 0,
  "current_job": {
   "job": "blog-post",
   "label": "投稿",

@@ -6063,6 +6063,14 @@
    "status": "rejected",
    "reason": "重複( 0.879)",
    "at": "2026-12-27T03:11:44+09:00"
+  },
+  {
+   "id": "",
+   "category": "",
+   "theme": "",
+   "status": "health-reset",
+   "reason": "manual check by agent, resetting health counter",
+   "at": "2026-12-27T08:32:33+09:00"
   }
  ]
 }
