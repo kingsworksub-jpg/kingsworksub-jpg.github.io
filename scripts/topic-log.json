@@ -5923,6 +5923,15 @@
    "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
    "engine": "gemini",
    "at": "2026-12-26T13:10:32+09:00"
+  },
+  {
+   "id": "2026w47-028",
+   "category": "drink-hack",
+   "theme": "グラスを冷やしてから注ぐ、氷を入れずに冷たい一杯を作る",
+   "status": "failed",
+   "reason": "oc_generate timeout",
+   "engine": "gemini",
+   "at": "2026-12-26T18:54:36+09:00"
   }
  ]
 }

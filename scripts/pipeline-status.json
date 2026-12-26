@@ -1,18 +1,17 @@
 {
- "updated": "2026-12-26T18:33:03+09:00",
+ "updated": "2026-12-26T18:54:36+09:00",
  "queue": {
   "published": 254,
   "rejected": 63,
-  "approved": 30,
-  "in_progress": 1,
+  "approved": 31,
   "deleted": 2
  },
  "today_posts": 1,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "published usb-c-charger-100w-vs-140w",
- "consecutive_failures": 0,
+ "last_result": "failed 2026w47-028: oc_generate timeout",
+ "consecutive_failures": 2,
  "current_job": {
   "job": "blog-post",
   "label": "投稿",
