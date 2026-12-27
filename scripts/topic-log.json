@@ -6089,6 +6089,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-27T09:10:30+09:00"
+  },
+  {
+   "id": "2026w52-009",
+   "category": "setup",
+   "theme": "setupの魅力と実践的ガイド 1",
+   "slug": "developer-setup-guide-2026",
+   "status": "published",
+   "url": "https://kinbro.hatenablog.com/entry/14729835035361501395",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "canonical_url": "https://kinbro.hatenablog.com/entry/14729835035361501395",
+   "hatena_entry": "14729835035361501395",
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-27T17:43:07+09:00"
   }
  ]
 }
