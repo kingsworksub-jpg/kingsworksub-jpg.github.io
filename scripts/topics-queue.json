@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:10:29+09:00",
+ "updated": "2026-12-27T13:03:00+09:00",
  "items": [
   {
    "category": "gear",
@@ -21549,9 +21549,18 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-008",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-27T13:02:02+09:00",
+   "channel": "hatena",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "content_dir": "tech",
+   "slot_time": "12:00",
+   "slot_label": "昼: テック/ソフト/制作環境"
   },
   {
    "category": "setup",
@@ -21602,9 +21611,18 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-009",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-27T13:03:00+09:00",
+   "channel": "hatena",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "content_dir": "reviews",
+   "slot_time": "12:00",
+   "slot_label": "昼: テック/ソフト/制作環境"
   },
   {
    "category": "setup",
