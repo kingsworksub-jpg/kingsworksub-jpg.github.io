@@ -1,0 +1,37 @@
+{
+ "/images/tech-practical/c2.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Headphones_1.jpg/960px-Headphones_1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "PJ",
+  "title": ""
+ },
+ "/images/tech-practical/c1.jpg": {
+  "download": "https://live.staticflickr.com/2809/9111199533_aa8b3c8f4a.jpg",
+  "page": "https://www.flickr.com/photos/77182016@N04/9111199533",
+  "license": "BY 2.0",
+  "author": "Thrifty Look",
+  "title": ""
+ },
+ "/images/tech-guide/960px-2023_S%C5%82uchawki_JBL_TL0846_%282%29.jpg": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2023_S%C5%82uchawki_JBL_TL0846_%282%29.jpg/960px-2023_S%C5%82uchawki_JBL_TL0846_%282%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_S%C5%82uchawki_JBL_TL0846_(2).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jacek Halicki",
+  "title": ""
+ },
+ "/images/tech-guide/960px-2023_S%C5%82uchawki_Sennheiser_HD_540.jpg": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/2023_S%C5%82uchawki_Sennheiser_HD_540.jpg/960px-2023_S%C5%82uchawki_Sennheiser_HD_540.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_S%C5%82uchawki_Sennheiser_HD_540.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jacek Halicki",
+  "title": ""
+ },
+ "/images/tech-guide/960px-HIFIMAN_Edition_XS.jpg": {
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/HIFIMAN_Edition_XS.jpg/960px-HIFIMAN_Edition_XS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HIFIMAN_Edition_XS.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Soyseak97",
+  "title": ""
+ }
+}
