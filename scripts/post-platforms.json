@@ -4165,5 +4165,18 @@
   ],
   "note_key": "n94941dcb18a8",
   "title": "自宅で音の立体感を育てるリスニング環境の整え方"
+ },
+ "dev-jissen-guide-2026": {
+  "title": "コードを書く前に整えたい、2026年の開発実務を支える土台",
+  "platforms": [
+   "github"
+  ],
+  "hatena_entry": null,
+  "hatena_series": null,
+  "hatena_series_no": null,
+  "note_key": null,
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-28T01:00:42+09:00"
  }
 }
