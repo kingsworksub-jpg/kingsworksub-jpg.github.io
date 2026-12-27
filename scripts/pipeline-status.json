@@ -1,17 +1,16 @@
 {
- "updated": "2026-12-27T21:30:03+09:00",
+ "updated": "2026-12-27T21:54:01+09:00",
  "queue": {
-  "published": 256,
+  "published": 257,
   "rejected": 65,
   "approved": 61,
-  "deleted": 2,
-  "in_progress": 1
+  "deleted": 2
  },
  "today_posts": 2,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "published developer-setup-guide-2026",
+ "last_result": "published music-listening-environment-2026",
  "consecutive_failures": 0,
  "current_job": {
   "job": "blog-post",

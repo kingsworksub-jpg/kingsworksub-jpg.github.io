@@ -6116,6 +6116,24 @@
    "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
    "engine": "gemini",
    "at": "2026-12-27T21:00:26+09:00"
+  },
+  {
+   "id": "2026w52-024",
+   "category": "music",
+   "theme": "musicの魅力と実践的ガイド 1",
+   "slug": "music-listening-environment-2026",
+   "status": "published",
+   "url": "https://note.com/shining_finger01/n/n94941dcb18a8",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "canonical_url": "https://note.com/shining_finger01/n/n94941dcb18a8",
+   "hatena_entry": null,
+   "note_key": "n94941dcb18a8",
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-27T21:54:01+09:00"
   }
  ]
 }

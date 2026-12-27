@@ -4158,5 +4158,11 @@
   "hatena_series": "選ぶときの目安",
   "hatena_series_no": 5,
   "title": "開発チームの立ち上がりを速める環境構築の設計ガイド2026"
+ },
+ "music-listening-environment-2026": {
+  "platforms": [
+   "note"
+  ],
+  "note_key": "n94941dcb18a8"
  }
 }
