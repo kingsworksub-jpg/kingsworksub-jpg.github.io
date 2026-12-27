@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:50:29+09:00",
+ "updated": "2026-12-28T08:50:52+09:00",
  "queue": {
   "published": 258,
   "rejected": 65,
@@ -13,21 +13,24 @@
  "pending_requests": 0,
  "last_result": "published dev-jissen-guide-2026",
  "consecutive_failures": 0,
- "current_job": {
-  "job": "x-follow-dm",
-  "label": "Xフォローお礼DM",
-  "since": "2026-12-28T08:50:29+09:00",
-  "engine": "gemini"
- },
+ "current_job": null,
  "last_run": {
   "job": "x-follow-dm",
   "label": "Xフォローお礼DM",
   "state": "failed",
-  "at": "2026-12-28T07:33:16+09:00",
+  "at": "2026-12-28T08:50:52+09:00",
   "engine": "gemini",
   "detail": "exit code 1:  visible"
  },
  "recent_runs": [
+  {
+   "job": "x-follow-dm",
+   "label": "Xフォローお礼DM",
+   "state": "failed",
+   "at": "2026-12-28T08:50:52+09:00",
+   "engine": "gemini",
+   "detail": "exit code 1:  visible"
+  },
   {
    "job": "x-follow-dm",
    "label": "Xフォローお礼DM",
@@ -97,14 +100,6 @@
    "label": "X返信",
    "state": "failed",
    "at": "2026-12-28T05:30:25+09:00",
-   "engine": "gemini",
-   "detail": "exit code 1:  visible"
-  },
-  {
-   "job": "x-follow-dm",
-   "label": "Xフォローお礼DM",
-   "state": "failed",
-   "at": "2026-12-28T05:05:25+09:00",
    "engine": "gemini",
    "detail": "exit code 1:  visible"
   }
