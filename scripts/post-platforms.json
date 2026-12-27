@@ -4135,5 +4135,18 @@
   "note_key": null,
   "ameba_entry": null,
   "title": "ノートPC充電は140Wで必ず速くなるわけではない 100Wとの違いを受け入れ仕様から考える"
+ },
+ "tech-practical-guide-2026": {
+  "title": "現代開発におけるテクノロジーの実践と知見の整理",
+  "platforms": [
+   "github"
+  ],
+  "hatena_entry": null,
+  "hatena_series": null,
+  "hatena_series_no": null,
+  "note_key": null,
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-27T10:00:36+09:00"
  }
 }
