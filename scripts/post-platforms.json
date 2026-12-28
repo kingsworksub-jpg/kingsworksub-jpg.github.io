@@ -4178,5 +4178,16 @@
   "ameba_entry": null,
   "needs_manual_review": null,
   "updated_at": "2026-12-28T01:00:42+09:00"
+ },
+ "software-development-guide-2026": {
+  "platforms": [
+   "hatena"
+  ],
+  "hatena_entry": "14729835035362070825",
+  "hatena_series": "参考に残したこれ",
+  "hatena_series_no": 2,
+  "note_key": null,
+  "ameba_entry": null,
+  "title": "開発チームが押さえたいソフトウェア品質向上の実践ポイント"
  }
 }
