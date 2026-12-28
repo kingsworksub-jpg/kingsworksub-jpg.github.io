@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:56:17+09:00",
+ "updated": "2026-12-28T17:58:06+09:00",
  "items": [
   {
    "category": "gear",
@@ -21397,9 +21397,18 @@
    },
    "source_of_idea": "gap",
    "id": "2026w52-005",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-28T17:58:06+09:00",
+   "channel": "hatena",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "content_dir": "reviews",
+   "slot_time": "17:30",
+   "slot_label": "夕: 機材レビュー/学習体験談"
   },
   {
    "category": "software",
@@ -23243,9 +23252,19 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-037",
-   "status": "approved",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-28T17:57:06+09:00",
+   "channel": "hatena",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "content_dir": "reviews",
+   "slot_time": "17:30",
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "last_error": "Placeholder topic"
   },
   {
    "category": "learning",
@@ -23296,9 +23315,19 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-038",
-   "status": "approved",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-28T17:58:01+09:00",
+   "channel": "note",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "content_dir": "reviews",
+   "slot_time": "17:30",
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "last_error": "Placeholder topic"
   },
   {
    "category": "anime",

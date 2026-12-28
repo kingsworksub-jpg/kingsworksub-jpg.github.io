@@ -6278,6 +6278,22 @@
    "reason": "Research timeout/connection error",
    "engine": "gemini",
    "at": "2026-12-28T17:56:17+09:00"
+  },
+  {
+   "id": "2026w52-037",
+   "category": "gear",
+   "theme": "gearの魅力と実践的ガイド 1",
+   "status": "rejected",
+   "reason": "Placeholder topic",
+   "at": "2026-12-28T17:57:08+09:00"
+  },
+  {
+   "id": "2026w52-038",
+   "category": "learning",
+   "theme": "learningの魅力と実践的ガイド 1",
+   "status": "rejected",
+   "reason": "Placeholder topic",
+   "at": "2026-12-28T17:58:03+09:00"
   }
  ]
 }
