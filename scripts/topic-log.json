@@ -6442,6 +6442,33 @@
    "status": "health-reset",
    "reason": "resetting image path fix 3",
    "at": "2026-12-29T06:17:55+09:00"
+  },
+  {
+   "id": "2026w52-007",
+   "category": "drink-lab",
+   "theme": "drink-labの魅力と実践的ガイド 1",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-29T08:30:10+09:00"
+  },
+  {
+   "id": "2026w52-022",
+   "category": "jazz",
+   "theme": "jazzの魅力と実践的ガイド 1",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-29T08:30:10+09:00"
+  },
+  {
+   "id": "2026w52-034",
+   "category": "dev",
+   "theme": "devの魅力と実践的ガイド 2",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-29T08:30:10+09:00"
   }
  ]
 }

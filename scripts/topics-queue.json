@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:19:04+09:00",
+ "updated": "2026-12-29T08:30:10+09:00",
  "items": [
   {
    "category": "gear",
@@ -21508,9 +21508,9 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-007",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-12-27",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-29T00:04:18+09:00",
    "channel": "hatena",
    "platforms": [
@@ -21519,7 +21519,8 @@
    "canonical_platform": "hatena",
    "content_dir": "culture",
    "slot_time": "07:30",
-   "slot_label": "朝: 検証メモ/個人備忘録"
+   "slot_label": "朝: 検証メモ/個人備忘録",
+   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up"
   },
   {
    "category": "software",
@@ -22447,9 +22448,9 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-022",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-12-27",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-29T06:19:04+09:00",
    "channel": "note",
    "platforms": [
@@ -22458,7 +22459,8 @@
    "canonical_platform": "note",
    "content_dir": "culture",
    "slot_time": "07:30",
-   "slot_label": "朝: 検証メモ/個人備忘録"
+   "slot_label": "朝: 検証メモ/個人備忘録",
+   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up"
   },
   {
    "category": "drink-tools",
@@ -23155,9 +23157,9 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-034",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-12-27",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-29T00:04:04+09:00",
    "channel": "github",
    "platforms": [
@@ -23166,7 +23168,8 @@
    "canonical_platform": "github",
    "content_dir": "tech",
    "slot_time": "07:30",
-   "slot_label": "朝: 検証メモ/個人備忘録"
+   "slot_label": "朝: 検証メモ/個人備忘録",
+   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up"
   },
   {
    "category": "net",
