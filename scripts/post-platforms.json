@@ -4189,5 +4189,16 @@
   "note_key": null,
   "ameba_entry": null,
   "title": "開発チームが押さえたいソフトウェア品質向上の実践ポイント"
+ },
+ "2026w52-005": {
+  "title": "高感度IEMでノイズが気になるとき、プレーヤー側で見るべきポイント",
+  "platforms": [],
+  "hatena_entry": null,
+  "hatena_series": null,
+  "hatena_series_no": null,
+  "note_key": null,
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-28T19:00:40+09:00"
  }
 }
