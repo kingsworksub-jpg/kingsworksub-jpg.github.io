@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:31:06+09:00",
+ "updated": "2026-12-28T22:31:42+09:00",
  "queue": {
   "published": 262,
   "rejected": 77,
@@ -12,21 +12,24 @@
  "pending_requests": 0,
  "last_result": "published music-spatial-audio-2026",
  "consecutive_failures": 0,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "x-follow-dm",
   "label": "Xフォローお礼DM",
-  "since": "2026-12-28T22:31:06+09:00",
-  "engine": "gemini"
- },
- "last_run": {
-  "job": "blog-post",
-  "label": "投稿",
-  "state": "finished",
-  "at": "2026-12-28T22:30:09+09:00",
+  "state": "failed",
+  "at": "2026-12-28T22:31:42+09:00",
   "engine": "gemini",
-  "detail": "stage1 google/gemini-flash-latest#high=timeout: timed out after 60 min"
+  "detail": "exit code 1:   - navigating to 'https://x.com/home', waiting until 'domcontentloaded'"
  },
  "recent_runs": [
+  {
+   "job": "x-follow-dm",
+   "label": "Xフォローお礼DM",
+   "state": "failed",
+   "at": "2026-12-28T22:31:42+09:00",
+   "engine": "gemini",
+   "detail": "exit code 1:   - navigating to 'https://x.com/home', waiting until 'domcontentloaded'"
+  },
   {
    "job": "blog-post",
    "label": "投稿",
@@ -96,14 +99,6 @@
    "label": "X返信",
    "state": "failed",
    "at": "2026-12-28T17:30:26+09:00",
-   "engine": "gemini",
-   "detail": "exit code 1:  visible"
-  },
-  {
-   "job": "x-follow-dm",
-   "label": "Xフォローお礼DM",
-   "state": "failed",
-   "at": "2026-12-28T17:05:25+09:00",
    "engine": "gemini",
    "detail": "exit code 1:  visible"
   }
