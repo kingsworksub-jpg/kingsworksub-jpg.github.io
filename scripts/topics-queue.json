@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:12:33+09:00",
+ "updated": "2026-12-28T18:25:00+09:00",
  "items": [
   {
    "category": "gear",
@@ -21397,7 +21397,7 @@
    },
    "source_of_idea": "gap",
    "id": "2026w52-005",
-   "status": "approved",
+   "status": "published",
    "created": "2026-12-27",
    "retry": 1,
    "claimed_at": "2026-12-28T17:58:06+09:00",
@@ -21409,7 +21409,9 @@
    "content_dir": "reviews",
    "slot_time": "17:30",
    "slot_label": "夕: 機材レビュー/学習体験談",
-   "last_error": "oc_generate timeout"
+   "last_error": "oc_generate timeout",
+   "slug": "2026w52-005",
+   "published_at": "2026-12-28T18:25:00+09:00"
   },
   {
    "category": "software",
