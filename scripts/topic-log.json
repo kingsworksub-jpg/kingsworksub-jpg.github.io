@@ -6339,6 +6339,15 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-28T22:25:13+09:00"
+  },
+  {
+   "id": "2026w52-023",
+   "category": "drink-tools",
+   "theme": "drink-toolsの魅力と実践的ガイド 1",
+   "status": "failed",
+   "reason": "Generation failed",
+   "engine": "gemini",
+   "at": "2026-12-29T00:06:17+09:00"
   }
  ]
 }

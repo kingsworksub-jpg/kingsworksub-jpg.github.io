@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:05:01+09:00",
+ "updated": "2026-12-29T00:06:17+09:00",
  "items": [
   {
    "category": "gear",
@@ -22490,9 +22490,9 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-023",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-12-27",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-29T00:05:01+09:00",
    "channel": "hatena",
    "platforms": [
@@ -22501,7 +22501,8 @@
    "canonical_platform": "hatena",
    "content_dir": "culture",
    "slot_time": "07:30",
-   "slot_label": "朝: 検証メモ/個人備忘録"
+   "slot_label": "朝: 検証メモ/個人備忘録",
+   "last_error": "Generation failed"
   },
   {
    "category": "music",
