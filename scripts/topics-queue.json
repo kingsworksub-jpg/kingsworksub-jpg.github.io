@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:47:04+09:00",
+ "updated": "2026-12-28T17:54:03+09:00",
  "items": [
   {
    "category": "gear",
@@ -15203,10 +15203,10 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w47-028",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-22",
    "retry": 1,
-   "claimed_at": "2026-12-26T18:33:03+09:00",
+   "claimed_at": "2026-12-28T17:54:03+09:00",
    "channel": "ameba",
    "platforms": [
     "ameba"
@@ -21731,10 +21731,10 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-011",
-   "status": "approved",
+   "status": "rejected",
    "created": "2026-12-27",
    "retry": 1,
-   "claimed_at": "2026-12-28T17:44:08+09:00",
+   "claimed_at": "2026-12-28T17:48:01+09:00",
    "channel": "ameba",
    "platforms": [
     "ameba"
@@ -21743,7 +21743,7 @@
    "content_dir": "culture",
    "slot_time": "17:30",
    "slot_label": "夕: 機材レビュー/学習体験談",
-   "last_error": "Research failed or timed out"
+   "last_error": "User topic invalid research source"
   },
   {
    "category": "drink-recipe",
@@ -21794,9 +21794,19 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-012",
-   "status": "approved",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-28T17:48:05+09:00",
+   "channel": "ameba",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "content_dir": "culture",
+   "slot_time": "17:30",
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "last_error": "User topic placeholder"
   },
   {
    "category": "tech",
@@ -21975,9 +21985,19 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-015",
-   "status": "approved",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-28T17:52:05+09:00",
+   "channel": "ameba",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "content_dir": "culture",
+   "slot_time": "17:30",
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "last_error": "User placeholder topic"
   },
   {
    "category": "whisky",
@@ -22028,9 +22048,19 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-016",
-   "status": "approved",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-28T17:53:02+09:00",
+   "channel": "ameba",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "content_dir": "culture",
+   "slot_time": "17:30",
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "last_error": "User placeholder topic"
   },
   {
    "category": "drink",
@@ -22081,9 +22111,19 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-017",
-   "status": "approved",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-28T17:51:04+09:00",
+   "channel": "ameba",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "content_dir": "culture",
+   "slot_time": "17:30",
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "last_error": "User placeholder topic"
   },
   {
    "category": "drink",
@@ -22134,9 +22174,19 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-018",
-   "status": "approved",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-28T17:52:00+09:00",
+   "channel": "ameba",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "content_dir": "culture",
+   "slot_time": "17:30",
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "last_error": "User placeholder topic"
   },
   {
    "category": "sakeware",
@@ -22187,9 +22237,19 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-019",
-   "status": "approved",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-28T17:49:03+09:00",
+   "channel": "ameba",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "content_dir": "culture",
+   "slot_time": "17:30",
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "last_error": "User placeholder topic"
   },
   {
    "category": "sakeware",
@@ -22240,9 +22300,19 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-020",
-   "status": "approved",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-28T17:50:01+09:00",
+   "channel": "ameba",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "content_dir": "culture",
+   "slot_time": "17:30",
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "last_error": "User placeholder topic"
   },
   {
    "category": "fashion",
@@ -23110,9 +23180,19 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-036",
-   "status": "approved",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-28T17:50:05+09:00",
+   "channel": "ameba",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "content_dir": "culture",
+   "slot_time": "17:30",
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "last_error": "User placeholder topic"
   },
   {
    "category": "gear",

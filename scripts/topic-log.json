@@ -6197,6 +6197,78 @@
    "reason": "Research failed or timed out",
    "engine": "gemini",
    "at": "2026-12-28T17:47:04+09:00"
+  },
+  {
+   "id": "2026w52-011",
+   "category": "drink-recipe",
+   "theme": "drink-recipeの魅力と実践的ガイド 1",
+   "status": "rejected",
+   "reason": "User topic invalid research source",
+   "at": "2026-12-28T17:48:03+09:00"
+  },
+  {
+   "id": "2026w52-012",
+   "category": "drink-recipe",
+   "theme": "drink-recipeの魅力と実践的ガイド 2",
+   "status": "rejected",
+   "reason": "User topic placeholder",
+   "at": "2026-12-28T17:49:01+09:00"
+  },
+  {
+   "id": "2026w52-019",
+   "category": "sakeware",
+   "theme": "sakewareの魅力と実践的ガイド 1",
+   "status": "rejected",
+   "reason": "User placeholder topic",
+   "at": "2026-12-28T17:49:05+09:00"
+  },
+  {
+   "id": "2026w52-020",
+   "category": "sakeware",
+   "theme": "sakewareの魅力と実践的ガイド 2",
+   "status": "rejected",
+   "reason": "User placeholder topic",
+   "at": "2026-12-28T17:50:03+09:00"
+  },
+  {
+   "id": "2026w52-036",
+   "category": "drink-hack",
+   "theme": "drink-hackの魅力と実践的ガイド 1",
+   "status": "rejected",
+   "reason": "User placeholder topic",
+   "at": "2026-12-28T17:51:02+09:00"
+  },
+  {
+   "id": "2026w52-017",
+   "category": "drink",
+   "theme": "drinkの魅力と実践的ガイド 1",
+   "status": "rejected",
+   "reason": "User placeholder topic",
+   "at": "2026-12-28T17:51:06+09:00"
+  },
+  {
+   "id": "2026w52-018",
+   "category": "drink",
+   "theme": "drinkの魅力と実践的ガイド 2",
+   "status": "rejected",
+   "reason": "User placeholder topic",
+   "at": "2026-12-28T17:52:03+09:00"
+  },
+  {
+   "id": "2026w52-015",
+   "category": "whisky",
+   "theme": "whiskyの魅力と実践的ガイド 1",
+   "status": "rejected",
+   "reason": "User placeholder topic",
+   "at": "2026-12-28T17:53:00+09:00"
+  },
+  {
+   "id": "2026w52-016",
+   "category": "whisky",
+   "theme": "whiskyの魅力と実践的ガイド 2",
+   "status": "rejected",
+   "reason": "User placeholder topic",
+   "at": "2026-12-28T17:53:05+09:00"
   }
  ]
 }
