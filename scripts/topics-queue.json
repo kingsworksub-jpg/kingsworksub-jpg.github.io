@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:59:06+09:00",
+ "updated": "2026-12-29T03:00:45+09:00",
  "items": [
   {
    "category": "gear",
@@ -22384,9 +22384,18 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-021",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-29T03:00:45+09:00",
+   "channel": "note",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "content_dir": "culture",
+   "slot_time": "07:30",
+   "slot_label": "朝: 検証メモ/個人備忘録"
   },
   {
    "category": "jazz",
