@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:02:33+09:00",
+ "updated": "2026-12-28T13:20:26+09:00",
  "queue": {
   "published": 259,
   "rejected": 65,
@@ -14,9 +14,9 @@
  "last_result": "published tech-practical-guide-2026",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-28T12:00:19+09:00",
+  "job": "x-follow-dm",
+  "label": "Xフォローお礼DM",
+  "since": "2026-12-28T13:20:26+09:00",
   "engine": "gemini"
  },
  "last_run": {
