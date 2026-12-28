@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:02:16+09:00",
+ "updated": "2026-12-28T21:20:10+09:00",
  "queue": {
   "published": 261,
   "rejected": 77,
@@ -14,9 +14,9 @@
  "last_result": "published 2026w52-005",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-28T20:00:30+09:00",
+  "job": "x-reply",
+  "label": "X返信",
+  "since": "2026-12-28T21:20:10+09:00",
   "engine": "gemini"
  },
  "last_run": {
