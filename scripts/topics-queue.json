@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:58:06+09:00",
+ "updated": "2026-12-28T18:12:33+09:00",
  "items": [
   {
    "category": "gear",
@@ -21397,9 +21397,9 @@
    },
    "source_of_idea": "gap",
    "id": "2026w52-005",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-12-27",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-28T17:58:06+09:00",
    "channel": "hatena",
    "platforms": [
@@ -21408,7 +21408,8 @@
    "canonical_platform": "hatena",
    "content_dir": "reviews",
    "slot_time": "17:30",
-   "slot_label": "夕: 機材レビュー/学習体験談"
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "last_error": "oc_generate timeout"
   },
   {
    "category": "software",

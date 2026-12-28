@@ -6294,6 +6294,15 @@
    "status": "rejected",
    "reason": "Placeholder topic",
    "at": "2026-12-28T17:58:03+09:00"
+  },
+  {
+   "id": "2026w52-005",
+   "category": "gear",
+   "theme": "ポータブルオーディオプレーヤーと高感度IEMの組み合わせ、ノイズフロアを読む",
+   "status": "failed",
+   "reason": "oc_generate timeout",
+   "engine": "gemini",
+   "at": "2026-12-28T18:12:33+09:00"
   }
  ]
 }
