@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:36:03+09:00",
+ "updated": "2026-12-28T09:01:13+09:00",
  "items": [
   {
    "category": "gear",
@@ -21899,7 +21899,7 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-014",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-12-27",
    "retry": 0,
    "claimed_at": "2026-12-28T08:36:03+09:00",
@@ -21910,7 +21910,9 @@
    "canonical_platform": "github",
    "content_dir": "tech",
    "slot_time": "07:30",
-   "slot_label": "朝: 検証メモ/個人備忘録"
+   "slot_label": "朝: 検証メモ/個人備忘録",
+   "slug": "tech-practical-guide-2026",
+   "published_at": "2026-12-28T09:01:13+09:00"
   },
   {
    "category": "whisky",
