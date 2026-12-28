@@ -1,92 +1,92 @@
 {
-  "generated_at": "2026-12-21T09:07:26+09:00",
+  "generated_at": "2026-12-28T09:32:12+09:00",
   "property_id": "555729014",
   "date_range": "30daysAgo 〜 yesterday",
   "totals": {
-    "screenPageViews": "2220",
-    "activeUsers": "1402",
-    "eventCount": "6412",
-    "sessions": "1681",
-    "keyEvents": "14"
+    "screenPageViews": "1897",
+    "activeUsers": "1251",
+    "eventCount": "5647",
+    "sessions": "1515",
+    "keyEvents": "16"
   },
   "host_totals": [
     {
-      "host": "ameblo.jp",
-      "screenPageViews": "995",
-      "activeUsers": "506",
-      "sessions": "692"
+      "host": "kinbro.hatenablog.com",
+      "screenPageViews": "987",
+      "activeUsers": "707",
+      "sessions": "795"
     },
     {
-      "host": "kinbro.hatenablog.com",
-      "screenPageViews": "934",
-      "activeUsers": "672",
-      "sessions": "745"
+      "host": "ameblo.jp",
+      "screenPageViews": "675",
+      "activeUsers": "353",
+      "sessions": "514"
     },
     {
       "host": "kingsworksub-jpg.github.io",
-      "screenPageViews": "291",
-      "activeUsers": "224",
-      "sessions": "246"
+      "screenPageViews": "235",
+      "activeUsers": "191",
+      "sessions": "206"
     }
   ],
   "github_totals": {
-    "screenPageViews": "291",
-    "activeUsers": "224",
-    "sessions": "246"
+    "screenPageViews": "235",
+    "activeUsers": "191",
+    "sessions": "206"
   },
   "posts_totals": {
-    "screenPageViews": "117",
-    "activeUsers": "94",
-    "eventCount": "474"
+    "screenPageViews": "92",
+    "activeUsers": "83",
+    "eventCount": "407"
   },
   "event_totals": [
     {
       "event": "page_view",
-      "count": "2220"
+      "count": "1897"
     },
     {
       "event": "session_start",
-      "count": "1687"
+      "count": "1516"
     },
     {
       "event": "first_visit",
-      "count": "1401"
+      "count": "1250"
     },
     {
       "event": "user_engagement",
-      "count": "522"
+      "count": "435"
     },
     {
       "event": "scroll",
-      "count": "263"
+      "count": "233"
     },
     {
       "event": "click",
-      "count": "204"
+      "count": "180"
     },
     {
       "event": "article_progress",
-      "count": "81"
+      "count": "97"
     },
     {
       "event": "internal_link_click",
-      "count": "20"
+      "count": "23"
     },
     {
       "event": "article_read",
-      "count": "14"
+      "count": "16"
     }
   ],
   "top_pages": [
     {
       "page": "/sfd0501/",
-      "screenPageViews": "669",
-      "activeUsers": "399"
+      "screenPageViews": "448",
+      "activeUsers": "255"
     },
     {
       "page": "/",
-      "screenPageViews": "272",
-      "activeUsers": "85"
+      "screenPageViews": "265",
+      "activeUsers": "83"
     },
     {
       "page": "/entry/2026/12/05/120900",
@@ -94,29 +94,24 @@
       "activeUsers": "29"
     },
     {
-      "page": "/sfd0501/entry-12985467222.html",
-      "screenPageViews": "36",
-      "activeUsers": "22"
-    },
-    {
       "page": "/sfd0501/entry-12986400604.html",
-      "screenPageViews": "34",
-      "activeUsers": "20"
+      "screenPageViews": "36",
+      "activeUsers": "21"
     },
     {
       "page": "/sfd0501/entrylist.html",
-      "screenPageViews": "28",
-      "activeUsers": "24"
-    },
-    {
-      "page": "/sfd0501/entry-12984700035.html",
-      "screenPageViews": "25",
-      "activeUsers": "11"
+      "screenPageViews": "26",
+      "activeUsers": "20"
     },
     {
       "page": "/entry/2026/11/29/121254",
+      "screenPageViews": "21",
+      "activeUsers": "15"
+    },
+    {
+      "page": "/categories/software/",
       "screenPageViews": "20",
-      "activeUsers": "14"
+      "activeUsers": "2"
     },
     {
       "page": "/archive/2026/12/02",
@@ -129,14 +124,14 @@
       "activeUsers": "18"
     },
     {
-      "page": "/categories/software/",
-      "screenPageViews": "17",
-      "activeUsers": "2"
-    },
-    {
       "page": "/sfd0501/entry-12986346763.html",
       "screenPageViews": "17",
       "activeUsers": "16"
+    },
+    {
+      "page": "/sfd0501/entry-12985467222.html",
+      "screenPageViews": "16",
+      "activeUsers": "12"
     },
     {
       "page": "/sfd0501/entry-12986347026.html",
@@ -144,12 +139,12 @@
       "activeUsers": "11"
     },
     {
-      "page": "/sfd0501/page-2.html",
-      "screenPageViews": "16",
-      "activeUsers": "6"
+      "page": "/entry/2026/09/16/175531",
+      "screenPageViews": "15",
+      "activeUsers": "15"
     },
     {
-      "page": "/entry/2026/09/16/175531",
+      "page": "/entry/2026/10/24/121328",
       "screenPageViews": "15",
       "activeUsers": "15"
     },
@@ -159,9 +154,9 @@
       "activeUsers": "15"
     },
     {
-      "page": "/entry/2026/10/24/121328",
+      "page": "/entry/2026/12/26/010902",
       "screenPageViews": "14",
-      "activeUsers": "14"
+      "activeUsers": "7"
     },
     {
       "page": "/entry/2026/12/05/115938",
@@ -219,11 +214,6 @@
       "activeUsers": "10"
     },
     {
-      "page": "/sfd0501/entry-12983734526.html",
-      "screenPageViews": "10",
-      "activeUsers": "4"
-    },
-    {
       "page": "/about",
       "screenPageViews": "9",
       "activeUsers": "9"
@@ -269,19 +259,29 @@
       "activeUsers": "9"
     },
     {
+      "page": "/entry/2026/09/30/142209",
+      "screenPageViews": "9",
+      "activeUsers": "9"
+    },
+    {
       "page": "/entry/2026/10/05/073036",
       "screenPageViews": "9",
       "activeUsers": "9"
     },
     {
-      "page": "/posts/two-factor-auth-migration-guide/",
+      "page": "/entry/2026/10/14/121304",
       "screenPageViews": "9",
       "activeUsers": "9"
     },
     {
-      "page": "/sfd0501/entry-12984512324.html",
+      "page": "/entry/2026/10/20/201436",
       "screenPageViews": "9",
-      "activeUsers": "5"
+      "activeUsers": "9"
+    },
+    {
+      "page": "/sfd0501/page-2.html",
+      "screenPageViews": "9",
+      "activeUsers": "4"
     },
     {
       "page": "/sfd0501/reader.html",
@@ -314,22 +314,12 @@
       "activeUsers": "8"
     },
     {
-      "page": "/entry/2026/09/30/142209",
-      "screenPageViews": "8",
-      "activeUsers": "8"
-    },
-    {
       "page": "/entry/2026/10/01/144357",
       "screenPageViews": "8",
       "activeUsers": "8"
     },
     {
-      "page": "/entry/2026/10/14/121304",
-      "screenPageViews": "8",
-      "activeUsers": "8"
-    },
-    {
-      "page": "/entry/2026/10/20/201436",
+      "page": "/entry/2026/10/16/121422",
       "screenPageViews": "8",
       "activeUsers": "8"
     },
@@ -339,9 +329,9 @@
       "activeUsers": "4"
     },
     {
-      "page": "/sfd0501/entry-12984489443.html",
+      "page": "/sfd0501/entry-12983734526.html",
       "screenPageViews": "8",
-      "activeUsers": "3"
+      "activeUsers": "5"
     },
     {
       "page": "/archive/2026/11/29",
@@ -369,11 +359,6 @@
       "activeUsers": "7"
     },
     {
-      "page": "/entry/2026/10/16/121422",
-      "screenPageViews": "7",
-      "activeUsers": "7"
-    },
-    {
       "page": "/entry/2026/10/27/200930",
       "screenPageViews": "7",
       "activeUsers": "7"
@@ -389,16 +374,6 @@
       "activeUsers": "7"
     },
     {
-      "page": "/posts/green-cola-deep-dive-2026/",
-      "screenPageViews": "7",
-      "activeUsers": "6"
-    },
-    {
-      "page": "/sfd0501/entry-12983697400.html",
-      "screenPageViews": "7",
-      "activeUsers": "1"
-    },
-    {
       "page": "/entry/2026/09/21/012339",
       "screenPageViews": "6",
       "activeUsers": "6"
@@ -409,7 +384,17 @@
       "activeUsers": "6"
     },
     {
+      "page": "/entry/2026/10/06/073118",
+      "screenPageViews": "6",
+      "activeUsers": "6"
+    },
+    {
       "page": "/entry/2026/10/16/201240",
+      "screenPageViews": "6",
+      "activeUsers": "6"
+    },
+    {
+      "page": "/entry/2026/10/22/203106",
       "screenPageViews": "6",
       "activeUsers": "6"
     },
@@ -424,7 +409,7 @@
       "activeUsers": "5"
     },
     {
-      "page": "/sfd0501/entry-12984502731.html",
+      "page": "/posts/green-cola-deep-dive-2026/",
       "screenPageViews": "6",
       "activeUsers": "5"
     },
@@ -439,17 +424,17 @@
       "activeUsers": "5"
     },
     {
+      "page": "/entry/2026/09/17/223235",
+      "screenPageViews": "5",
+      "activeUsers": "5"
+    },
+    {
       "page": "/entry/2026/09/17/223241",
       "screenPageViews": "5",
       "activeUsers": "5"
     },
     {
       "page": "/entry/2026/09/30/112243",
-      "screenPageViews": "5",
-      "activeUsers": "5"
-    },
-    {
-      "page": "/entry/2026/10/06/073118",
       "screenPageViews": "5",
       "activeUsers": "5"
     },
@@ -469,12 +454,12 @@
       "activeUsers": "5"
     },
     {
-      "page": "/entry/2026/10/22/203106",
+      "page": "/entry/2026/10/23/074329",
       "screenPageViews": "5",
       "activeUsers": "5"
     },
     {
-      "page": "/entry/2026/10/23/074329",
+      "page": "/entry/2026/10/24/201417",
       "screenPageViews": "5",
       "activeUsers": "5"
     },
@@ -494,27 +479,27 @@
       "activeUsers": "5"
     },
     {
+      "page": "/entry/2026/12/23/202959",
+      "screenPageViews": "5",
+      "activeUsers": "4"
+    },
+    {
+      "page": "/entry/2026/12/25/173914",
+      "screenPageViews": "5",
+      "activeUsers": "3"
+    },
+    {
       "page": "/sfd0501/entry-12981847669.html",
       "screenPageViews": "5",
       "activeUsers": "5"
     },
     {
-      "page": "/sfd0501/entry-12984777895.html",
+      "page": "/sfd0501/entry-12984512324.html",
       "screenPageViews": "5",
-      "activeUsers": "5"
-    },
-    {
-      "page": "/sfd0501/popularrecentlist.html",
-      "screenPageViews": "5",
-      "activeUsers": "3"
-    },
-    {
-      "page": "/entry/2026/09/17/223222",
-      "screenPageViews": "4",
       "activeUsers": "4"
     },
     {
-      "page": "/entry/2026/09/17/223235",
+      "page": "/entry/2026/09/17/223222",
       "screenPageViews": "4",
       "activeUsers": "4"
     },
@@ -529,7 +514,7 @@
       "activeUsers": "4"
     },
     {
-      "page": "/entry/2026/10/24/201417",
+      "page": "/entry/2026/10/01/083002",
       "screenPageViews": "4",
       "activeUsers": "4"
     },
@@ -559,24 +544,39 @@
       "activeUsers": "4"
     },
     {
+      "page": "/posts/pixel-adaptive-charging-guide/",
+      "screenPageViews": "4",
+      "activeUsers": "2"
+    },
+    {
       "page": "/posts/splice-create-daw-workflow-guide-2026/",
       "screenPageViews": "4",
       "activeUsers": "4"
     },
     {
-      "page": "/posts/teenage-engineering-op1-synth-essay-2026/",
+      "page": "/sfd0501/entry-12982217087.html",
       "screenPageViews": "4",
       "activeUsers": "4"
     },
     {
       "page": "/sfd0501/entry-12982451423.html",
       "screenPageViews": "4",
+      "activeUsers": "4"
+    },
+    {
+      "page": "/sfd0501/entry-12984489443.html",
+      "screenPageViews": "4",
       "activeUsers": "3"
     },
     {
-      "page": "/sfd0501/entry-12982860591.html",
+      "page": "/sfd0501/entry-12984700035.html",
       "screenPageViews": "4",
       "activeUsers": "4"
+    },
+    {
+      "page": "/sfd0501/popularrecentlist.html",
+      "screenPageViews": "4",
+      "activeUsers": "2"
     }
   ],
   "invalid_page_paths": [],

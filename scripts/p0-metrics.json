@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-21T09:07:34+09:00",
+  "generated_at": "2026-12-28T09:32:20+09:00",
   "source_csv": "scripts/p0-sc.csv",
   "source_query_csv": "scripts/p0-sc-queries.csv",
   "aggregate_unit": "page",
   "encoding": "utf-8-sig",
   "per_page": {
     "green-cola-deep-dive-2026": {
-      "impressions": 30,
+      "impressions": 29,
       "clicks": 1,
-      "ctr": 3.33,
-      "position": 8.6
-    },
-    "anime-and-jazz": {
-      "impressions": 3,
-      "clicks": 0,
-      "ctr": 0.0,
-      "position": 23.0
-    },
-    "arita-ware-guinomi-guide": {
-      "impressions": 4,
-      "clicks": 0,
-      "ctr": 0.0,
-      "position": 80.2
+      "ctr": 3.45,
+      "position": 7.4
     },
     "canned-coffee-5choice-2026": {
-      "impressions": 4,
+      "impressions": 5,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 31.2
+      "position": 26.4
     },
     "cassette-tape-revival-2026": {
       "impressions": 4,
       "clicks": 0,
       "ctr": 0.0,
       "position": 12.5
+    },
+    "cutty-sark-deep-dive-2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0.0,
+      "position": 8.0
+    },
+    "dodecamin-zero-sakebitai-deep-dive-2026": {
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0.0,
+      "position": 5.8
     },
     "four-roses-yellow-deep-dive-2026": {
       "impressions": 1,
@@ -47,17 +47,17 @@
       "ctr": 0.0,
       "position": 13.0
     },
-    "islay-malt-5choice-2026": {
+    "jim-beam-white-deep-dive-2026": {
       "impressions": 1,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 4.0
+      "position": 79.0
     },
-    "jazz-standard-memorization-guide-2026": {
-      "impressions": 1,
+    "logic-pro-mac-songwriting-2026": {
+      "impressions": 3,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 70.0
+      "position": 8.7
     },
     "modal-jazz-challenge": {
       "impressions": 1,
@@ -65,23 +65,41 @@
       "ctr": 0.0,
       "position": 4.0
     },
-    "passkey-authentication-guide-2026": {
-      "impressions": 3,
-      "clicks": 0,
-      "ctr": 0.0,
-      "position": 103.3
-    },
-    "pc-ups-power-protection-guide-2026": {
+    "nearfield-monitors-5choice-2026": {
       "impressions": 1,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 71.0
+      "position": 12.0
     },
-    "rc-20-retro-color-v2": {
-      "impressions": 3,
+    "otsuka-match-deep-dive-2026": {
+      "impressions": 1,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 20.3
+      "position": 19.0
+    },
+    "oza-soda-deep-dive-2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0.0,
+      "position": 8.0
+    },
+    "passkey-authentication-guide-2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0.0,
+      "position": 6.0
+    },
+    "piano-practice-apps-3choice-2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0.0,
+      "position": 7.0
+    },
+    "real-gold-deep-dive-2026": {
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0.0,
+      "position": 40.2
     },
     "record-stylus-lifespan-guide-2026": {
       "impressions": 2,
@@ -101,6 +119,12 @@
       "ctr": 0.0,
       "position": 30.0
     },
+    "suntory-kakubin-deep-dive-2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0.0,
+      "position": 21.0
+    },
     "suzu-chirori-kanzake-2026": {
       "impressions": 1,
       "clicks": 0,
@@ -108,10 +132,10 @@
       "position": 11.0
     },
     "taiwan-india-whisky-climate-2026": {
-      "impressions": 8,
+      "impressions": 12,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 29.6
+      "position": 20.4
     },
     "turntable-5choice-2026": {
       "impressions": 1,
@@ -131,12 +155,6 @@
       "ctr": 0.0,
       "position": 6.7
     },
-    "yawaragi-mizu-sake-guide-2026": {
-      "impressions": 1,
-      "clicks": 0,
-      "ctr": 0.0,
-      "position": 85.0
-    },
     "yosa-soda-deep-dive-2026": {
       "impressions": 1,
       "clicks": 0,
@@ -145,35 +163,11 @@
     }
   },
   "per_query": {
-    "音楽喫茶わたべ": {
-      "impressions": 1,
-      "clicks": 0,
-      "ctr": 0.0,
-      "position": 53.0
-    },
-    "site:github.io": {
-      "impressions": 6,
-      "clicks": 0,
-      "ctr": 0.0,
-      "position": 63.3
-    },
-    "有田焼」": {
-      "impressions": 1,
-      "clicks": 0,
-      "ctr": 0.0,
-      "position": 167.0
-    },
     "缶コーヒー 砂糖の量 ランキング": {
       "impressions": 1,
       "clicks": 0,
       "ctr": 0.0,
       "position": 85.0
-    },
-    "green cola": {
-      "impressions": 1,
-      "clicks": 0,
-      "ctr": 0.0,
-      "position": 34.0
     },
     "グリーンコーラ とは": {
       "impressions": 1,
@@ -181,29 +175,29 @@
       "ctr": 0.0,
       "position": 9.0
     },
-    "グリーンコーラ 味": {
+    "ジムビーム ホワイト 違い": {
       "impressions": 1,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 27.0
+      "position": 79.0
     },
-    "rc 20 retro color レビュー": {
+    "リアル ゴールド カフェ イン": {
       "impressions": 1,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 30.0
+      "position": 42.0
     },
-    "rc-20 retro color レビュー": {
-      "impressions": 1,
+    "リアルゴールド カフェイン": {
+      "impressions": 3,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 29.0
+      "position": 39.7
     },
     "ウイスキー インド 台湾": {
-      "impressions": 7,
+      "impressions": 11,
       "clicks": 0,
       "ctr": 0.0,
-      "position": 33.7
+      "position": 22.2
     }
   },
   "articles": {
@@ -284,6 +278,15 @@
       "title": "Ableton Live 13のARA 2対応がもたらすVOCALOID・Synthesizer V制作の転換点",
       "date": "2026-11-22T12:05:00+09:00",
       "description": "2026年11月発表のAbleton Live 13は、待望のARA 2対応と新ステップシーケンサーを搭載。VOCALOIDやSynthesizer Vとの連携がどう変わるのか、従来の回避策との違いや制作フローの進化を整理します。",
+      "asins": 0,
+      "search_links": 8,
+      "amazon_links": 8
+    },
+    "bookshelf-depth-dimension-2026": {
+      "slug": "bookshelf-depth-dimension-2026",
+      "title": "本棚の奥行き25cmがちょうどいい、手元の本に合わせる寸法の考え方",
+      "date": "2026-12-25T21:05:00+09:00",
+      "description": "本棚の奥行きは何cmが使いやすいのか、文庫や単行本から大型本までの一般的なサイズをもとに25cmが目安になる理由を整理します。奥行きが深すぎるときの失敗や、手元の本に合わせた測り方まで具体的に紹介します。収納の無駄を減らすコツも解説します。",
       "asins": 0,
       "search_links": 8,
       "amazon_links": 8
@@ -594,6 +597,15 @@
       "search_links": 0,
       "amazon_links": 1
     },
+    "guitar-chromatic-fingering-design": {
+      "slug": "guitar-chromatic-fingering-design",
+      "title": "ギターのクロマチック練習を指移動の設計から見直す",
+      "date": "2026-12-23T07:34:56+09:00",
+      "description": "ギターのクロマチック練習を、12音を順に弾く反復で終わらせず、指使いとポジション移動の設計として組み立て直す方法を解説します。指の迷いを減らす工夫や、毎日の練習メニューの組み方まで丁寧にまとめたガイドです。",
+      "asins": 0,
+      "search_links": 6,
+      "amazon_links": 6
+    },
     "yawaragi-mizu-sake-guide-2026": {
       "slug": "yawaragi-mizu-sake-guide-2026",
       "title": "和らぎ水はなぜ日本酒と同量以上なのか？酔い方と味の解像度が変わる飲酒ハック",
@@ -657,6 +669,15 @@
       "search_links": 1,
       "amazon_links": 3
     },
+    "whisky-oxidation-prevention-2026": {
+      "slug": "whisky-oxidation-prevention-2026",
+      "title": "開封後のウイスキーを守る、ボトル内の空気を減らす保存術",
+      "date": "2026-12-23T17:50:00+09:00",
+      "description": "開封後のウイスキーは空気との接触で香りのバランスが少しずつ変わります。ボトル内の空気量を減らす考え方を軸に、小瓶への移し替えやパラフィルム密閉、保存環境の基本まで手順と注意点を分かりやすくまとめた実用ガイドです。今日から試せます。",
+      "asins": 2,
+      "search_links": 1,
+      "amazon_links": 3
+    },
     "turntable-5choice-2026": {
       "slug": "turntable-5choice-2026",
       "title": "アナログターンテーブル5台比較、針を落とすという儀式のために",
@@ -674,6 +695,15 @@
       "asins": 6,
       "search_links": 0,
       "amazon_links": 6
+    },
+    "developer-setup-guide-2026": {
+      "slug": "developer-setup-guide-2026",
+      "title": "開発チームの立ち上がりを速める環境構築の設計ガイド2026",
+      "date": "2026-12-27T13:10:00+09:00",
+      "description": "開発環境のセットアップを再現性と自動化の視点から整理するための実用ガイドです。仮想環境やコンテナの選び方、設定ファイルの管理、オンボーディング短縮の手順から運用時の見直しポイントまでを具体的にわかりやすく解説します。",
+      "asins": 0,
+      "search_links": 5,
+      "amazon_links": 5
     },
     "autotune-advanced-dva-pitch-correction": {
       "slug": "autotune-advanced-dva-pitch-correction",
@@ -837,14 +867,23 @@
       "search_links": 0,
       "amazon_links": 3
     },
+    "gerry-mulligan-chet-baker-cool-jazz-2026": {
+      "slug": "gerry-mulligan-chet-baker-cool-jazz-2026",
+      "title": "Gerry MulliganとChet Bakerが描いた、西海岸クールジャズの輪郭",
+      "date": "2026-12-24T22:45:00+09:00",
+      "description": "1950年代のアメリカ西海岸で広がったクールジャズを、Gerry MulliganとChet Bakerのピアノレス・カルテットと歌声から読み解きます。初めての一枚の選び方から聴き比べの手順、つまずきの避け方まで具体的に案内します。",
+      "asins": 0,
+      "search_links": 7,
+      "amazon_links": 7
+    },
     "great-gatsby-1925-jazz-age": {
       "slug": "great-gatsby-1925-jazz-age",
-      "title": "狂騒の光が落とす影──1925年に生まれた『グレート・ギャツビー』を時代から読む",
-      "date": "2026-12-12T07:32:26+09:00",
-      "description": "1925年4月10日に刊行された『グレート・ギャツビー』を、狂騒の20年代と禁酒法時代という背景から読み直します。華やかな宴の奥に潜む虚無や、語り手ニックの眼差しが映すアメリカンドリームの変質を丁寧にたどるエッセイです。",
+      "title": "1925年に刊行された『グレート・ギャツビー』を、ジャズ・エイジの光と影から読み直す",
+      "date": "2026-12-25T08:35:00+09:00",
+      "description": "1925年4月に世に出た『グレート・ギャツビー』を、1922年の夏の舞台設定とジャズ・エイジの空気から読み直します。フランシス・クガートの装丁画にも触れながら、華やかさと虚無が重なる物語の輪郭を丁寧にたどっていきます。",
       "asins": 0,
-      "search_links": 9,
-      "amazon_links": 9
+      "search_links": 7,
+      "amazon_links": 7
     },
     "daiku-december-japan-2026": {
       "slug": "daiku-december-japan-2026",
@@ -872,6 +911,15 @@
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
+    },
+    "casablanca-hays-code-1942": {
+      "slug": "casablanca-hays-code-1942",
+      "title": "映画『カサブランカ』の誕生背景、検閲コードと実在の難民たちが残した軌跡",
+      "date": "2026-12-25T00:05:00+09:00",
+      "description": "1942年公開の映画『カサブランカ』は、制作当時のヘイズ・コードによる厳しい検閲や、実在の欧州難民である俳優たちの出演によって独自の物語と緊張感を獲得しました。戦時下ハリウッドが描いた理想と歴史的背景を深く紐解きます。",
+      "asins": 0,
+      "search_links": 2,
+      "amazon_links": 2
     },
     "can-chill-salt-ice-water-2026": {
       "slug": "can-chill-salt-ice-water-2026",
@@ -971,6 +1019,15 @@
       "asins": 5,
       "search_links": 0,
       "amazon_links": 5
+    },
+    "2026w48-017": {
+      "slug": "2026w48-017",
+      "title": "ニット帽を形と素材で選ぶ。ウールとアクリルの違いがわかる基準",
+      "date": "2026-12-23T23:01:54+09:00",
+      "description": "ニット帽の形と素材による違いを、ウールとアクリルの保温性や手入れのしやすさ、編み方やフィット感まで整理しました。日常に取り入れやすい形の選び方から、素材ごとの長所と注意点、失敗を避けるコツまで具体的にわかりやすくまとめます。",
+      "asins": 0,
+      "search_links": 12,
+      "amazon_links": 12
     },
     "headphone-hydrolysis-parts": {
       "slug": "headphone-hydrolysis-parts",
@@ -1088,6 +1145,15 @@
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
+    },
+    "spirited-away-bathhouse-world-rules": {
+      "slug": "spirited-away-bathhouse-world-rules",
+      "title": "『千と千尋の神隠し』を読み解く、湯屋の建築的着想と名前をめぐる掟",
+      "date": "2026-12-23T21:34:58+09:00",
+      "description": "『千と千尋の神隠し』の舞台である湯屋を、銭湯文化や江戸東京たてもの園・道後温泉の着想と重ねながら読み解きます。名前を奪う契約や働く掟など、作中のルールが物語に与える意味を確認できる事実に沿って静かにたどります。",
+      "asins": 0,
+      "search_links": 0,
+      "amazon_links": 0
     },
     "dolby-atmos-headphone-binaural-start-2026": {
       "slug": "dolby-atmos-headphone-binaural-start-2026",
@@ -1224,6 +1290,15 @@
       "search_links": 0,
       "amazon_links": 1
     },
+    "room-co2-ventilation-1000ppm": {
+      "slug": "room-co2-ventilation-1000ppm",
+      "title": "室内のCO2濃度を記録して換気のタイミングを決める手順",
+      "date": "2026-12-22T08:17:21+09:00",
+      "description": "部屋のCO2濃度を定期的に測って記録し、1000ppmを手がかりに換気のタイミングを判断する手順をまとめます。法令上の基準と換気量の計算式、測定位置のそろえ方、日々のログの付け方まで自分の部屋で運用できる形に整理します。",
+      "asins": 0,
+      "search_links": 0,
+      "amazon_links": 0
+    },
     "scarlett-2i2-deep-dive-2026": {
       "slug": "scarlett-2i2-deep-dive-2026",
       "title": "Focusrite Scarlett 2i2(4th Gen)を一台だけ、とことん検分する",
@@ -1232,6 +1307,15 @@
       "asins": 1,
       "search_links": 0,
       "amazon_links": 1
+    },
+    "tech-practical-guide-2026": {
+      "slug": "tech-practical-guide-2026",
+      "title": "手を動かして育てる技術力の実践ガイド2026",
+      "date": "2026-12-28T08:38:51+09:00",
+      "description": "GitHubやMDN Web Docsを手がかりに、技術を着実に身につけるための考え方と具体的な手順をわかりやすく整理します。自動化やCIの小さな始め方、技術選定の見極め方、現場で起きやすい失敗を防ぐコツまで一通り解説します。",
+      "asins": 0,
+      "search_links": 10,
+      "amazon_links": 10
     },
     "rme-babyface-pro-fs-deep-dive-2026": {
       "slug": "rme-babyface-pro-fs-deep-dive-2026",
@@ -1701,6 +1785,24 @@
       "search_links": 0,
       "amazon_links": 1
     },
+    "ice-shape-melting-speed": {
+      "slug": "ice-shape-melting-speed",
+      "title": "氷の形で変わる溶けにくさ、角氷・球氷・クラッシュアイスの選び分け",
+      "date": "2026-12-23T20:19:18+09:00",
+      "description": "角氷・球氷・クラッシュアイスを同じ体積で比べると、表面積の違いが融解速度と薄まり方を左右します。融解熱334J/gや球氷の表面積が約24%小さいという数値をもとに、冷えやすさと薄まりにくさの観点から製氷型の選び方を解説します。",
+      "asins": 0,
+      "search_links": 11,
+      "amazon_links": 11
+    },
+    "room-monitor-placement-6tatami": {
+      "slug": "room-monitor-placement-6tatami",
+      "title": "6畳デスクで低音を整える、スピーカー距離と机の向きの決め方",
+      "date": "2026-12-25T17:06:05+09:00",
+      "description": "6畳の部屋でモニタースピーカーを使うときの机の向き、壁からの距離、聴取位置の決め方をメーカー公開情報をもとに整理します。低音の膨らみや定位のぼやけを減らすための配置手順と、机上設置で避けたい点を具体的にまとめました。",
+      "asins": 0,
+      "search_links": 6,
+      "amazon_links": 6
+    },
     "nanbu-tetsubin-kanzake-yusen": {
       "slug": "nanbu-tetsubin-kanzake-yusen",
       "title": "南部鉄器の鉄瓶を燗の湯煎に使うと、なぜ温度が落ちにくいのか",
@@ -1980,6 +2082,15 @@
       "search_links": 0,
       "amazon_links": 3
     },
+    "black-tea-milk-astringency": {
+      "slug": "black-tea-milk-astringency",
+      "title": "紅茶にミルクを足すと渋みがほどける理由、タンパク質がつくる変化",
+      "date": "2026-12-23T12:05:00+09:00",
+      "description": "紅茶にミルクを加えると渋みが和らぐ理由を、茶ポリフェノール（タンニン）と乳タンパク質カゼインの結合からわかりやすく解説します。植物性ミルクとの違いや、合う茶葉、自宅で失敗しにくい淹れ方のコツもあわせて丁寧に整理します。",
+      "asins": 0,
+      "search_links": 5,
+      "amazon_links": 5
+    },
     "mineral-water-hardness-guide": {
       "slug": "mineral-water-hardness-guide",
       "title": "ミネラルウォーターの硬度表示を読む！軟水・中硬水・硬水の数値と用途別の選び方",
@@ -2186,6 +2297,15 @@
       "asins": 4,
       "search_links": 0,
       "amazon_links": 4
+    },
+    "usb-c-charger-100w-vs-140w": {
+      "slug": "usb-c-charger-100w-vs-140w",
+      "title": "ノートPC充電は140Wで必ず速くなるわけではない 100Wとの違いを受け入れ仕様から考える",
+      "date": "2026-12-26T00:15:00+09:00",
+      "description": "USB-C充電器の100Wと140Wは、数字の大きさだけで選ぶと期待どおりに速くならない場合があります。USB PD 3.1やEPRの違いとノートPC側の受け入れ仕様から、速度差が出る条件と確認手順を丁寧に整理します。",
+      "asins": 2,
+      "search_links": 3,
+      "amazon_links": 5
     },
     "icy-spark-canada-dry-lemon-deep-dive-2026": {
       "slug": "icy-spark-canada-dry-lemon-deep-dive-2026",
@@ -2952,6 +3072,15 @@
       "search_links": 2,
       "amazon_links": 2
     },
+    "arturia-keylab-essential-mk3-49-61": {
+      "slug": "arturia-keylab-essential-mk3-49-61",
+      "title": "机の広さと弾き方で決めるArturia KeyLab Essential mk3の49鍵・61鍵",
+      "date": "2026-12-22T12:01:37+09:00",
+      "description": "Arturia KeyLab Essential mk3の49鍵と61鍵を、机上の置き方や2.5インチ液晶、9本フェーダー、DAW連携の観点から比較します。自宅の制作環境に合う1台を選ぶ判断材料を、演奏スタイル別に整理しました。",
+      "asins": 2,
+      "search_links": 3,
+      "amazon_links": 5
+    },
     "jazz-listening-guide-2026": {
       "slug": "jazz-listening-guide-2026",
       "title": "ジャズの名盤リストはなぜ続かないのか、聴く順番と入門書の組み立て方",
@@ -3042,6 +3171,15 @@
       "search_links": 0,
       "amazon_links": 0
     },
+    "islay-peat-phenols-2026": {
+      "slug": "islay-peat-phenols-2026",
+      "title": "PPMの数値だけでは見えない、アイラモルトのピート香を分ける条件",
+      "date": "2026-12-25T18:40:01+09:00",
+      "description": "アイラモルトの強いスモーキーさを語る指標であるフェノール値（PPM）の正しい読み方を丁寧に解説します。麦芽乾燥の工程や仕込み水の役割、蒸溜所ごとの数値比較から個性の源泉を整理し、自分に合う一杯選びに役立つ視点を紹介します。",
+      "asins": 1,
+      "search_links": 2,
+      "amazon_links": 3
+    },
     "shigaraki-guinomi-hiiro": {
       "slug": "shigaraki-guinomi-hiiro",
       "title": "信楽焼のぐい呑みは、なぜ土のざらつきを残したまま焼かれるのか",
@@ -3050,6 +3188,15 @@
       "asins": 3,
       "search_links": 0,
       "amazon_links": 3
+    },
+    "music-listening-environment-2026": {
+      "slug": "music-listening-environment-2026",
+      "title": "自宅で音の立体感を育てるリスニング環境の整え方",
+      "date": "2026-12-27T21:20:00+09:00",
+      "description": "ステレオやイマーシブオーディオの違いを手がかりに、自宅で音の立体感を育てるリスニング環境の考え方をまとめました。スピーカー配置や部屋の反射の考え方、よくある失敗の避け方と今日から試せる確認手順まで順番に紹介します。",
+      "asins": 0,
+      "search_links": 6,
+      "amazon_links": 6
     },
     "git-worktree-multiple-branches-notes": {
       "slug": "git-worktree-multiple-branches-notes",
@@ -3167,6 +3314,15 @@
       "asins": 0,
       "search_links": 0,
       "amazon_links": 0
+    },
+    "desk-height-ergonomics-guide": {
+      "slug": "desk-height-ergonomics-guide",
+      "title": "身長で決めるデスクと椅子の高さ、無理のない姿勢をつくる寸法の考え方",
+      "date": "2026-12-22T23:03:31+09:00",
+      "description": "身長を手がかりに椅子の座面高とデスクの天板高を決める方法を、実際の作業姿勢に結びつけて解説します。肘と膝を90度に保つ目安や170cmの寸法例、日々の作業で崩れにくい調整手順と確認ポイントをわかりやすく整理しました。",
+      "asins": 0,
+      "search_links": 10,
+      "amazon_links": 10
     },
     "hugo-build-time-measure-2026": {
       "slug": "hugo-build-time-measure-2026",
@@ -3329,6 +3485,15 @@
       "asins": 10,
       "search_links": 0,
       "amazon_links": 10
+    },
+    "dev-jissen-guide-2026": {
+      "slug": "dev-jissen-guide-2026",
+      "title": "コードを書く前に整えたい、2026年の開発実務を支える土台",
+      "date": "2026-12-27T23:59:59+09:00",
+      "description": "2026年の開発で成果を安定させるために、バージョン管理・自動化・環境構築・仕様共有の要点を実務目線で整理します。GitHubを軸にした進め方と、今日から試せる手順、つまずきの避け方まで丁寧にまとめた保存版の実践ガイドです。",
+      "asins": 0,
+      "search_links": 6,
+      "amazon_links": 6
     },
     "bourbon-5choice-2026": {
       "slug": "bourbon-5choice-2026",

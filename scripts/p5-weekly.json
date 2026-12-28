@@ -1,219 +1,219 @@
 {
-  "generated_at": "2026-12-21 09:07 JST",
-  "total_views": 4684,
-  "previous_total": 4098,
+  "generated_at": "2026-12-28 09:32 JST",
+  "total_views": 4986,
+  "previous_total": 4684,
   "gainers": [
     {
-      "slug": "suntory-kakubin-deep-dive-2026",
-      "title": "ハイボール文化の原点、サントリー角瓶を飲み直す",
-      "views": 23,
-      "delta": 23,
-      "amazon_links": 1
-    },
-    {
-      "slug": "peacock-acf38-sake-set-deep-dive-2026",
-      "title": "温度を止める徳利、ピーコックの真空二重構造 酒器セット",
+      "slug": "usb-c-charger-100w-vs-140w",
+      "title": "ノートPC充電は140Wで必ず速くなるわけではない 100Wとの違いを受け入れ仕様から考える",
       "views": 14,
       "delta": 14,
-      "amazon_links": 1
-    },
-    {
-      "slug": "dr-pepper-23-flavors-deep-dive-2026",
-      "title": "ドクターペッパーの23種類のフレーバー、薬局生まれの味がコーラと呼ばれない理由",
-      "views": 7,
-      "delta": 7,
-      "amazon_links": 1
-    },
-    {
-      "slug": "scotch-whisky-5choice-2026",
-      "title": "スコッチウイスキー5本を飲み比べ、グラスの中のもうひとつの制作環境",
-      "views": 35,
-      "delta": 5,
       "amazon_links": 5
     },
     {
-      "slug": "dtm-backup-3-2-1-ssd-hdd-cloud-2026",
-      "title": "3-2-1バックアップをDTMに当てはめる。録った音はクラウドへ、サンプルは手元のHDDへ",
-      "views": 5,
-      "delta": 5,
-      "amazon_links": 3
+      "slug": "scarlett-2i2-deep-dive-2026",
+      "title": "Focusrite Scarlett 2i2(4th Gen)を一台だけ、とことん検分する",
+      "views": 40,
+      "delta": 4,
+      "amazon_links": 1
     },
     {
-      "slug": "jazz-masterpieces-beginner",
-      "title": "ジャズ名盤入門、最初に聴きたい10枚を時代順に",
-      "views": 23,
+      "slug": "bebop-52nd-street-nights",
+      "title": "Charlie ParkerとDizzy Gillespie、ビバップが生まれた1940年代ニューヨークの5年間",
+      "views": 31,
       "delta": 4,
       "amazon_links": 4
     },
     {
-      "slug": "satsuma-kiriko-guinomi-bokashi-2026",
-      "title": "薩摩切子のぐい呑みは色ガラスが約3mm。削って生まれる「ぼかし」が冷酒の色を変える",
-      "views": 20,
+      "slug": "japanese-whisky-distilleries-lineup-2026",
+      "title": "ジャパニーズウイスキーの蒸溜所を7つ巡る、山崎の霧から余市の石炭の火まで",
+      "views": 14,
       "delta": 4,
-      "amazon_links": 3
+      "amazon_links": 7
     },
     {
-      "slug": "cafe-jazz-lounge-piano-2026",
-      "title": "2026年のカフェジャズとラウンジピアノ、Moonlight Jazz Blueが紡ぐ静けさ",
-      "views": 16,
+      "slug": "ace-studio-ai-vocal-synthesis-2026",
+      "title": "ACE Studioの140を超える声に、打ち込んだメロディと歌詞を渡して歌わせる",
+      "views": 13,
       "delta": 4,
-      "amazon_links": 3
+      "amazon_links": 1
     },
     {
-      "slug": "background-music-focus-listening-2026",
-      "title": "作業中のBGMで、耳は何を聞き流しているのか。歌詞が邪魔をする理由とサティの家具の音楽",
+      "slug": "mesh-wifi-vs-extender-wifi7-guide-2026",
+      "title": "中継機を足すと速度が半分になる理由、メッシュWi-FiとWi-Fi 7のMLOは何を変えたか",
       "views": 12,
+      "delta": 4,
+      "amazon_links": 3
+    },
+    {
+      "slug": "dr-pepper-23-flavors-deep-dive-2026",
+      "title": "ドクターペッパーの23種類のフレーバー、薬局生まれの味がコーラと呼ばれない理由",
+      "views": 11,
+      "delta": 4,
+      "amazon_links": 1
+    },
+    {
+      "slug": "rsync-differential-backup-guide",
+      "title": "外付けSSDを毎回コピーしない、rsync差分バックアップの組み立て方",
+      "views": 6,
       "delta": 4,
       "amazon_links": 0
     },
     {
-      "slug": "nearfield-monitors-5choice-2026",
-      "title": "モニタースピーカー5台、机の上の低音はバスレフポートの向きで変わる",
-      "views": 12,
-      "delta": 4,
-      "amazon_links": 16
+      "slug": "ableton-live-12-session-view-2026",
+      "title": "Ableton Live 12のセッションビューが変える作曲の順番",
+      "views": 30,
+      "delta": 3,
+      "amazon_links": 5
+    },
+    {
+      "slug": "jazz-masterpieces-beginner",
+      "title": "ジャズ名盤入門、最初に聴きたい10枚を時代順に",
+      "views": 26,
+      "delta": 3,
+      "amazon_links": 4
     }
   ],
   "next_candidates": [
     {
       "slug": "scarlett-2i2-deep-dive-2026",
       "title": "Focusrite Scarlett 2i2(4th Gen)を一台だけ、とことん検分する",
-      "views": 36,
-      "delta": 2,
+      "views": 40,
+      "delta": 4,
       "amazon_links": 1
+    },
+    {
+      "slug": "windows-11-26h2-memory-daw-2026",
+      "title": "Windows 11 26H2で減った起動時メモリ、DAWの制作PCで効く設定と効かない設定",
+      "views": 36,
+      "delta": 1,
+      "amazon_links": 4
     },
     {
       "slug": "scotch-whisky-5choice-2026",
       "title": "スコッチウイスキー5本を飲み比べ、グラスの中のもうひとつの制作環境",
       "views": 35,
-      "delta": 5,
+      "delta": 0,
       "amazon_links": 5
-    },
-    {
-      "slug": "windows-11-26h2-memory-daw-2026",
-      "title": "Windows 11 26H2で減った起動時メモリ、DAWの制作PCで効く設定と効かない設定",
-      "views": 35,
-      "delta": 1,
-      "amazon_links": 4
     },
     {
       "slug": "statement-hat-trend-2026",
       "title": "帽子が主役になる秋冬2026、ステートメントハットの選び方",
-      "views": 32,
+      "views": 33,
       "delta": 1,
       "amazon_links": 2
     },
     {
       "slug": "technics-sl1200mk7-deep-dive-2026",
       "title": "Technics SL-1200MK7、半世紀の現場が選び続けた基準機",
-      "views": 32,
-      "delta": 2,
+      "views": 33,
+      "delta": 1,
       "amazon_links": 1
     },
     {
       "slug": "mitsuya-cider-zero-deep-dive-2026",
       "title": "三ツ矢サイダーZEROは142年目に見つけたゼロの答え",
-      "views": 31,
-      "delta": 2,
-      "amazon_links": 1
-    },
-    {
-      "slug": "nousaku-tin-sake-set-deep-dive-2026",
-      "title": "曲がる錫が酒をやわらげる、能作 本錫100%酒器セット",
-      "views": 30,
-      "delta": 2,
-      "amazon_links": 1
-    },
-    {
-      "slug": "arita-enka-sake-set-deep-dive-2026",
-      "title": "有田焼 炎華の酒器セット、黒い炎をまとう徳利とぐい呑み",
-      "views": 29,
+      "views": 32,
       "delta": 1,
       "amazon_links": 1
     },
     {
-      "slug": "modern-spiritual-jazz-2026",
-      "title": "Kamasi WashingtonとDinner Partyが拓く、スピリチュアルジャズの新潮流",
-      "views": 29,
-      "delta": 2,
-      "amazon_links": 3
+      "slug": "bebop-52nd-street-nights",
+      "title": "Charlie ParkerとDizzy Gillespie、ビバップが生まれた1940年代ニューヨークの5年間",
+      "views": 31,
+      "delta": 4,
+      "amazon_links": 4
+    },
+    {
+      "slug": "nousaku-tin-sake-set-deep-dive-2026",
+      "title": "曲がる錫が酒をやわらげる、能作 本錫100%酒器セット",
+      "views": 31,
+      "delta": 1,
+      "amazon_links": 1
+    },
+    {
+      "slug": "ableton-live-12-session-view-2026",
+      "title": "Ableton Live 12のセッションビューが変える作曲の順番",
+      "views": 30,
+      "delta": 3,
+      "amazon_links": 5
     },
     {
       "slug": "jazz-instruments-guide",
       "title": "リズム隊とホーンから知る、ジャズの楽器入門",
-      "views": 28,
+      "views": 30,
       "delta": 2,
       "amazon_links": 4
     },
     {
       "slug": "jazz-listening-guide-2026",
       "title": "ジャズの名盤リストはなぜ続かないのか、聴く順番と入門書の組み立て方",
-      "views": 28,
+      "views": 30,
       "delta": 2,
       "amazon_links": 4
     },
     {
-      "slug": "ableton-live-12-session-view-2026",
-      "title": "Ableton Live 12のセッションビューが変える作曲の順番",
-      "views": 27,
-      "delta": 3,
-      "amazon_links": 5
+      "slug": "modern-spiritual-jazz-2026",
+      "title": "Kamasi WashingtonとDinner Partyが拓く、スピリチュアルジャズの新潮流",
+      "views": 30,
+      "delta": 1,
+      "amazon_links": 3
     },
     {
-      "slug": "bebop-52nd-street-nights",
-      "title": "Charlie ParkerとDizzy Gillespie、ビバップが生まれた1940年代ニューヨークの5年間",
-      "views": 27,
-      "delta": 2,
-      "amazon_links": 4
+      "slug": "arita-enka-sake-set-deep-dive-2026",
+      "title": "有田焼 炎華の酒器セット、黒い炎をまとう徳利とぐい呑み",
+      "views": 29,
+      "delta": 0,
+      "amazon_links": 1
     },
     {
       "slug": "bottled-cider-5choice-2026",
       "title": "びんのサイダーはなぜ懐かしい味がするのか。三ツ矢・有馬・養老など5本の甘さと香りを比べる",
-      "views": 27,
+      "views": 28,
       "delta": 1,
       "amazon_links": 3
+    },
+    {
+      "slug": "bourbon-5choice-2026",
+      "title": "バーボン5本、甘さを決めるのはライ麦の比率と樽の焼き方",
+      "views": 28,
+      "delta": 2,
+      "amazon_links": 6
+    },
+    {
+      "slug": "launchkey-mk4-key-range",
+      "title": "Launchkey MK4に88鍵が加わり、選ぶ基準が鍵数だけになった",
+      "views": 28,
+      "delta": 2,
+      "amazon_links": 8
     },
     {
       "slug": "coca-cola-zero-deep-dive-2026",
       "title": "コカ・コーラ ゼロ、罪悪感を引き算したもうひとつの黒い炭酸",
       "views": 27,
-      "delta": 2,
+      "delta": 0,
       "amazon_links": 1
+    },
+    {
+      "slug": "cool-jazz-birth-of-the-cool",
+      "title": "Miles Davis『Birth of the Cool』からChet Bakerの西海岸へ、クール・ジャズの時代",
+      "views": 27,
+      "delta": 1,
+      "amazon_links": 2
     },
     {
       "slug": "crystal-spark-grape-deep-dive-2026",
       "title": "香りだけで満足できるか？CRYSTAL SPARK グレープソーダの無糖設計",
       "views": 27,
-      "delta": 1,
+      "delta": 0,
       "amazon_links": 1
     },
     {
       "slug": "jazz-style-menswear-2026",
       "title": "Gen-Zが着こなすジャズ・メンズウェア、フォーマルと自由の新しい関係",
       "views": 27,
-      "delta": 2,
-      "amazon_links": 3
-    },
-    {
-      "slug": "2026-jazz-new-albums-jon-batiste-chihiro-yamanaka",
-      "title": "Jon Batiste『Black Mozart』と山中千尋25周年、2026年のジャズ新作を聴く",
-      "views": 26,
-      "delta": 1,
-      "amazon_links": 2
-    },
-    {
-      "slug": "bourbon-5choice-2026",
-      "title": "バーボン5本、甘さを決めるのはライ麦の比率と樽の焼き方",
-      "views": 26,
-      "delta": 2,
-      "amazon_links": 6
-    },
-    {
-      "slug": "cool-jazz-birth-of-the-cool",
-      "title": "Miles Davis『Birth of the Cool』からChet Bakerの西海岸へ、クール・ジャズの時代",
-      "views": 26,
       "delta": 0,
-      "amazon_links": 2
+      "amazon_links": 3
     }
   ],
   "no_link_high_views": [
@@ -221,70 +221,70 @@
       "slug": "chrome-mv3-ublock-origin-lite-2026",
       "title": "uBlock Origin Liteで広告はどこまで消えるか、Manifest V3のChromeに残った機能と手放した機能",
       "views": 33,
-      "delta": 2,
+      "delta": 0,
       "amazon_links": 0
     },
     {
       "slug": "digital-performer-12-chunks-2026",
       "title": "Digital Performer 12のチャンクは、映画1本分のキューを1つのファイルに収める",
-      "views": 25,
+      "views": 26,
       "delta": 1,
       "amazon_links": 0
     },
     {
       "slug": "logic-pro-mac-songwriting-2026",
       "title": "Logic Pro 12は3万円の買い切りで、どこまで一人で曲を作れるのか",
-      "views": 21,
-      "delta": 1,
+      "views": 23,
+      "delta": 2,
       "amazon_links": 0
     },
     {
       "slug": "free-plugin-mix-eq-comp-reverb-2026",
       "title": "無料プラグイン3本でミックスはどこまで作れるか、EQ・コンプ・リバーブを1本ずつ選ぶ",
-      "views": 19,
-      "delta": 3,
+      "views": 20,
+      "delta": 1,
       "amazon_links": 0
     },
     {
       "slug": "hello",
       "title": "はじめまして、Studio Notesです",
-      "views": 19,
-      "delta": 0,
+      "views": 20,
+      "delta": 1,
       "amazon_links": 0
     },
     {
       "slug": "shiboritate-sake-winter-namazake-2026",
       "title": "しぼりたての日本酒は11月から春までしか並ばない。寒造りと火入れ0回の生酒を数字で読む",
-      "views": 16,
-      "delta": 2,
-      "amazon_links": 0
-    },
-    {
-      "slug": "izotope-ozone-12-master-assistant-2026",
-      "title": "Ozone 12のマスタリングアシスタントは提案まで。受け入れる前に聴く低域・音量・ステレオ幅の3か所",
-      "views": 13,
-      "delta": 1,
-      "amazon_links": 0
-    },
-    {
-      "slug": "vocalign-7-multitrack",
-      "title": "VocAlign 7のマルチトラック編集でハモリとダブルをまとめて揃える",
-      "views": 13,
-      "delta": 1,
-      "amazon_links": 0
-    },
-    {
-      "slug": "windows-asio-wasapi-latency-troubleshooting",
-      "title": "ASIOとWASAPIの音切れ、疑う順番はドライバ方式・バッファ・DPCの3段階",
-      "views": 13,
+      "views": 18,
       "delta": 2,
       "amazon_links": 0
     },
     {
       "slug": "audacity-4-guide-2026",
       "title": "Audacity 4、25年ぶりの全面刷新。Qtエンジンが開く編集の新しい流れ",
-      "views": 12,
+      "views": 15,
+      "delta": 3,
+      "amazon_links": 0
+    },
+    {
+      "slug": "windows-asio-wasapi-latency-troubleshooting",
+      "title": "ASIOとWASAPIの音切れ、疑う順番はドライバ方式・バッファ・DPCの3段階",
+      "views": 14,
       "delta": 1,
+      "amazon_links": 0
+    },
+    {
+      "slug": "background-music-focus-listening-2026",
+      "title": "作業中のBGMで、耳は何を聞き流しているのか。歌詞が邪魔をする理由とサティの家具の音楽",
+      "views": 13,
+      "delta": 1,
+      "amazon_links": 0
+    },
+    {
+      "slug": "izotope-ozone-12-master-assistant-2026",
+      "title": "Ozone 12のマスタリングアシスタントは提案まで。受け入れる前に聴く低域・音量・ステレオ幅の3か所",
+      "views": 13,
+      "delta": 0,
       "amazon_links": 0
     }
   ],
@@ -346,94 +346,94 @@
     "last_collected_at": "2026-11-20T18:45:57+09:00"
   },
   "ga4": {
-    "generated_at": "2026-12-21T09:07:26+09:00",
+    "generated_at": "2026-12-28T09:32:12+09:00",
     "property_id": "555729014",
     "date_range": "30daysAgo 〜 yesterday",
     "totals": {
-      "screenPageViews": "2220",
-      "activeUsers": "1402",
-      "eventCount": "6412",
-      "sessions": "1681",
-      "keyEvents": "14"
+      "screenPageViews": "1897",
+      "activeUsers": "1251",
+      "eventCount": "5647",
+      "sessions": "1515",
+      "keyEvents": "16"
     },
     "host_totals": [
       {
-        "host": "ameblo.jp",
-        "screenPageViews": "995",
-        "activeUsers": "506",
-        "sessions": "692"
+        "host": "kinbro.hatenablog.com",
+        "screenPageViews": "987",
+        "activeUsers": "707",
+        "sessions": "795"
       },
       {
-        "host": "kinbro.hatenablog.com",
-        "screenPageViews": "934",
-        "activeUsers": "672",
-        "sessions": "745"
+        "host": "ameblo.jp",
+        "screenPageViews": "675",
+        "activeUsers": "353",
+        "sessions": "514"
       },
       {
         "host": "kingsworksub-jpg.github.io",
-        "screenPageViews": "291",
-        "activeUsers": "224",
-        "sessions": "246"
+        "screenPageViews": "235",
+        "activeUsers": "191",
+        "sessions": "206"
       }
     ],
     "github_totals": {
-      "screenPageViews": "291",
-      "activeUsers": "224",
-      "sessions": "246"
+      "screenPageViews": "235",
+      "activeUsers": "191",
+      "sessions": "206"
     },
     "posts_totals": {
-      "screenPageViews": "117",
-      "activeUsers": "94",
-      "eventCount": "474"
+      "screenPageViews": "92",
+      "activeUsers": "83",
+      "eventCount": "407"
     },
     "event_totals": [
       {
         "event": "page_view",
-        "count": "2220"
+        "count": "1897"
       },
       {
         "event": "session_start",
-        "count": "1687"
+        "count": "1516"
       },
       {
         "event": "first_visit",
-        "count": "1401"
+        "count": "1250"
       },
       {
         "event": "user_engagement",
-        "count": "522"
+        "count": "435"
       },
       {
         "event": "scroll",
-        "count": "263"
+        "count": "233"
       },
       {
         "event": "click",
-        "count": "204"
+        "count": "180"
       },
       {
         "event": "article_progress",
-        "count": "81"
+        "count": "97"
       },
       {
         "event": "internal_link_click",
-        "count": "20"
+        "count": "23"
       },
       {
         "event": "article_read",
-        "count": "14"
+        "count": "16"
       }
     ],
     "top_pages": [
       {
         "page": "/sfd0501/",
-        "screenPageViews": "669",
-        "activeUsers": "399"
+        "screenPageViews": "448",
+        "activeUsers": "255"
       },
       {
         "page": "/",
-        "screenPageViews": "272",
-        "activeUsers": "85"
+        "screenPageViews": "265",
+        "activeUsers": "83"
       },
       {
         "page": "/entry/2026/12/05/120900",
@@ -441,29 +441,24 @@
         "activeUsers": "29"
       },
       {
-        "page": "/sfd0501/entry-12985467222.html",
-        "screenPageViews": "36",
-        "activeUsers": "22"
-      },
-      {
         "page": "/sfd0501/entry-12986400604.html",
-        "screenPageViews": "34",
-        "activeUsers": "20"
+        "screenPageViews": "36",
+        "activeUsers": "21"
       },
       {
         "page": "/sfd0501/entrylist.html",
-        "screenPageViews": "28",
-        "activeUsers": "24"
-      },
-      {
-        "page": "/sfd0501/entry-12984700035.html",
-        "screenPageViews": "25",
-        "activeUsers": "11"
+        "screenPageViews": "26",
+        "activeUsers": "20"
       },
       {
         "page": "/entry/2026/11/29/121254",
+        "screenPageViews": "21",
+        "activeUsers": "15"
+      },
+      {
+        "page": "/categories/software/",
         "screenPageViews": "20",
-        "activeUsers": "14"
+        "activeUsers": "2"
       },
       {
         "page": "/archive/2026/12/02",
@@ -476,14 +471,14 @@
         "activeUsers": "18"
       },
       {
-        "page": "/categories/software/",
-        "screenPageViews": "17",
-        "activeUsers": "2"
-      },
-      {
         "page": "/sfd0501/entry-12986346763.html",
         "screenPageViews": "17",
         "activeUsers": "16"
+      },
+      {
+        "page": "/sfd0501/entry-12985467222.html",
+        "screenPageViews": "16",
+        "activeUsers": "12"
       },
       {
         "page": "/sfd0501/entry-12986347026.html",
@@ -491,12 +486,12 @@
         "activeUsers": "11"
       },
       {
-        "page": "/sfd0501/page-2.html",
-        "screenPageViews": "16",
-        "activeUsers": "6"
+        "page": "/entry/2026/09/16/175531",
+        "screenPageViews": "15",
+        "activeUsers": "15"
       },
       {
-        "page": "/entry/2026/09/16/175531",
+        "page": "/entry/2026/10/24/121328",
         "screenPageViews": "15",
         "activeUsers": "15"
       },
@@ -506,9 +501,9 @@
         "activeUsers": "15"
       },
       {
-        "page": "/entry/2026/10/24/121328",
+        "page": "/entry/2026/12/26/010902",
         "screenPageViews": "14",
-        "activeUsers": "14"
+        "activeUsers": "7"
       },
       {
         "page": "/entry/2026/12/05/115938",
@@ -566,11 +561,6 @@
         "activeUsers": "10"
       },
       {
-        "page": "/sfd0501/entry-12983734526.html",
-        "screenPageViews": "10",
-        "activeUsers": "4"
-      },
-      {
         "page": "/about",
         "screenPageViews": "9",
         "activeUsers": "9"
@@ -616,19 +606,29 @@
         "activeUsers": "9"
       },
       {
+        "page": "/entry/2026/09/30/142209",
+        "screenPageViews": "9",
+        "activeUsers": "9"
+      },
+      {
         "page": "/entry/2026/10/05/073036",
         "screenPageViews": "9",
         "activeUsers": "9"
       },
       {
-        "page": "/posts/two-factor-auth-migration-guide/",
+        "page": "/entry/2026/10/14/121304",
         "screenPageViews": "9",
         "activeUsers": "9"
       },
       {
-        "page": "/sfd0501/entry-12984512324.html",
+        "page": "/entry/2026/10/20/201436",
         "screenPageViews": "9",
-        "activeUsers": "5"
+        "activeUsers": "9"
+      },
+      {
+        "page": "/sfd0501/page-2.html",
+        "screenPageViews": "9",
+        "activeUsers": "4"
       },
       {
         "page": "/sfd0501/reader.html",
@@ -661,22 +661,12 @@
         "activeUsers": "8"
       },
       {
-        "page": "/entry/2026/09/30/142209",
-        "screenPageViews": "8",
-        "activeUsers": "8"
-      },
-      {
         "page": "/entry/2026/10/01/144357",
         "screenPageViews": "8",
         "activeUsers": "8"
       },
       {
-        "page": "/entry/2026/10/14/121304",
-        "screenPageViews": "8",
-        "activeUsers": "8"
-      },
-      {
-        "page": "/entry/2026/10/20/201436",
+        "page": "/entry/2026/10/16/121422",
         "screenPageViews": "8",
         "activeUsers": "8"
       },
@@ -686,9 +676,9 @@
         "activeUsers": "4"
       },
       {
-        "page": "/sfd0501/entry-12984489443.html",
+        "page": "/sfd0501/entry-12983734526.html",
         "screenPageViews": "8",
-        "activeUsers": "3"
+        "activeUsers": "5"
       },
       {
         "page": "/archive/2026/11/29",
@@ -716,11 +706,6 @@
         "activeUsers": "7"
       },
       {
-        "page": "/entry/2026/10/16/121422",
-        "screenPageViews": "7",
-        "activeUsers": "7"
-      },
-      {
         "page": "/entry/2026/10/27/200930",
         "screenPageViews": "7",
         "activeUsers": "7"
@@ -736,16 +721,6 @@
         "activeUsers": "7"
       },
       {
-        "page": "/posts/green-cola-deep-dive-2026/",
-        "screenPageViews": "7",
-        "activeUsers": "6"
-      },
-      {
-        "page": "/sfd0501/entry-12983697400.html",
-        "screenPageViews": "7",
-        "activeUsers": "1"
-      },
-      {
         "page": "/entry/2026/09/21/012339",
         "screenPageViews": "6",
         "activeUsers": "6"
@@ -756,7 +731,17 @@
         "activeUsers": "6"
       },
       {
+        "page": "/entry/2026/10/06/073118",
+        "screenPageViews": "6",
+        "activeUsers": "6"
+      },
+      {
         "page": "/entry/2026/10/16/201240",
+        "screenPageViews": "6",
+        "activeUsers": "6"
+      },
+      {
+        "page": "/entry/2026/10/22/203106",
         "screenPageViews": "6",
         "activeUsers": "6"
       },
@@ -771,7 +756,7 @@
         "activeUsers": "5"
       },
       {
-        "page": "/sfd0501/entry-12984502731.html",
+        "page": "/posts/green-cola-deep-dive-2026/",
         "screenPageViews": "6",
         "activeUsers": "5"
       },
@@ -786,17 +771,17 @@
         "activeUsers": "5"
       },
       {
+        "page": "/entry/2026/09/17/223235",
+        "screenPageViews": "5",
+        "activeUsers": "5"
+      },
+      {
         "page": "/entry/2026/09/17/223241",
         "screenPageViews": "5",
         "activeUsers": "5"
       },
       {
         "page": "/entry/2026/09/30/112243",
-        "screenPageViews": "5",
-        "activeUsers": "5"
-      },
-      {
-        "page": "/entry/2026/10/06/073118",
         "screenPageViews": "5",
         "activeUsers": "5"
       },
@@ -816,12 +801,12 @@
         "activeUsers": "5"
       },
       {
-        "page": "/entry/2026/10/22/203106",
+        "page": "/entry/2026/10/23/074329",
         "screenPageViews": "5",
         "activeUsers": "5"
       },
       {
-        "page": "/entry/2026/10/23/074329",
+        "page": "/entry/2026/10/24/201417",
         "screenPageViews": "5",
         "activeUsers": "5"
       },
@@ -841,27 +826,27 @@
         "activeUsers": "5"
       },
       {
+        "page": "/entry/2026/12/23/202959",
+        "screenPageViews": "5",
+        "activeUsers": "4"
+      },
+      {
+        "page": "/entry/2026/12/25/173914",
+        "screenPageViews": "5",
+        "activeUsers": "3"
+      },
+      {
         "page": "/sfd0501/entry-12981847669.html",
         "screenPageViews": "5",
         "activeUsers": "5"
       },
       {
-        "page": "/sfd0501/entry-12984777895.html",
+        "page": "/sfd0501/entry-12984512324.html",
         "screenPageViews": "5",
-        "activeUsers": "5"
-      },
-      {
-        "page": "/sfd0501/popularrecentlist.html",
-        "screenPageViews": "5",
-        "activeUsers": "3"
-      },
-      {
-        "page": "/entry/2026/09/17/223222",
-        "screenPageViews": "4",
         "activeUsers": "4"
       },
       {
-        "page": "/entry/2026/09/17/223235",
+        "page": "/entry/2026/09/17/223222",
         "screenPageViews": "4",
         "activeUsers": "4"
       },
@@ -876,7 +861,7 @@
         "activeUsers": "4"
       },
       {
-        "page": "/entry/2026/10/24/201417",
+        "page": "/entry/2026/10/01/083002",
         "screenPageViews": "4",
         "activeUsers": "4"
       },
@@ -906,24 +891,39 @@
         "activeUsers": "4"
       },
       {
+        "page": "/posts/pixel-adaptive-charging-guide/",
+        "screenPageViews": "4",
+        "activeUsers": "2"
+      },
+      {
         "page": "/posts/splice-create-daw-workflow-guide-2026/",
         "screenPageViews": "4",
         "activeUsers": "4"
       },
       {
-        "page": "/posts/teenage-engineering-op1-synth-essay-2026/",
+        "page": "/sfd0501/entry-12982217087.html",
         "screenPageViews": "4",
         "activeUsers": "4"
       },
       {
         "page": "/sfd0501/entry-12982451423.html",
         "screenPageViews": "4",
+        "activeUsers": "4"
+      },
+      {
+        "page": "/sfd0501/entry-12984489443.html",
+        "screenPageViews": "4",
         "activeUsers": "3"
       },
       {
-        "page": "/sfd0501/entry-12982860591.html",
+        "page": "/sfd0501/entry-12984700035.html",
         "screenPageViews": "4",
         "activeUsers": "4"
+      },
+      {
+        "page": "/sfd0501/popularrecentlist.html",
+        "screenPageViews": "4",
+        "activeUsers": "2"
       }
     ],
     "invalid_page_paths": [],
@@ -940,24 +940,24 @@
     },
     {
       "path": "/home/runner/work/kingsworksub-jpg.github.io/kingsworksub-jpg.github.io/scripts/p0-ga4.json",
-      "generated_at": "2026-12-21T09:07:26+09:00",
+      "generated_at": "2026-12-28T09:32:12+09:00",
       "age_days": 0.0,
       "level": "ok",
-      "message": "/home/runner/work/kingsworksub-jpg.github.io/kingsworksub-jpg.github.io/scripts/p0-ga4.json: 0.0日前 (2026-12-21 09:07 JST)"
+      "message": "/home/runner/work/kingsworksub-jpg.github.io/kingsworksub-jpg.github.io/scripts/p0-ga4.json: 0.0日前 (2026-12-28 09:32 JST)"
     },
     {
       "path": "/home/runner/work/kingsworksub-jpg.github.io/kingsworksub-jpg.github.io/scripts/p0-sc.csv",
-      "generated_at": "2026-12-21T09:07:26+09:00",
+      "generated_at": "2026-12-28T09:32:12+09:00",
       "age_days": 0.0,
       "level": "ok",
-      "message": "/home/runner/work/kingsworksub-jpg.github.io/kingsworksub-jpg.github.io/scripts/p0-sc.csv: 0.0日前 (2026-12-21 09:07 JST)"
+      "message": "/home/runner/work/kingsworksub-jpg.github.io/kingsworksub-jpg.github.io/scripts/p0-sc.csv: 0.0日前 (2026-12-28 09:32 JST)"
     },
     {
       "path": "/home/runner/work/kingsworksub-jpg.github.io/kingsworksub-jpg.github.io/scripts/p0-views.json",
-      "generated_at": "2026-12-21T09:07:49+09:00",
+      "generated_at": "2026-12-28T09:32:32+09:00",
       "age_days": 0.0,
       "level": "ok",
-      "message": "/home/runner/work/kingsworksub-jpg.github.io/kingsworksub-jpg.github.io/scripts/p0-views.json: 0.0日前 (2026-12-21 09:07 JST)"
+      "message": "/home/runner/work/kingsworksub-jpg.github.io/kingsworksub-jpg.github.io/scripts/p0-views.json: 0.0日前 (2026-12-28 09:32 JST)"
     }
   ]
 }
