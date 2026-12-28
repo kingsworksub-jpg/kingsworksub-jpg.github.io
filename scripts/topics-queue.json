@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:02:16+09:00",
+ "updated": "2026-12-28T22:25:13+09:00",
  "items": [
   {
    "category": "gear",
@@ -22598,7 +22598,7 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-025",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-12-27",
    "retry": 0,
    "claimed_at": "2026-12-28T21:02:16+09:00",
@@ -22609,7 +22609,9 @@
    "canonical_platform": "note",
    "content_dir": "culture",
    "slot_time": "21:30",
-   "slot_label": "夜ピーク: ウイスキー/音楽/酒器"
+   "slot_label": "夜ピーク: ウイスキー/音楽/酒器",
+   "slug": "music-spatial-audio-2026",
+   "published_at": "2026-12-28T22:25:13+09:00"
   },
   {
    "category": "essay",
