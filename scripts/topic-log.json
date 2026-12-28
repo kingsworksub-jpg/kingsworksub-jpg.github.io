@@ -6400,6 +6400,14 @@
    "reason": "Validation failed",
    "engine": "gemini",
    "at": "2026-12-29T03:15:12+09:00"
+  },
+  {
+   "id": "",
+   "category": "",
+   "theme": "",
+   "status": "health-reset",
+   "reason": "resetting image path test",
+   "at": "2026-12-29T03:17:10+09:00"
   }
  ]
 }
