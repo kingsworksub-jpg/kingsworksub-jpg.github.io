@@ -6188,6 +6188,15 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-28T17:05:44+09:00"
+  },
+  {
+   "id": "2026w52-011",
+   "category": "drink-recipe",
+   "theme": "drink-recipeの魅力と実践的ガイド 1",
+   "status": "failed",
+   "reason": "Research failed or timed out",
+   "engine": "gemini",
+   "at": "2026-12-28T17:47:04+09:00"
   }
  ]
 }

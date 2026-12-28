@@ -1,18 +1,17 @@
 {
- "updated": "2026-12-28T17:44:08+09:00",
+ "updated": "2026-12-28T17:47:04+09:00",
  "queue": {
   "published": 260,
   "rejected": 65,
-  "approved": 57,
-  "deleted": 2,
-  "in_progress": 1
+  "approved": 58,
+  "deleted": 2
  },
  "today_posts": 2,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "published software-development-guide-2026",
- "consecutive_failures": 0,
+ "last_result": "failed 2026w52-011: Research failed or timed out",
+ "consecutive_failures": 1,
  "current_job": {
   "job": "blog-post",
   "label": "投稿",
