@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:25:13+09:00",
+ "updated": "2026-12-29T00:05:01+09:00",
  "items": [
   {
    "category": "gear",
@@ -21508,9 +21508,18 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-007",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-29T00:04:18+09:00",
+   "channel": "hatena",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "content_dir": "culture",
+   "slot_time": "07:30",
+   "slot_label": "朝: 検証メモ/個人備忘録"
   },
   {
    "category": "software",
@@ -22481,9 +22490,18 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-023",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-29T00:05:01+09:00",
+   "channel": "hatena",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "content_dir": "culture",
+   "slot_time": "07:30",
+   "slot_label": "朝: 検証メモ/個人備忘録"
   },
   {
    "category": "music",
@@ -23097,9 +23115,18 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-034",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-27",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2026-12-29T00:04:04+09:00",
+   "channel": "github",
+   "platforms": [
+    "github"
+   ],
+   "canonical_platform": "github",
+   "content_dir": "tech",
+   "slot_time": "07:30",
+   "slot_label": "朝: 検証メモ/個人備忘録"
   },
   {
    "category": "net",
