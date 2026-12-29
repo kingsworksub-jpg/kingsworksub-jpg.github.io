@@ -6529,6 +6529,14 @@
    "reason": "Generation failed",
    "engine": "gemini",
    "at": "2026-12-29T09:57:58+09:00"
+  },
+  {
+   "id": "",
+   "category": "",
+   "theme": "",
+   "status": "health-reset",
+   "reason": "resetting for 2400 min body test",
+   "at": "2026-12-29T10:02:01+09:00"
   }
  ]
 }
