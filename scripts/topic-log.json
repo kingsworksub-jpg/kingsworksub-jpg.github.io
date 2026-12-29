@@ -6686,6 +6686,15 @@
    "reason": "Generation timeout",
    "engine": "gemini",
    "at": "2026-12-29T21:21:08+09:00"
+  },
+  {
+   "id": "2026w52-031",
+   "category": "interior",
+   "theme": "interiorの魅力と実践的ガイド 2",
+   "status": "failed",
+   "reason": "Superseded by successful completion of 2026w52-030",
+   "engine": "gemini",
+   "at": "2026-12-29T21:32:36+09:00"
   }
  ]
 }
