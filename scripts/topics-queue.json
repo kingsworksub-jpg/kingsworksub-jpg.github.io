@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:07:33+09:00",
+ "updated": "2026-12-29T09:09:05+09:00",
  "items": [
   {
    "category": "gear",
@@ -23157,10 +23157,10 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-034",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-27",
    "retry": 1,
-   "claimed_at": "2026-12-29T00:04:04+09:00",
+   "claimed_at": "2026-12-29T09:09:05+09:00",
    "channel": "github",
    "platforms": [
     "github"

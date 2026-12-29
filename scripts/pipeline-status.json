@@ -1,17 +1,18 @@
 {
- "updated": "2026-12-29T09:07:33+09:00",
+ "updated": "2026-12-29T09:09:05+09:00",
  "queue": {
   "published": 262,
   "rejected": 80,
-  "approved": 41,
-  "deleted": 2
+  "approved": 40,
+  "deleted": 2,
+  "in_progress": 1
  },
  "today_posts": 0,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
  "last_result": "failed 2026w52-022: Validation failed",
- "consecutive_failures": 4,
+ "consecutive_failures": 0,
  "current_job": null,
  "last_run": {
   "job": "ppp-reconcile",
