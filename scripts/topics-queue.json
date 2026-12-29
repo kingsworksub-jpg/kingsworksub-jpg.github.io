@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:51:54+09:00",
+ "updated": "2026-12-29T12:53:05+09:00",
  "items": [
   {
    "category": "gear",
@@ -21287,10 +21287,10 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w52-003",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-12-25",
    "retry": 1,
-   "claimed_at": "2026-12-29T12:38:08+09:00",
+   "claimed_at": "2026-12-29T12:53:05+09:00",
    "channel": "hatena",
    "platforms": [
     "hatena"

@@ -6562,6 +6562,14 @@
    "reason": "Validation failed",
    "engine": "gemini",
    "at": "2026-12-29T12:51:54+09:00"
+  },
+  {
+   "id": "",
+   "category": "",
+   "theme": "",
+   "status": "health-reset",
+   "reason": "resetting image fetch page/license defaults",
+   "at": "2026-12-29T12:52:11+09:00"
   }
  ]
 }

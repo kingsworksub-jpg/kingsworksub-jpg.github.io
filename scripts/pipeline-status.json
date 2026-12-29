@@ -1,17 +1,18 @@
 {
- "updated": "2026-12-29T12:51:54+09:00",
+ "updated": "2026-12-29T12:53:05+09:00",
  "queue": {
   "published": 262,
   "rejected": 83,
-  "approved": 38,
-  "deleted": 2
+  "approved": 37,
+  "deleted": 2,
+  "in_progress": 1
  },
  "today_posts": 0,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
  "last_result": "failed 2026w52-003: Validation failed",
- "consecutive_failures": 1,
+ "consecutive_failures": 0,
  "current_job": {
   "job": "blog-post",
   "label": "投稿",
