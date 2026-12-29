@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:44:33+09:00",
+ "updated": "2026-12-29T09:57:58+09:00",
  "items": [
   {
    "category": "gear",
@@ -22818,9 +22818,9 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-028",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-12-27",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-29T09:44:33+09:00",
    "channel": "note",
    "platforms": [
@@ -22829,7 +22829,8 @@
    "canonical_platform": "note",
    "content_dir": "culture",
    "slot_time": "07:30",
-   "slot_label": "朝: 検証メモ/個人備忘録"
+   "slot_label": "朝: 検証メモ/個人備忘録",
+   "last_error": "Generation failed"
   },
   {
    "category": "book",
