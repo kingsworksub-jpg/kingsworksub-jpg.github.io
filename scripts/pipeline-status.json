@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:00:34+09:00",
+ "updated": "2026-12-30T04:02:09+09:00",
  "queue": {
   "published": 267,
   "rejected": 84,
@@ -12,21 +12,24 @@
  "pending_requests": 0,
  "last_result": "published pc-maintenance-guide-2026",
  "consecutive_failures": 0,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "topic-topup",
   "label": "ネタ補充",
-  "since": "2026-12-30T04:00:34+09:00",
-  "engine": "big-pickle"
- },
- "last_run": {
-  "job": "x-reply",
-  "label": "X返信",
-  "state": "failed",
-  "at": "2026-12-30T04:00:27+09:00",
-  "engine": "gemini",
-  "detail": "exit code 1:  visible"
+  "state": "finished",
+  "at": "2026-12-30T04:02:09+09:00",
+  "engine": "big-pickle",
+  "detail": "stage1 opencode/big-pickle=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=finished: - 判定: 16件以上であるため補充なしで終了。"
  },
  "recent_runs": [
+  {
+   "job": "topic-topup",
+   "label": "ネタ補充",
+   "state": "finished",
+   "at": "2026-12-30T04:02:09+09:00",
+   "engine": "big-pickle",
+   "detail": "stage1 opencode/big-pickle=failed: exit code 1 | stage2 google/gemini-3.5-flash-lite=finished: - 判定: 16件以上であるため補充なしで終了。"
+  },
   {
    "job": "x-reply",
    "label": "X返信",
@@ -96,14 +99,6 @@
    "label": "X返信",
    "state": "failed",
    "at": "2026-12-30T01:45:25+09:00",
-   "engine": "gemini",
-   "detail": "exit code 1:  visible"
-  },
-  {
-   "job": "x-follow-dm",
-   "label": "Xフォローお礼DM",
-   "state": "failed",
-   "at": "2026-12-30T01:20:25+09:00",
    "engine": "gemini",
    "detail": "exit code 1:  visible"
   }
