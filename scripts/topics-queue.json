@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:06:31+09:00",
+ "updated": "2026-12-29T21:08:42+09:00",
  "items": [
   {
    "category": "gear",
@@ -22988,9 +22988,9 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-030",
-   "status": "in_progress",
+   "status": "approved",
    "created": "2026-12-27",
-   "retry": 0,
+   "retry": 1,
    "claimed_at": "2026-12-29T21:06:31+09:00",
    "channel": "note",
    "platforms": [
@@ -22999,7 +22999,8 @@
    "canonical_platform": "note",
    "content_dir": "culture",
    "slot_time": "21:30",
-   "slot_label": "夜ピーク: ウイスキー/音楽/酒器"
+   "slot_label": "夜ピーク: ウイスキー/音楽/酒器",
+   "last_error": "Research timeout"
   },
   {
    "category": "interior",
