@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:30:10+09:00",
+ "updated": "2026-12-29T09:07:33+09:00",
  "items": [
   {
    "category": "gear",
@@ -22448,9 +22448,9 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-022",
-   "status": "approved",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 1,
+   "retry": 2,
    "claimed_at": "2026-12-29T06:19:04+09:00",
    "channel": "note",
    "platforms": [
@@ -22460,7 +22460,7 @@
    "content_dir": "culture",
    "slot_time": "07:30",
    "slot_label": "朝: 検証メモ/個人備忘録",
-   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up"
+   "last_error": "Validation failed"
   },
   {
    "category": "drink-tools",
