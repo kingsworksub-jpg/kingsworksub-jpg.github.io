@@ -6614,6 +6614,42 @@
    "status": "health-reset",
    "reason": "resetting image thumb size check",
    "at": "2026-12-29T17:20:14+09:00"
+  },
+  {
+   "id": "2026w52-006",
+   "category": "software",
+   "theme": "プラグインのオーサライズ管理、iLokとNative Accessの使い分けとトラブル回避",
+   "slug": "plugin-auth-management-ilok-native-access",
+   "status": "published",
+   "url": "https://kinbro.hatenablog.com/entry/14729835035362653705",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "canonical_url": "https://kinbro.hatenablog.com/entry/14729835035362653705",
+   "hatena_entry": "14729835035362653705",
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-29T17:31:01+09:00"
+  },
+  {
+   "id": "2026w49-004",
+   "category": "learning",
+   "theme": "DTMを1年で一周する年間プラン、12か月を4クールに分ける",
+   "slug": "post-2026w49-004",
+   "status": "published",
+   "url": "https://kingsworksub-jpg.github.io/posts/post-2026w49-004/",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "canonical_url": "https://kingsworksub-jpg.github.io/posts/post-2026w49-004/",
+   "hatena_entry": null,
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-29T17:39:45+09:00"
   }
  ]
 }
