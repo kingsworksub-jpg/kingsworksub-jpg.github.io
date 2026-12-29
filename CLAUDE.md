@@ -902,6 +902,7 @@ Ameba の `ameba-auto-engage.py` と同じ方式を note / はてなにも追加
 - **重要な教訓**: `post-to-hatena.sh` は常に**新規エントリを作成する**(POST)。すでに投稿済みの記事の内容やタイトルを直しただけのつもりで再度 `post-to-hatena.sh` を叩くと、**同じ記事がもう1本増えて重複投稿になる**(実際に2026-09-16、DAW記事をこれで重複させてしまい、後から気づいてエントリ一覧をAtomPubで取得し直し、古い方を`DELETE`で削除した)。既存記事の内容・タイトルを直したときは、必ず `scripts/update-hatena-post.sh <entry_id> "新タイトル" 新本文.html` で**その記事のentry IDを指定してPUT更新**すること。entry IDが分からない場合は、コレクションのAtomPubフィード(`GET .../atom/entry`)を取得し、`<link rel="edit">` と `<title>` をペアで見て該当記事のIDを特定する。
 
 | 記事 | はてなブログURL | Entry ID(更新に必要) |
+| 2026年のPCメンテナンスを習慣化する実践手順ガイド | https://kinbro.hatenablog.com/entry/2026/12/30/014802 | 14729835035362845428 |
 | 開発チームの立ち上がりを速める環境構築の設計ガイド2026 | https://kinbro.hatenablog.com/entry/2026/12/27/173634 | 14729835035361501395 |
 | ノートPC充電は140Wで必ず速くなるわけではない 100Wとの違いを受け入れ仕様から考える | https://kinbro.hatenablog.com/entry/2026/12/26/010902 | 14729835035360596356 |
 |---|---|---|
@@ -916,6 +917,7 @@ Ameba の `ameba-auto-engage.py` と同じ方式を note / はてなにも追加
 | 家庭用ルーターのセキュリティを見直す3つの必須設定と古い機器の判断基準 | https://kinbro.hatenablog.com/entry/2026/11/26/120000 | 6802418398322645607 |
 | MIDIキーボードのデスク寸法整理 | https://kinbro.hatenablog.com/entry/2026/11/23/202550 | 14729835035342969784 |
 | Pi-hole導入ガイド | https://kinbro.hatenablog.com/entry/2026/11/22/074209 | 14729835035342026442 |
+| iLokとNative Accessを混在運用するためのライセンス管理ガイド | https://kinbro.hatenablog.com/entry/2026/12/29/172403 | 14729835035362653705 |
 | DAW | https://kinbro.hatenablog.com/entry/2026/09/16/200310 | 14945776032078440540 |
 | サンプラー | https://kinbro.hatenablog.com/entry/2026/09/16/175527 | 14945776032078470402 |
 | MIDIキーボード | https://kinbro.hatenablog.com/entry/2026/09/16/175531 | 14945776032078470419 |
