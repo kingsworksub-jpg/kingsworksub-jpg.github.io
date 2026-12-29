@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:53:05+09:00",
+ "updated": "2026-12-29T13:00:11+09:00",
  "items": [
   {
    "category": "gear",
@@ -21287,9 +21287,9 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w52-003",
-   "status": "in_progress",
+   "status": "rejected",
    "created": "2026-12-25",
-   "retry": 1,
+   "retry": 2,
    "claimed_at": "2026-12-29T12:53:05+09:00",
    "channel": "hatena",
    "platforms": [
@@ -21299,7 +21299,7 @@
    "content_dir": "tech",
    "slot_time": "12:00",
    "slot_label": "昼: テック/ソフト/制作環境",
-   "last_error": "Validation failed"
+   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up"
   },
   {
    "category": "whisky",
