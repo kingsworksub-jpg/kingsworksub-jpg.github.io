@@ -6695,6 +6695,24 @@
    "reason": "Superseded by successful completion of 2026w52-030",
    "engine": "gemini",
    "at": "2026-12-29T21:32:36+09:00"
+  },
+  {
+   "id": "2026w52-030",
+   "category": "interior",
+   "theme": "interiorの魅力と実践的ガイド 1",
+   "slug": "interior-design-2026-guide",
+   "status": "published",
+   "url": "https://note.com/shining_finger01",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "canonical_url": "https://note.com/shining_finger01",
+   "hatena_entry": null,
+   "note_key": "interior-design-2026-guide",
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-29T21:45:05+09:00"
   }
  ]
 }
