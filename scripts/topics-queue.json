@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:02:06+09:00",
+ "updated": "2026-12-29T12:34:37+09:00",
  "items": [
   {
    "category": "gear",
@@ -21700,7 +21700,7 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-010",
-   "status": "in_progress",
+   "status": "rejected",
    "created": "2026-12-27",
    "retry": 0,
    "claimed_at": "2026-12-29T10:02:06+09:00",
@@ -21711,7 +21711,8 @@
    "canonical_platform": "hatena",
    "content_dir": "reviews",
    "slot_time": "12:00",
-   "slot_label": "昼: テック/ソフト/制作環境"
+   "slot_label": "昼: テック/ソフト/制作環境",
+   "last_error": "Research failed"
   },
   {
    "category": "drink-recipe",
