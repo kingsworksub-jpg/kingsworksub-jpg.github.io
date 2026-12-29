@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:01:09+09:00",
+ "updated": "2026-12-29T13:10:04+09:00",
  "items": [
   {
    "category": "gear",
@@ -21287,7 +21287,7 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w52-003",
-   "status": "rejected",
+   "status": "published",
    "created": "2026-12-25",
    "retry": 2,
    "claimed_at": "2026-12-29T12:53:05+09:00",
@@ -21299,7 +21299,9 @@
    "content_dir": "tech",
    "slot_time": "12:00",
    "slot_label": "昼: テック/ソフト/制作環境",
-   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up"
+   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
+   "slug": "post-2026w52-003",
+   "published_at": "2026-12-29T13:10:04+09:00"
   },
   {
    "category": "whisky",
