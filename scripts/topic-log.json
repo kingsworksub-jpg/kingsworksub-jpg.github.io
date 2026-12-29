@@ -6597,6 +6597,15 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-29T13:10:04+09:00"
+  },
+  {
+   "id": "2026w52-035",
+   "category": "net",
+   "theme": "netの魅力と実践的ガイド 1",
+   "status": "failed",
+   "reason": "Validation failed",
+   "engine": "gemini",
+   "at": "2026-12-29T17:16:01+09:00"
   }
  ]
 }
