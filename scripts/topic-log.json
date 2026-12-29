@@ -6606,6 +6606,14 @@
    "reason": "Validation failed",
    "engine": "gemini",
    "at": "2026-12-29T17:16:01+09:00"
+  },
+  {
+   "id": "",
+   "category": "",
+   "theme": "",
+   "status": "health-reset",
+   "reason": "resetting image thumb size check",
+   "at": "2026-12-29T17:20:14+09:00"
   }
  ]
 }
