@@ -6749,6 +6749,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-30T01:56:02+09:00"
+  },
+  {
+   "id": "2026w52-021",
+   "category": "fashion",
+   "theme": "fashionの魅力と実践的ガイド 1",
+   "slug": "sustainable-fashion-trends-2026",
+   "status": "published",
+   "url": "https://note.com/shining_finger01",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "canonical_url": "https://note.com/shining_finger01",
+   "hatena_entry": null,
+   "note_key": "sustainable-fashion-trends-2026",
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-30T09:25:01+09:00"
   }
  ]
 }
