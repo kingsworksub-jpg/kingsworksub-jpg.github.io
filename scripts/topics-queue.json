@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:56:13+09:00",
+ "updated": "2026-12-31T01:59:12+09:00",
  "items": [
   {
    "category": "gear",
@@ -23075,7 +23075,7 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-031",
-   "status": "rejected",
+   "status": "published",
    "created": "2026-12-27",
    "retry": 2,
    "claimed_at": "2026-12-30T22:56:01+09:00",
@@ -23087,7 +23087,9 @@
    "content_dir": "culture",
    "slot_time": "23:00",
    "slot_label": "就寝前: カルチャーエッセイ",
-   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up"
+   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
+   "slug": "interior-design-guide-2027",
+   "published_at": "2026-12-31T01:59:12+09:00"
   },
   {
    "category": "pc",
