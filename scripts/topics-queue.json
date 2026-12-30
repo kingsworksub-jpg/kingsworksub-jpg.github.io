@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:45:36+09:00",
+ "updated": "2026-12-30T22:46:34+09:00",
  "items": [
   {
    "category": "gear",
@@ -22817,10 +22817,10 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-027",
-   "status": "approved",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 1,
-   "claimed_at": "2026-12-30T22:32:06+09:00",
+   "retry": 2,
+   "claimed_at": "2026-12-30T22:46:22+09:00",
    "channel": "note",
    "platforms": [
     "note"
@@ -22829,7 +22829,7 @@
    "content_dir": "culture",
    "slot_time": "23:00",
    "slot_label": "就寝前: カルチャーエッセイ",
-   "last_error": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up"
+   "last_error": "stage 4 (opencode/iceman-free) did not publish (failed); cleaned up"
   },
   {
    "category": "film",

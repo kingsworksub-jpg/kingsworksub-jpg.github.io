@@ -6830,6 +6830,15 @@
    "reason": "stage 2 (google/gemini-3.5-flash-lite) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-30T22:45:36+09:00"
+  },
+  {
+   "id": "2026w52-027",
+   "category": "essay",
+   "theme": "essayの魅力と実践的ガイド 2",
+   "status": "failed",
+   "reason": "stage 4 (opencode/iceman-free) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-30T22:46:34+09:00"
   }
  ]
 }
