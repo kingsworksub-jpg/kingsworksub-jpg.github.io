@@ -4262,5 +4262,31 @@
   "hatena_series": "後で効くこれ",
   "hatena_series_no": 1,
   "title": "2026年のPCメンテナンスを習慣化する実践手順ガイド"
+ },
+ "sustainable-fashion-trends-2026": {
+  "title": "2026年、服を循環で選ぶということ：データから考える持続可能な装い",
+  "platforms": [
+   "note"
+  ],
+  "hatena_entry": null,
+  "hatena_series": null,
+  "hatena_series_no": null,
+  "note_key": "sustainable-fashion-trends-2026",
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-30T10:00:36+09:00"
+ },
+ "digital-age-reading-habits-2026": {
+  "title": "デジタル時代の読書習慣と本を深く味わう実践的ガイド",
+  "platforms": [
+   "note"
+  ],
+  "hatena_entry": null,
+  "hatena_series": null,
+  "hatena_series_no": null,
+  "note_key": "digital-age-reading-habits-2026",
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-30T10:00:36+09:00"
  }
 }
