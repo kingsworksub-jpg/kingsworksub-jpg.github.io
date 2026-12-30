@@ -6839,6 +6839,15 @@
    "reason": "stage 4 (opencode/iceman-free) did not publish (failed); cleaned up",
    "engine": "gemini",
    "at": "2026-12-30T22:46:34+09:00"
+  },
+  {
+   "id": "2026w52-031",
+   "category": "interior",
+   "theme": "interiorの魅力と実践的ガイド 2",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-31T00:00:39+09:00"
   }
  ]
 }

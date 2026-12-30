@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:56:01+09:00",
+ "updated": "2026-12-31T00:00:39+09:00",
  "items": [
   {
    "category": "gear",
@@ -23073,9 +23073,9 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-031",
-   "status": "in_progress",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 1,
+   "retry": 2,
    "claimed_at": "2026-12-30T22:56:01+09:00",
    "channel": "note",
    "platforms": [
@@ -23085,7 +23085,7 @@
    "content_dir": "culture",
    "slot_time": "23:00",
    "slot_label": "就寝前: カルチャーエッセイ",
-   "last_error": "Superseded by successful completion of 2026w52-030"
+   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up"
   },
   {
    "category": "pc",
