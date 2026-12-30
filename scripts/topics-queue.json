@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:48:05+09:00",
+ "updated": "2026-12-30T18:22:01+09:00",
  "items": [
   {
    "category": "gear",
@@ -6349,7 +6349,7 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w42-005",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-10-18",
    "retry": 1,
    "claimed_at": "2026-12-30T17:48:05+09:00",
@@ -6361,7 +6361,9 @@
    "platforms": [
     "hatena"
    ],
-   "canonical_platform": "hatena"
+   "canonical_platform": "hatena",
+   "slug": "monitor-stands-isolation-pads",
+   "published_at": "2026-12-30T18:22:01+09:00"
   },
   {
    "category": "software",
