@@ -4308,5 +4308,18 @@
   "hatena_series_no": 5,
   "canonical_platform": "hatena",
   "title": "紅茶にミルクを注ぐと渋みがほどける理由をタンパク質の働きからたどる"
+ },
+ "interior-design-guide-2027": {
+  "title": "光と素材で暮らしを調律する2027年インテリアの手引き",
+  "platforms": [
+   "note"
+  ],
+  "hatena_entry": null,
+  "hatena_series": null,
+  "hatena_series_no": null,
+  "note_key": "n3631f6234e5d",
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2026-12-31T02:00:16+09:00"
  }
 }
