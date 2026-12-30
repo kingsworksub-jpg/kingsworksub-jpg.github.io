@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:02:04+09:00",
+ "updated": "2026-12-30T22:30:10+09:00",
  "items": [
   {
    "category": "gear",
@@ -22754,9 +22754,9 @@
    },
    "source_of_idea": "user",
    "id": "2026w52-026",
-   "status": "in_progress",
+   "status": "rejected",
    "created": "2026-12-27",
-   "retry": 1,
+   "retry": 2,
    "claimed_at": "2026-12-30T21:02:04+09:00",
    "channel": "note",
    "platforms": [
@@ -22766,7 +22766,7 @@
    "content_dir": "culture",
    "slot_time": "21:30",
    "slot_label": "夜ピーク: ウイスキー/音楽/酒器",
-   "last_error": "Validation failed"
+   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up"
   },
   {
    "category": "essay",
