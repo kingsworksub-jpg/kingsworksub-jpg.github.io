@@ -1,10 +1,11 @@
 {
- "updated": "2026-12-30T12:00:19+09:00",
+ "updated": "2026-12-30T13:20:26+09:00",
  "queue": {
   "published": 269,
   "rejected": 84,
-  "approved": 30,
-  "deleted": 2
+  "approved": 29,
+  "deleted": 2,
+  "in_progress": 1
  },
  "today_posts": 1,
  "daily_limit": 6,
@@ -13,9 +14,9 @@
  "last_result": "published digital-age-reading-habits-2026",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-30T12:00:19+09:00",
+  "job": "x-follow-dm",
+  "label": "Xフォローお礼DM",
+  "since": "2026-12-30T13:20:26+09:00",
   "engine": "gemini"
  },
  "last_run": {
