@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:03:01+09:00",
+ "updated": "2026-12-31T00:56:13+09:00",
  "items": [
   {
    "category": "gear",
@@ -19788,7 +19788,7 @@
    },
    "source_of_idea": "search",
    "id": "2026w49-005",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-12-05",
    "retry": 1,
    "claimed_at": "2026-12-31T00:03:01+09:00",
@@ -19800,7 +19800,9 @@
    "content_dir": "culture",
    "slot_time": "07:30",
    "slot_label": "朝: 検証メモ/個人備忘録",
-   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (failed); cleaned up"
+   "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (failed); cleaned up",
+   "slug": "tea-astringency-milk-casein",
+   "published_at": "2026-12-31T00:56:13+09:00"
   },
   {
    "category": "software",

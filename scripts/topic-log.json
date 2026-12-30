@@ -6856,6 +6856,24 @@
    "status": "health-reset",
    "reason": "manual reset for slot claim",
    "at": "2026-12-31T00:03:03+09:00"
+  },
+  {
+   "id": "2026w49-005",
+   "category": "drink-lab",
+   "theme": "紅茶の渋みはミルクで和らぐのか、タンニンとカゼインの結合",
+   "slug": "tea-astringency-milk-casein",
+   "status": "published",
+   "url": "https://kinbro.hatenablog.com/",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "canonical_url": "https://kinbro.hatenablog.com/",
+   "hatena_entry": "14729835035363436413",
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-31T00:56:13+09:00"
   }
  ]
 }
