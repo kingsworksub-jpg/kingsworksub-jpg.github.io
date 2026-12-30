@@ -1,11 +1,10 @@
 {
- "updated": "2026-12-30T17:30:03+09:00",
+ "updated": "2026-12-30T17:46:47+09:00",
  "queue": {
   "published": 269,
-  "rejected": 84,
+  "rejected": 85,
   "approved": 29,
-  "deleted": 2,
-  "in_progress": 1
+  "deleted": 2
  },
  "today_posts": 1,
  "daily_limit": 6,

@@ -6785,6 +6785,15 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-30T09:45:32+09:00"
+  },
+  {
+   "id": "2026w52-035",
+   "category": "net",
+   "theme": "netの魅力と実践的ガイド 1",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (failed); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-30T17:46:47+09:00"
   }
  ]
 }
