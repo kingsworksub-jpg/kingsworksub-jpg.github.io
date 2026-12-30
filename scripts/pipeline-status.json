@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:02:04+09:00",
+ "updated": "2026-12-30T21:21:01+09:00",
  "queue": {
   "published": 270,
   "rejected": 85,
@@ -14,9 +14,9 @@
  "last_result": "published monitor-stands-isolation-pads",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-30T20:00:20+09:00",
+  "job": "x-reply",
+  "label": "X返信",
+  "since": "2026-12-30T21:21:01+09:00",
   "engine": "gemini"
  },
  "last_run": {
