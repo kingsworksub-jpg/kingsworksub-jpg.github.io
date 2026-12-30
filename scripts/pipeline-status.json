@@ -1,10 +1,11 @@
 {
- "updated": "2026-12-30T07:39:43+09:00",
+ "updated": "2026-12-30T09:10:00+09:00",
  "queue": {
   "published": 267,
   "rejected": 84,
-  "approved": 32,
-  "deleted": 2
+  "approved": 31,
+  "deleted": 2,
+  "in_progress": 1
  },
  "today_posts": 0,
  "daily_limit": 6,
@@ -13,10 +14,10 @@
  "last_result": "published pc-maintenance-guide-2026",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-30T07:39:43+09:00",
-  "engine": "gemini"
+  "job": "ppp-reconcile",
+  "label": "プラットフォーム同期",
+  "since": "2026-12-30T09:10:00+09:00",
+  "engine": "none"
  },
  "last_run": {
   "job": "blog-consulting",
