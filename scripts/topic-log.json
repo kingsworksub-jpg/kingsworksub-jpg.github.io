@@ -6848,6 +6848,14 @@
    "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
    "engine": "gemini",
    "at": "2026-12-31T00:00:39+09:00"
+  },
+  {
+   "id": "",
+   "category": "",
+   "theme": "",
+   "status": "health-reset",
+   "reason": "manual reset for slot claim",
+   "at": "2026-12-31T00:03:03+09:00"
   }
  ]
 }
