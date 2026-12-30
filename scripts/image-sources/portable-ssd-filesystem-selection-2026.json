@@ -1,0 +1,44 @@
+{
+ "/images/portable-ssd/c1.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/2023_Dysk_przeno%C5%9Bny_Adata_Elite_SE760.jpg/960px-2023_Dysk_przeno%C5%9Bny_Adata_Elite_SE760.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_Dysk_przenośny_Adata_Elite_SE760.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jacek Halicki",
+  "title": ""
+ },
+ "/images/portable-ssd/c2.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/LaCie_Rugged_Mini_SSD.jpg/960px-LaCie_Rugged_Mini_SSD.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:LaCie_Rugged_Mini_SSD.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "TaurusEmerald",
+  "title": ""
+ },
+ "/images/portable-ssd/c3.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Samsung_Externe_SSD_Portable_T5_-_1_TB%2C_Oosterflank%2C_Rotterdam_%282020%29_01.jpg/960px-Samsung_Externe_SSD_Portable_T5_-_1_TB%2C_Oosterflank%2C_Rotterdam_%282020%29_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Samsung_Externe_SSD_Portable_T5_-_1_TB,_Oosterflank,_Rotterdam_(2020)_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Donald Trung Quoc Don",
+  "title": ""
+ },
+ "/images/portable-ssd/adata-elite-se760.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/2023_Dysk_przeno%C5%9Bny_Adata_Elite_SE760.jpg/960px-2023_Dysk_przeno%C5%9Bny_Adata_Elite_SE760.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_Dysk_przenośny_Adata_Elite_SE760.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jacek Halicki",
+  "title": ""
+ },
+ "/images/portable-ssd/lacie-rugged-mini-ssd.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/LaCie_Rugged_Mini_SSD.jpg/960px-LaCie_Rugged_Mini_SSD.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:LaCie_Rugged_Mini_SSD.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "TaurusEmerald",
+  "title": ""
+ },
+ "/images/portable-ssd/samsung-t5-portable-ssd.jpg": {
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Samsung_Externe_SSD_Portable_T5_-_1_TB%2C_Oosterflank%2C_Rotterdam_%282020%29_01.jpg/960px-Samsung_Externe_SSD_Portable_T5_-_1_TB%2C_Oosterflank%2C_Rotterdam_%282020%29_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Samsung_Externe_SSD_Portable_T5_-_1_TB,_Oosterflank,_Rotterdam_(2020)_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Donald Trung Quoc Don",
+  "title": ""
+ }
+}
