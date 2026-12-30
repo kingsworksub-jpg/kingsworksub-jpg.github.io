@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:59:12+09:00",
+ "updated": "2026-12-31T04:21:01+09:00",
  "items": [
   {
    "category": "gear",
@@ -23597,6 +23597,222 @@
    "slot_time": "07:30",
    "slot_label": "朝: 検証メモ/個人備忘録",
    "last_error": "Validation failed"
+  },
+  {
+   "category": "whisky",
+   "new_category": null,
+   "theme": "ウイスキー樽のローストとトースト、内部の焼き方がもたらすバニラ香とスパイスの化学",
+   "angle": "チャー（焦がし）とトースト（加熱）の温度管理が樽の木材成分に与える影響と香味の違い",
+   "article_type": "deep-dive",
+   "keywords": [
+    "ウイスキー樽",
+    "チャー",
+    "トースト",
+    "熟成香"
+   ],
+   "subjects": [
+    {
+     "name": "オーク樽",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://www.whiskyintelligence.com/2026/12/scotch-malt-whisky-society-briny-delights-controlled-peat-scotch-whisky-news/",
+    "https://www.whiskyintelligence.com/2026/12/whisky-magazine-raising-a-dram-to-2026-%f0%9f%a5%83-scotch-whisky-news/",
+    "https://www.whiskyintelligence.com/2026/12/introducing-the-diploma-in-the-art-of-tasting-whisky-scotch-whisky-news/"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Black_%26_White_%28whisky%29_bottle_01.jpg/960px-Black_%26_White_%28whisky%29_bottle_01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Black_%26_White_(whisky)_bottle_01.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Pinakpani"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Black_%26_White_%28whisky%29_bottle_02.jpg/960px-Black_%26_White_%28whisky%29_bottle_02.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Black_%26_White_(whisky)_bottle_02.jpg",
+     "license": "CC BY-SA 4.0",
+     "author": "Pinakpani"
+    }
+   ],
+   "season": "冬",
+   "score": {
+    "novelty": 25,
+    "verifiable": 20,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 10,
+    "total": 100
+   },
+   "source_of_idea": "news",
+   "id": "2026w53-001",
+   "status": "approved",
+   "created": "2026-12-31",
+   "retry": 0
+  },
+  {
+   "category": "setup",
+   "new_category": null,
+   "theme": "デスク天板の厚みとクランプの相性、重い機材を支える耐荷重の考え方",
+   "angle": "メラミン化粧板や無垢材の天板にモニターアームやマイクスタンドを挟むときの強度と歪み対策",
+   "article_type": "guide",
+   "keywords": [
+    "デスク天板",
+    "クランプ",
+    "耐荷重",
+    "デスク環境"
+   ],
+   "subjects": [
+    {
+     "name": "デスククランプ",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://www.gizmodo.jp/article/2612-keychron-b1-max-dial-keyboard/",
+    "https://www.lifehacker.jp/article/2612-yamazakijitsugyou-lifestyle-items/",
+    "https://www.gizmodo.jp/article/2612-surface-laptop-ultra-review/"
+   ],
+   "images": [
+    {
+     "url": "https://live.staticflickr.com/8293/7867643222_35d6b831b8_b.jpg",
+     "page": "https://www.flickr.com/photos/24931020@N02/7867643222",
+     "license": "BY 2.0",
+     "author": "Ozzy Delaney"
+    },
+    {
+     "url": "https://live.staticflickr.com/398/31468411034_9b31fdf3b8_b.jpg",
+     "page": "https://www.flickr.com/photos/81677556@N00/31468411034",
+     "license": "BY 2.0",
+     "author": "sebilden"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 25,
+    "verifiable": 20,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 10,
+    "total": 100
+   },
+   "source_of_idea": "gap",
+   "id": "2026w53-002",
+   "status": "approved",
+   "created": "2026-12-31",
+   "retry": 0
+  },
+  {
+   "category": "tech",
+   "new_category": null,
+   "theme": "ポータブルSSDのexFATとAPFS・NTFS、マルチプラットフォーム運用でのファイルシステム選び",
+   "angle": "WindowsとMacを行き来する外部SSDで、速度とデータの安全性を両立させるフォーマットの選択",
+   "article_type": "deep-dive",
+   "keywords": [
+    "ポータブルSSD",
+    "exFAT",
+    "ファイルシステム",
+    "データ管理"
+   ],
+   "subjects": [
+    {
+     "name": "ポータブルSSD",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://www.gizmodo.jp/article/2days-left-orca-echo-normal-profile/",
+    "https://www.lifehacker.jp/article/2612-amazon-anker-soundcore-space-one/",
+    "https://www.gizmodo.jp/article/2612-surface-laptop-ultra-review/"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Raymond_Manupelli%2C_Clear_Glass_Decanter%2C_c._1937%2C_NGA_23234.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Raymond_Manupelli,_Clear_Glass_Decanter,_c._1937,_NGA_23234.jpg",
+     "license": "CC0 1.0",
+     "author": "Raymond Manupelli"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Wine_Glass_MET_187146.jpg/960px-Wine_Glass_MET_187146.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Wine_Glass_MET_187146.jpg",
+     "license": "CC0",
+     "author": "New England Glass Company"
+    }
+   ],
+   "season": "通年",
+   "score": {
+    "novelty": 25,
+    "verifiable": 20,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 10,
+    "total": 100
+   },
+   "source_of_idea": "news",
+   "id": "2026w53-003",
+   "status": "approved",
+   "created": "2026-12-31",
+   "retry": 0
+  },
+  {
+   "category": "jazz",
+   "new_category": null,
+   "theme": "エリック・ドルフィー『Out to Lunch!』、1964年のアヴァンギャルドが提示した自由なリズム",
+   "angle": "バスクラリネットとアルトサックスが切り拓いたフリージャズの構築性と現代への影響",
+   "article_type": "deep-dive",
+   "keywords": [
+    "エリック・ドルフィー",
+    "アウト・トゥ・ランチ",
+    "フリージャズ",
+    "名盤"
+   ],
+   "subjects": [
+    {
+     "name": "Out to Lunch!",
+     "status": "current",
+     "amazon_asin": null
+    }
+   ],
+   "sources": [
+    "https://www.whiskyintelligence.com/2026/12/whisky-magazine-raising-a-dram-to-2026-%f0%9f%a5%83-scotch-whisky-news/",
+    "https://www.gizmodo.jp/article/2612-spacex-humanoid-robot-battle/",
+    "https://www.lifehacker.jp/article/2612-claude-deepseek-china-travel-ai-blindspot/"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Port_wine.jpg/960px-Port_wine.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Port_wine.jpg",
+     "license": "Public domain",
+     "author": "Jon Sullivan"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Wine_Glass_MET_187146.jpg/960px-Wine_Glass_MET_187146.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Wine_Glass_MET_187146.jpg",
+     "license": "CC0",
+     "author": "New England Glass Company"
+    }
+   ],
+   "season": "冬",
+   "score": {
+    "novelty": 25,
+    "verifiable": 20,
+    "images": 20,
+    "season": 15,
+    "demand": 10,
+    "amazon": 10,
+    "total": 100
+   },
+   "source_of_idea": "matrix",
+   "id": "2026w53-004",
+   "status": "approved",
+   "created": "2026-12-31",
+   "retry": 0
   }
  ]
 }
