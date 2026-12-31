@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:02:02+09:00",
+ "updated": "2027-01-01T00:05:56+09:00",
  "items": [
   {
    "category": "gear",
@@ -19400,8 +19400,8 @@
    "slot_time": "21:30",
    "slot_label": "夜ピーク: ウイスキー/音楽/酒器",
    "last_error": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
-   "slug": "relative-pitch-ear-training-guide",
-   "published_at": "2026-12-31T22:08:25+09:00"
+   "slug": "ear-training-interval-order",
+   "published_at": "2027-01-01T00:05:56+09:00"
   },
   {
    "category": "anime",
