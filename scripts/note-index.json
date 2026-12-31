@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:58:03.249406+09:00",
+ "generated_at": "2026-12-31T21:26:48+09:00",
  "notes": [
   {
    "key": "n4551a5b4bb6d",
@@ -14,7 +14,7 @@
    "body_chars": 5164,
    "paid_heading_count": 0,
    "publish_at": "2026-09-29T01:27:02.000+09:00",
-   "synced_at": "2026-11-28T22:15:05+09:00"
+   "synced_at": "2026-12-31T21:26:33+09:00"
   },
   {
    "key": "n3c57c2555f9a",
@@ -29,7 +29,7 @@
    "body_chars": 8286,
    "paid_heading_count": 0,
    "publish_at": "2026-09-29T01:29:25.000+09:00",
-   "synced_at": "2026-11-28T22:15:05+09:00"
+   "synced_at": "2026-12-31T21:26:34+09:00"
   },
   {
    "key": "n5cb685647f38",
@@ -44,7 +44,7 @@
    "body_chars": 3834,
    "paid_heading_count": 0,
    "publish_at": "2026-09-29T01:31:47.000+09:00",
-   "synced_at": "2026-11-28T22:15:05+09:00"
+   "synced_at": "2026-12-31T21:26:34+09:00"
   },
   {
    "key": "n0893de9eb19f",
@@ -59,7 +59,22 @@
    "body_chars": 5934,
    "paid_heading_count": 0,
    "publish_at": "2026-09-29T14:21:14.000+09:00",
-   "synced_at": "2026-11-28T22:15:07+09:00"
+   "synced_at": "2026-12-31T21:26:38+09:00"
+  },
+  {
+   "key": "n8e7adda7fe72",
+   "slug": "2026-jazz-new-albums-jon-batiste-chihiro-yamanaka",
+   "url": "https://note.com/shining_finger01/n/n8e7adda7fe72",
+   "title": "Jon Batiste『Black Mozart』と山中千尋25周年、2026年のジャズ新作を聴く",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 1612,
+   "paid_chars": 0,
+   "body_chars": 1612,
+   "paid_heading_count": 0,
+   "publish_at": "2026-09-29T22:48:44.000+09:00",
+   "synced_at": "2026-12-31T21:26:36+09:00"
   },
   {
    "key": "n289ad3de1b0b",
@@ -74,7 +89,7 @@
    "body_chars": 1612,
    "paid_heading_count": 0,
    "publish_at": "2026-09-30T00:53:38.000+09:00",
-   "synced_at": "2026-11-28T22:15:10+09:00"
+   "synced_at": "2026-12-31T21:26:43+09:00"
   },
   {
    "key": "n4e882973804f",
@@ -89,7 +104,7 @@
    "body_chars": 4141,
    "paid_heading_count": 0,
    "publish_at": "2026-09-30T09:27:20.000+09:00",
-   "synced_at": "2026-11-28T22:15:07+09:00"
+   "synced_at": "2026-12-31T21:26:39+09:00"
   },
   {
    "key": "n1a316543b2b0",
@@ -104,7 +119,7 @@
    "body_chars": 3837,
    "paid_heading_count": 0,
    "publish_at": "2026-09-30T13:22:19.000+09:00",
-   "synced_at": "2026-11-28T22:15:06+09:00"
+   "synced_at": "2026-12-31T21:26:37+09:00"
   },
   {
    "key": "nc36c56b1102e",
@@ -119,7 +134,7 @@
    "body_chars": 6409,
    "paid_heading_count": 0,
    "publish_at": "2026-09-30T16:22:12.000+09:00",
-   "synced_at": "2026-11-28T22:15:08+09:00"
+   "synced_at": "2026-12-31T21:26:40+09:00"
   },
   {
    "key": "ndee7acba7533",
@@ -129,12 +144,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 4313,
+   "free_chars": 4385,
    "paid_chars": 0,
-   "body_chars": 4313,
+   "body_chars": 4385,
    "paid_heading_count": 0,
    "publish_at": "2026-09-30T19:19:30.000+09:00",
-   "synced_at": "2026-11-28T22:15:04+09:00"
+   "synced_at": "2026-12-31T21:26:31+09:00"
   },
   {
    "key": "n9c383d4e5897",
@@ -149,7 +164,7 @@
    "body_chars": 3856,
    "paid_heading_count": 0,
    "publish_at": "2026-09-30T20:24:19.000+09:00",
-   "synced_at": "2026-11-28T22:15:05+09:00"
+   "synced_at": "2026-12-31T21:26:34+09:00"
   },
   {
    "key": "n4b561c4f324a",
@@ -159,12 +174,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 7031,
+   "free_chars": 7121,
    "paid_chars": 0,
-   "body_chars": 7031,
+   "body_chars": 7121,
    "paid_heading_count": 0,
    "publish_at": "2026-10-01T08:34:40.000+09:00",
-   "synced_at": "2026-11-28T22:15:05+09:00"
+   "synced_at": "2026-12-31T21:26:33+09:00"
   },
   {
    "key": "ndf382a00e613",
@@ -174,12 +189,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 9000,
+   "free_chars": 9063,
    "paid_chars": 0,
-   "body_chars": 9000,
+   "body_chars": 9063,
    "paid_heading_count": 0,
    "publish_at": "2026-10-01T09:27:47.000+09:00",
-   "synced_at": "2026-11-28T22:15:04+09:00"
+   "synced_at": "2026-12-31T21:26:31+09:00"
   },
   {
    "key": "n09c4734ae7b5",
@@ -189,12 +204,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 4743,
+   "free_chars": 4873,
    "paid_chars": 0,
-   "body_chars": 4743,
+   "body_chars": 4873,
    "paid_heading_count": 0,
    "publish_at": "2026-10-01T09:31:31.000+09:00",
-   "synced_at": "2026-11-28T22:15:05+09:00"
+   "synced_at": "2026-12-31T21:26:32+09:00"
   },
   {
    "key": "nb2ef40ad13c4",
@@ -209,7 +224,7 @@
    "body_chars": 5255,
    "paid_heading_count": 0,
    "publish_at": "2026-10-01T14:47:50.000+09:00",
-   "synced_at": "2026-11-28T22:15:07+09:00"
+   "synced_at": "2026-12-31T21:26:40+09:00"
   },
   {
    "key": "n7083ae60e8fb",
@@ -224,7 +239,22 @@
    "body_chars": 9029,
    "paid_heading_count": 0,
    "publish_at": "2026-10-02T16:47:44.000+09:00",
-   "synced_at": "2026-11-28T22:15:14+09:00"
+   "synced_at": "2026-12-31T21:26:47+09:00"
+  },
+  {
+   "key": "nc6d45a823803",
+   "slug": "condenser-mic-5choice-2026",
+   "url": "https://note.com/shining_finger01/n/nc6d45a823803",
+   "title": "コンデンサーマイク5本比較 — 指向性と電源から選ぶ、宅録の最初の一本",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 4595,
+   "paid_chars": 0,
+   "body_chars": 4595,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-03T18:53:10.000+09:00",
+   "synced_at": "2026-12-31T21:26:37+09:00"
   },
   {
    "key": "n9511f3aef6fa",
@@ -239,7 +269,22 @@
    "body_chars": 6630,
    "paid_heading_count": 0,
    "publish_at": "2026-10-03T18:58:31.000+09:00",
-   "synced_at": "2026-11-28T22:15:04+09:00"
+   "synced_at": "2026-12-31T21:26:32+09:00"
+  },
+  {
+   "key": "nc416005d7ac6",
+   "slug": "islay-malt-5choice-2026",
+   "url": "https://note.com/shining_finger01/n/nc416005d7ac6",
+   "title": "アイラの南北で変わる煙の色、5つのピート体験",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 5282,
+   "paid_chars": 0,
+   "body_chars": 5282,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-03T19:05:33.000+09:00",
+   "synced_at": "2026-12-31T21:26:44+09:00"
   },
   {
    "key": "n506db017a9b9",
@@ -254,7 +299,7 @@
    "body_chars": 6262,
    "paid_heading_count": 0,
    "publish_at": "2026-10-03T19:34:04.000+09:00",
-   "synced_at": "2026-11-28T22:15:08+09:00"
+   "synced_at": "2026-12-31T21:26:39+09:00"
   },
   {
    "key": "n39143518033a",
@@ -269,7 +314,22 @@
    "body_chars": 8920,
    "paid_heading_count": 0,
    "publish_at": "2026-10-03T21:36:54.000+09:00",
-   "synced_at": "2026-11-28T22:15:10+09:00"
+   "synced_at": "2026-12-31T21:26:42+09:00"
+  },
+  {
+   "key": "n5c8b9915d1c1",
+   "slug": "sherry-cask-5choice-2026",
+   "url": "https://note.com/shining_finger01/n/n5c8b9915d1c1",
+   "title": "シェリー樽のスコッチを5本選ぶなら、オロロソとペドロヒメネスの違いから",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 7588,
+   "paid_chars": 0,
+   "body_chars": 7588,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-05T01:04:47.000+09:00",
+   "synced_at": "2026-12-31T21:26:41+09:00"
   },
   {
    "key": "nd679877b72af",
@@ -279,12 +339,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 6600,
+   "free_chars": 7126,
    "paid_chars": 0,
-   "body_chars": 6600,
+   "body_chars": 7126,
    "paid_heading_count": 0,
    "publish_at": "2026-10-05T07:34:53.000+09:00",
-   "synced_at": "2026-11-28T22:15:04+09:00"
+   "synced_at": "2026-12-31T21:26:31+09:00"
   },
   {
    "key": "n60fe00c14a5d",
@@ -294,12 +354,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 7495,
+   "free_chars": 7845,
    "paid_chars": 0,
-   "body_chars": 7495,
+   "body_chars": 7845,
    "paid_heading_count": 0,
    "publish_at": "2026-10-05T09:30:50.000+09:00",
-   "synced_at": "2026-11-28T22:15:04+09:00"
+   "synced_at": "2026-12-31T21:26:33+09:00"
   },
   {
    "key": "n188d678db063",
@@ -314,7 +374,7 @@
    "body_chars": 6975,
    "paid_heading_count": 0,
    "publish_at": "2026-10-05T13:23:43.000+09:00",
-   "synced_at": "2026-11-28T22:15:05+09:00"
+   "synced_at": "2026-12-31T21:26:34+09:00"
   },
   {
    "key": "n5d91e2846a00",
@@ -324,12 +384,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 5916,
+   "free_chars": 6068,
    "paid_chars": 0,
-   "body_chars": 5916,
+   "body_chars": 6068,
    "paid_heading_count": 0,
    "publish_at": "2026-10-05T15:31:36.000+09:00",
-   "synced_at": "2026-11-28T22:15:08+09:00"
+   "synced_at": "2026-12-31T21:26:39+09:00"
   },
   {
    "key": "n185417280087",
@@ -344,7 +404,22 @@
    "body_chars": 8282,
    "paid_heading_count": 0,
    "publish_at": "2026-10-05T17:32:17.000+09:00",
-   "synced_at": "2026-11-28T22:15:07+09:00"
+   "synced_at": "2026-12-31T21:26:38+09:00"
+  },
+  {
+   "key": "n798ebde966de",
+   "slug": "bourbon-5choice-2026",
+   "url": "https://note.com/shining_finger01/n/n798ebde966de",
+   "title": "バーボン5本、甘さを決めるのはライ麦の比率と樽の焼き方",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 8334,
+   "paid_chars": 0,
+   "body_chars": 8334,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-05T19:07:54.000+09:00",
+   "synced_at": "2026-12-31T21:26:38+09:00"
   },
   {
    "key": "n83051f5f5188",
@@ -359,7 +434,7 @@
    "body_chars": 5940,
    "paid_heading_count": 0,
    "publish_at": "2026-10-06T07:35:25.000+09:00",
-   "synced_at": "2026-11-28T22:15:11+09:00"
+   "synced_at": "2026-12-31T21:26:35+09:00"
   },
   {
    "key": "n467e0d2c62a8",
@@ -374,7 +449,7 @@
    "body_chars": 5638,
    "paid_heading_count": 0,
    "publish_at": "2026-10-06T09:30:38.000+09:00",
-   "synced_at": "2026-11-28T22:15:13+09:00"
+   "synced_at": "2026-12-31T21:26:43+09:00"
   },
   {
    "key": "n82928b7a1914",
@@ -389,7 +464,7 @@
    "body_chars": 5877,
    "paid_heading_count": 0,
    "publish_at": "2026-10-06T11:32:53.000+09:00",
-   "synced_at": "2026-11-28T22:15:14+09:00"
+   "synced_at": "2026-12-31T21:26:48+09:00"
   },
   {
    "key": "nda76ef11b9e4",
@@ -399,12 +474,87 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 4287,
+   "free_chars": 4479,
    "paid_chars": 0,
-   "body_chars": 4287,
+   "body_chars": 4479,
    "paid_heading_count": 0,
    "publish_at": "2026-10-06T14:24:46.000+09:00",
-   "synced_at": "2026-11-28T22:15:09+09:00"
+   "synced_at": "2026-12-31T21:26:41+09:00"
+  },
+  {
+   "key": "n497b40b8ae89",
+   "slug": "taiwan-india-whisky-climate-2026",
+   "url": "https://note.com/shining_finger01/n/n497b40b8ae89",
+   "title": "台湾とインドのウイスキー、熱い土地で樽は速く働く",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 5257,
+   "paid_chars": 0,
+   "body_chars": 5257,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-09T01:24:57.000+09:00",
+   "synced_at": "2026-12-31T21:26:47+09:00"
+  },
+  {
+   "key": "nab5ccca204af",
+   "slug": "craft-cola-spice-syrup-2026",
+   "url": "https://note.com/shining_finger01/n/nab5ccca204af",
+   "title": "クラフトコーラの原液は、割る人が最後の調合を担う",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 6186,
+   "paid_chars": 0,
+   "body_chars": 6186,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-09T20:13:31.000+09:00",
+   "synced_at": "2026-12-31T21:26:48+09:00"
+  },
+  {
+   "key": "nb82062a6c3ce",
+   "slug": "nanbu-tetsubin-kanzake-yusen",
+   "url": "https://note.com/shining_finger01/n/nb82062a6c3ce",
+   "title": "南部鉄器の鉄瓶を燗の湯煎に使うと、なぜ温度が落ちにくいのか",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 5284,
+   "paid_chars": 0,
+   "body_chars": 5284,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-10T07:42:02.000+09:00",
+   "synced_at": "2026-12-31T21:26:46+09:00"
+  },
+  {
+   "key": "nd9ffa91f6394",
+   "slug": "whisky-year-end-gift-guide-2026",
+   "url": "https://note.com/shining_finger01/n/nd9ffa91f6394",
+   "title": "ウイスキーを年末に贈るなら、化粧箱の1本とアドベントカレンダーは別の買い物",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 6244,
+   "paid_chars": 0,
+   "body_chars": 6244,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-10T21:41:01.000+09:00",
+   "synced_at": "2026-12-31T21:26:48+09:00"
+  },
+  {
+   "key": "n0a6293f2fc7d",
+   "slug": "urushi-sakazuki-shu-kuro",
+   "url": "https://note.com/shining_finger01/n/n0a6293f2fc7d",
+   "title": "漆の盃で燗を飲む夜、輪島塗の朱と黒が口当たりを変える",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 6178,
+   "paid_chars": 0,
+   "body_chars": 6178,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-10T23:10:49.000+09:00",
+   "synced_at": "2026-12-31T21:26:48+09:00"
   },
   {
    "key": "n9c0a04c2e3fd",
@@ -414,12 +564,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 5582,
+   "free_chars": 5754,
    "paid_chars": 0,
-   "body_chars": 5582,
+   "body_chars": 5754,
    "paid_heading_count": 0,
    "publish_at": "2026-10-11T23:09:52.000+09:00",
-   "synced_at": "2026-11-28T22:15:11+09:00"
+   "synced_at": "2026-12-31T21:26:44+09:00"
   },
   {
    "key": "ne13c53a6690f",
@@ -429,12 +579,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 6841,
+   "free_chars": 7005,
    "paid_chars": 0,
-   "body_chars": 6841,
+   "body_chars": 7005,
    "paid_heading_count": 0,
    "publish_at": "2026-10-13T21:42:31.000+09:00",
-   "synced_at": "2026-11-28T22:15:12+09:00"
+   "synced_at": "2026-12-31T21:26:42+09:00"
   },
   {
    "key": "n180285a0dc9e",
@@ -449,7 +599,22 @@
    "body_chars": 6595,
    "paid_heading_count": 0,
    "publish_at": "2026-10-13T23:11:56.000+09:00",
-   "synced_at": "2026-11-28T22:15:12+09:00"
+   "synced_at": "2026-12-31T21:26:46+09:00"
+  },
+  {
+   "key": "n693fb248a69a",
+   "slug": "shigaraki-guinomi-hiiro",
+   "url": "https://note.com/shining_finger01/n/n693fb248a69a",
+   "title": "信楽焼のぐい呑みは、なぜ土のざらつきを残したまま焼かれるのか",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 6043,
+   "paid_chars": 0,
+   "body_chars": 6043,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-14T21:43:50.000+09:00",
+   "synced_at": "2026-12-31T21:26:47+09:00"
   },
   {
    "key": "n7e1efb971a38",
@@ -459,12 +624,27 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 5060,
+   "free_chars": 5273,
    "paid_chars": 0,
-   "body_chars": 5060,
+   "body_chars": 5273,
    "paid_heading_count": 0,
    "publish_at": "2026-10-15T23:11:57.000+09:00",
-   "synced_at": "2026-11-28T22:15:06+09:00"
+   "synced_at": "2026-12-31T21:26:36+09:00"
+  },
+  {
+   "key": "na2cafc0c076f",
+   "slug": "canadian-whisky-rye-4choice-2026",
+   "url": "https://note.com/shining_finger01/n/na2cafc0c076f",
+   "title": "カナディアンウイスキー4本、ライ麦が少なくても「ライ」と呼ばれる造りを飲み分ける",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 8683,
+   "paid_chars": 0,
+   "body_chars": 8683,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-16T21:42:35.000+09:00",
+   "synced_at": "2026-12-31T21:26:47+09:00"
   },
   {
    "key": "n11adb9dc9ef1",
@@ -474,12 +654,57 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 6048,
+   "free_chars": 6083,
    "paid_chars": 0,
-   "body_chars": 6048,
+   "body_chars": 6083,
    "paid_heading_count": 0,
    "publish_at": "2026-10-17T07:42:16.000+09:00",
-   "synced_at": "2026-11-28T22:15:10+09:00"
+   "synced_at": "2026-12-31T21:26:43+09:00"
+  },
+  {
+   "key": "nc19d1427034a",
+   "slug": "kanzake-temperature-shukanki-2026",
+   "url": "https://note.com/shining_finger01/n/nc19d1427034a",
+   "title": "燗酒の温度は5℃刻みで名前が変わる。湯煎・電子レンジ・酒燗器でどこまで狙えるか",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 6863,
+   "paid_chars": 0,
+   "body_chars": 6863,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-17T21:48:11.000+09:00",
+   "synced_at": "2026-12-31T21:26:45+09:00"
+  },
+  {
+   "key": "nba1ef8ce9ae5",
+   "slug": "angels-share-evaporation-essay-2026",
+   "url": "https://note.com/shining_finger01/n/nba1ef8ce9ae5",
+   "title": "エンジェルズシェアで毎年2%ずつ減る樽、熟成は失う時間でもある",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 4835,
+   "paid_chars": 0,
+   "body_chars": 4835,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-17T23:10:25.000+09:00",
+   "synced_at": "2026-12-31T21:26:44+09:00"
+  },
+  {
+   "key": "n9eb0336ae6c3",
+   "slug": "new-scotch-distilleries-young-whisky-2026",
+   "url": "https://note.com/shining_finger01/n/n9eb0336ae6c3",
+   "title": "新しいスコッチ蒸溜所は12年を待たずに何を売るのか、ハリス島とウルフバーンの答え",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 6410,
+   "paid_chars": 0,
+   "body_chars": 6410,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-18T07:45:45.000+09:00",
+   "synced_at": "2026-12-31T21:26:45+09:00"
   },
   {
    "key": "n12b64385b528",
@@ -489,12 +714,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 7191,
+   "free_chars": 7241,
    "paid_chars": 0,
-   "body_chars": 7191,
+   "body_chars": 7241,
    "paid_heading_count": 0,
    "publish_at": "2026-10-18T21:42:59.000+09:00",
-   "synced_at": "2026-11-28T22:15:11+09:00"
+   "synced_at": "2026-12-31T21:26:45+09:00"
   },
   {
    "key": "n424e7acc981d",
@@ -509,7 +734,52 @@
    "body_chars": 5118,
    "paid_heading_count": 0,
    "publish_at": "2026-10-19T23:12:09.000+09:00",
-   "synced_at": "2026-11-28T22:15:05+09:00"
+   "synced_at": "2026-12-31T21:26:35+09:00"
+  },
+  {
+   "key": "n4d277e5f835d",
+   "slug": "turtleneck-jacket-layering-2026",
+   "url": "https://note.com/shining_finger01/n/n4d277e5f835d",
+   "title": "タートルネックとジャケットの重ね着は、ニットのゲージと下襟の開きで決まる",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 6675,
+   "paid_chars": 0,
+   "body_chars": 6675,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-20T13:05:33.000+09:00",
+   "synced_at": "2026-12-31T21:26:38+09:00"
+  },
+  {
+   "key": "n029be07934f2",
+   "slug": "loafer-derby-autumn-2026",
+   "url": "https://note.com/shining_finger01/n/n029be07934f2",
+   "title": "ローファーかダービーか。紐一本で変わる秋の装いの幅と、靴下の合わせ方",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 6062,
+   "paid_chars": 0,
+   "body_chars": 6062,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-20T14:46:40.000+09:00",
+   "synced_at": "2026-12-31T21:26:40+09:00"
+  },
+  {
+   "key": "n265ed831116c",
+   "slug": "glen-check-houndstooth-pattern-mixing-2026",
+   "url": "https://note.com/shining_finger01/n/n265ed831116c",
+   "title": "グレンチェックと千鳥格子を重ねてよいのはどんなときか、柄の大きさと色数で見分ける",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 6947,
+   "paid_chars": 0,
+   "body_chars": 6947,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-20T14:52:44.000+09:00",
+   "synced_at": "2026-12-31T21:26:42+09:00"
   },
   {
    "key": "na821e9eef7fa",
@@ -524,7 +794,7 @@
    "body_chars": 6135,
    "paid_heading_count": 0,
    "publish_at": "2026-10-20T16:51:03.000+09:00",
-   "synced_at": "2026-11-28T22:15:09+09:00"
+   "synced_at": "2026-12-31T21:26:41+09:00"
   },
   {
    "key": "n7b92d631c3af",
@@ -539,7 +809,7 @@
    "body_chars": 6848,
    "paid_heading_count": 0,
    "publish_at": "2026-10-20T17:33:26.000+09:00",
-   "synced_at": "2026-11-28T22:15:10+09:00"
+   "synced_at": "2026-12-31T21:26:44+09:00"
   },
   {
    "key": "n1f8e32bf1016",
@@ -549,12 +819,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 6490,
+   "free_chars": 6847,
    "paid_chars": 0,
-   "body_chars": 6490,
+   "body_chars": 6847,
    "paid_heading_count": 0,
    "publish_at": "2026-10-20T17:39:35.000+09:00",
-   "synced_at": "2026-11-28T22:15:12+09:00"
+   "synced_at": "2026-12-31T21:26:33+09:00"
   },
   {
    "key": "nc39b11e62ae9",
@@ -564,12 +834,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 5110,
+   "free_chars": 5258,
    "paid_chars": 0,
-   "body_chars": 5110,
+   "body_chars": 5258,
    "paid_heading_count": 0,
    "publish_at": "2026-10-20T17:43:14.000+09:00",
-   "synced_at": "2026-11-28T22:15:08+09:00"
+   "synced_at": "2026-12-31T21:26:36+09:00"
   },
   {
    "key": "n56931a5fec2a",
@@ -584,7 +854,22 @@
    "body_chars": 4032,
    "paid_heading_count": 0,
    "publish_at": "2026-10-20T17:46:27.000+09:00",
-   "synced_at": "2026-11-28T22:15:11+09:00"
+   "synced_at": "2026-12-31T21:26:39+09:00"
+  },
+  {
+   "key": "ndb0994fca19a",
+   "slug": "winter-coat-5types-2026",
+   "url": "https://note.com/shining_finger01/n/ndb0994fca19a",
+   "title": "トレンチからピーコートまで、秋冬のコート5型を肩のラインで選ぶ",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 4156,
+   "paid_chars": 0,
+   "body_chars": 4156,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-20T18:01:52.000+09:00",
+   "synced_at": "2026-12-31T21:26:45+09:00"
   },
   {
    "key": "n0d4f3d30069f",
@@ -599,7 +884,22 @@
    "body_chars": 5008,
    "paid_heading_count": 0,
    "publish_at": "2026-10-20T18:05:14.000+09:00",
-   "synced_at": "2026-11-28T22:15:13+09:00"
+   "synced_at": "2026-12-31T21:26:46+09:00"
+  },
+  {
+   "key": "n09e7f3f9cf03",
+   "slug": "suzu-chirori-kanzake-2026",
+   "url": "https://note.com/shining_finger01/n/n09e7f3f9cf03",
+   "title": "錫のちろりで燗をつける。陶器の徳利より熱を速く渡す、大阪浪華錫器の酒器",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 5981,
+   "paid_chars": 0,
+   "body_chars": 5981,
+   "paid_heading_count": 0,
+   "publish_at": "2026-10-20T21:57:20.000+09:00",
+   "synced_at": "2026-12-31T21:26:48+09:00"
   },
   {
    "key": "na9f9ae795627",
@@ -614,7 +914,7 @@
    "body_chars": 6902,
    "paid_heading_count": 0,
    "publish_at": "2026-10-22T21:50:42.000+09:00",
-   "synced_at": "2026-11-28T22:15:06+09:00"
+   "synced_at": "2026-12-31T21:26:36+09:00"
   },
   {
    "key": "nf4bf43604f12",
@@ -624,12 +924,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 5098,
+   "free_chars": 5071,
    "paid_chars": 0,
-   "body_chars": 5098,
+   "body_chars": 5071,
    "paid_heading_count": 0,
    "publish_at": "2026-10-24T21:43:58.000+09:00",
-   "synced_at": "2026-11-28T22:15:09+09:00"
+   "synced_at": "2026-12-31T21:26:38+09:00"
   },
   {
    "key": "ncc219902fe94",
@@ -639,12 +939,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 6640,
+   "free_chars": 6622,
    "paid_chars": 0,
-   "body_chars": 6640,
+   "body_chars": 6622,
    "paid_heading_count": 0,
    "publish_at": "2026-10-25T21:46:28.000+09:00",
-   "synced_at": "2026-11-28T22:15:08+09:00"
+   "synced_at": "2026-12-31T21:26:33+09:00"
   },
   {
    "key": "ne29786c689a5",
@@ -654,27 +954,27 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 5200,
+   "free_chars": 5182,
    "paid_chars": 0,
-   "body_chars": 5200,
+   "body_chars": 5182,
    "paid_heading_count": 0,
    "publish_at": "2026-10-26T21:47:38.000+09:00",
-   "synced_at": "2026-11-28T22:15:10+09:00"
+   "synced_at": "2026-12-31T21:26:43+09:00"
   },
   {
    "key": "n681e210bb68b",
    "slug": "nea-jazz-masters-2026",
    "url": "https://note.com/shining_finger01/n/n681e210bb68b",
-   "title": "NEA ジャズマスターズ2026の現在地",
+   "title": "NEAジャズマスターズ2026、カルメン・ランディとアイルト・モレイラ、パトリス・ラッシェンの光彩",
    "price": 200,
-   "separator": "bb4a2de4-84ef-4960-ade5-f69c2e15db38",
-   "paid_from": "アイルト・モレイラ — ブラジル・パーカッションの革命児",
-   "free_chars": 1196,
-   "paid_chars": 2401,
-   "body_chars": 3597,
-   "paid_heading_count": 3,
+   "separator": "23961a9a-f39b-4526-bafa-808609e1245d",
+   "paid_from": "NEAジャズマスターズ2026、カルメン・ランディとアイルト・モレイラ、パトリス・ラッシェンの光彩 2026年のNEA Jazz Masters受賞者を紹介。ヴォーカル、パーカッション、キーボードの三領域で、現代ジャズを形 kingsworksub-jpg.github.io",
+   "free_chars": 0,
+   "paid_chars": 4348,
+   "body_chars": 4348,
+   "paid_heading_count": 4,
    "publish_at": "2026-10-28T12:14:38.000+09:00",
-   "synced_at": "2026-11-28T22:15:07+09:00"
+   "synced_at": "2026-12-31T21:26:39+09:00"
   },
   {
    "key": "n49455d90c9ca",
@@ -684,12 +984,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 1740,
+   "free_chars": 3988,
    "paid_chars": 0,
-   "body_chars": 1740,
+   "body_chars": 3988,
    "paid_heading_count": 0,
    "publish_at": "2026-10-28T15:34:18.000+09:00",
-   "synced_at": "2026-11-28T22:15:08+09:00"
+   "synced_at": "2026-12-31T21:26:41+09:00"
   },
   {
    "key": "nf415df0d93c2",
@@ -704,7 +1004,7 @@
    "body_chars": 6499,
    "paid_heading_count": 0,
    "publish_at": "2026-11-05T14:43:46.000+09:00",
-   "synced_at": "2026-11-28T22:15:13+09:00"
+   "synced_at": "2026-12-31T21:26:47+09:00"
   },
   {
    "key": "n7842c49e3a33",
@@ -714,12 +1014,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 5577,
+   "free_chars": 5550,
    "paid_chars": 0,
-   "body_chars": 5577,
+   "body_chars": 5550,
    "paid_heading_count": 0,
    "publish_at": "2026-11-05T18:42:05.000+09:00",
-   "synced_at": "2026-11-28T22:15:12+09:00"
+   "synced_at": "2026-12-31T21:26:45+09:00"
   },
   {
    "key": "ncd5dbee6c5be",
@@ -734,7 +1034,7 @@
    "body_chars": 7050,
    "paid_heading_count": 0,
    "publish_at": "2026-11-05T19:05:54.000+09:00",
-   "synced_at": "2026-11-28T22:15:12+09:00"
+   "synced_at": "2026-12-31T21:26:45+09:00"
   },
   {
    "key": "ne7bd0b627324",
@@ -749,7 +1049,7 @@
    "body_chars": 6182,
    "paid_heading_count": 0,
    "publish_at": "2026-11-05T19:10:25.000+09:00",
-   "synced_at": "2026-11-28T22:15:09+09:00"
+   "synced_at": "2026-12-31T21:26:42+09:00"
   },
   {
    "key": "nbc6ce891adf1",
@@ -764,7 +1064,7 @@
    "body_chars": 6811,
    "paid_heading_count": 0,
    "publish_at": "2026-11-05T19:15:14.000+09:00",
-   "synced_at": "2026-11-28T22:15:12+09:00"
+   "synced_at": "2026-12-31T21:26:46+09:00"
   },
   {
    "key": "n2090980aa28e",
@@ -779,7 +1079,7 @@
    "body_chars": 4005,
    "paid_heading_count": 0,
    "publish_at": "2026-11-05T19:18:26.000+09:00",
-   "synced_at": "2026-11-28T22:15:07+09:00"
+   "synced_at": "2026-12-31T21:26:36+09:00"
   },
   {
    "key": "n587c48215338",
@@ -794,7 +1094,7 @@
    "body_chars": 4279,
    "paid_heading_count": 0,
    "publish_at": "2026-11-05T19:22:22.000+09:00",
-   "synced_at": "2026-11-28T22:15:06+09:00"
+   "synced_at": "2026-12-31T21:26:37+09:00"
   },
   {
    "key": "nfb01bce8ca20",
@@ -809,7 +1109,7 @@
    "body_chars": 5027,
    "paid_heading_count": 0,
    "publish_at": "2026-11-06T14:42:58.000+09:00",
-   "synced_at": "2026-11-28T22:15:13+09:00"
+   "synced_at": "2026-12-31T21:26:46+09:00"
   },
   {
    "key": "n2d03c336a9af",
@@ -824,7 +1124,7 @@
    "body_chars": 6257,
    "paid_heading_count": 0,
    "publish_at": "2026-11-06T21:45:40.000+09:00",
-   "synced_at": "2026-11-28T22:15:12+09:00"
+   "synced_at": "2026-12-31T21:26:46+09:00"
   },
   {
    "key": "nf03086ef5afb",
@@ -839,7 +1139,7 @@
    "body_chars": 6328,
    "paid_heading_count": 0,
    "publish_at": "2026-11-07T14:42:56.000+09:00",
-   "synced_at": "2026-11-28T22:15:12+09:00"
+   "synced_at": "2026-12-31T21:26:44+09:00"
   },
   {
    "key": "n5cd1fd7d0bce",
@@ -854,7 +1154,7 @@
    "body_chars": 5656,
    "paid_heading_count": 0,
    "publish_at": "2026-11-07T21:46:13.000+09:00",
-   "synced_at": "2026-11-28T22:15:09+09:00"
+   "synced_at": "2026-12-31T21:26:37+09:00"
   },
   {
    "key": "nb598edf8f0df",
@@ -869,7 +1169,7 @@
    "body_chars": 6557,
    "paid_heading_count": 0,
    "publish_at": "2026-11-14T21:51:43.000+09:00",
-   "synced_at": "2026-11-28T22:15:11+09:00"
+   "synced_at": "2026-12-31T21:26:44+09:00"
   },
   {
    "key": "na48ef4b73c19",
@@ -884,7 +1184,7 @@
    "body_chars": 5171,
    "paid_heading_count": 0,
    "publish_at": "2026-11-16T22:10:49.000+09:00",
-   "synced_at": "2026-11-28T22:15:14+09:00"
+   "synced_at": "2026-12-31T21:26:47+09:00"
   },
   {
    "key": "naaa7cb8f4d44",
@@ -892,14 +1192,14 @@
    "url": "https://note.com/shining_finger01/n/naaa7cb8f4d44",
    "title": "コルトレーン『Giant Steps』は3つのコードでできている。1週間で耳に入れる練習表",
    "price": 200,
-   "separator": "546e9053-0a63-4819-9899-5149d6df54e6",
-   "paid_from": "コルトレーンのソロが速く聴こえるのは、このガイドトーンが瞬時に移るからだ。音を一倍ずつ増やすのではなく、2音だけを正確に繋ぐ。ここを疎かにすると、後でランを覚えても「何の上を走っているか」が分からなくなる。",
-   "free_chars": 935,
-   "paid_chars": 1767,
-   "body_chars": 2702,
-   "paid_heading_count": 7,
+   "separator": "a6943e74-a5b2-46e6-9c39-a786d0ab7d05",
+   "paid_from": "コルトレーン『Giant Steps』は3つのコードでできている。1週間で耳に入れる練習表 コルトレーン『Giant Steps』の難所は、3つの調が長3度で滑るコード進行。ガイドトーンから16分のランまで、1週間 kingsworksub-jpg.github.io",
+   "free_chars": 0,
+   "paid_chars": 3249,
+   "body_chars": 3249,
+   "paid_heading_count": 9,
    "publish_at": "2026-11-18T08:22:14.000+09:00",
-   "synced_at": "2026-11-28T22:15:09+09:00"
+   "synced_at": "2026-12-31T21:26:38+09:00"
   },
   {
    "key": "n129c69a8a1ad",
@@ -909,12 +1209,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 6753,
+   "free_chars": 6841,
    "paid_chars": 0,
-   "body_chars": 6753,
+   "body_chars": 6841,
    "paid_heading_count": 0,
    "publish_at": "2026-11-18T21:47:11.000+09:00",
-   "synced_at": "2026-11-28T22:15:09+09:00"
+   "synced_at": "2026-12-31T21:26:39+09:00"
   },
   {
    "key": "n853c5334b6da",
@@ -924,12 +1224,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 5578,
+   "free_chars": 5952,
    "paid_chars": 0,
-   "body_chars": 5578,
+   "body_chars": 5952,
    "paid_heading_count": 0,
    "publish_at": "2026-11-18T23:21:18.000+09:00",
-   "synced_at": "2026-11-28T22:15:10+09:00"
+   "synced_at": "2026-12-31T21:26:41+09:00"
   },
   {
    "key": "n2fc016fc18e3",
@@ -939,12 +1239,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 7548,
+   "free_chars": 8058,
    "paid_chars": 0,
-   "body_chars": 7548,
+   "body_chars": 8058,
    "paid_heading_count": 0,
    "publish_at": "2026-11-19T21:48:58.000+09:00",
-   "synced_at": "2026-11-28T22:15:11+09:00"
+   "synced_at": "2026-12-31T21:26:41+09:00"
   },
   {
    "key": "n588aacee6ada",
@@ -954,12 +1254,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 6373,
+   "free_chars": 6657,
    "paid_chars": 0,
-   "body_chars": 6373,
+   "body_chars": 6657,
    "paid_heading_count": 0,
    "publish_at": "2026-11-19T23:20:43.000+09:00",
-   "synced_at": "2026-11-28T22:15:11+09:00"
+   "synced_at": "2026-12-31T21:26:40+09:00"
   },
   {
    "key": "n03e847c1a36d",
@@ -969,12 +1269,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 5607,
+   "free_chars": 5884,
    "paid_chars": 0,
-   "body_chars": 5607,
+   "body_chars": 5884,
    "paid_heading_count": 0,
    "publish_at": "2026-11-21T23:19:43.000+09:00",
-   "synced_at": "2026-11-28T22:15:09+09:00"
+   "synced_at": "2026-12-31T21:26:36+09:00"
   },
   {
    "key": "n0edda4e5a742",
@@ -984,12 +1284,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 6762,
+   "free_chars": 6660,
    "paid_chars": 0,
-   "body_chars": 6762,
+   "body_chars": 6660,
    "paid_heading_count": 0,
    "publish_at": "2026-11-22T23:21:53.000+09:00",
-   "synced_at": "2026-11-28T22:15:12+09:00"
+   "synced_at": "2026-12-31T21:26:45+09:00"
   },
   {
    "key": "n6b34a594be9b",
@@ -999,12 +1299,27 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 5472,
+   "free_chars": 5460,
    "paid_chars": 0,
-   "body_chars": 5472,
+   "body_chars": 5460,
    "paid_heading_count": 0,
    "publish_at": "2026-11-23T07:49:25.000+09:00",
-   "synced_at": "2026-11-28T22:15:07+09:00"
+   "synced_at": "2026-12-31T21:26:35+09:00"
+  },
+  {
+   "key": "na70dadf5c96e",
+   "slug": "spotify-wrapped-algorithm-guide",
+   "url": "https://note.com/shining_finger01/n/na70dadf5c96e",
+   "title": "Spotify Wrappedの結果を自分好みに育てるための再生履歴とアルゴリズム活用術",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 5041,
+   "paid_chars": 0,
+   "body_chars": 5041,
+   "paid_heading_count": 0,
+   "publish_at": "2026-11-24T23:09:33.000+09:00",
+   "synced_at": "2026-12-31T21:26:39+09:00"
   },
   {
    "key": "nb920f0cef632",
@@ -1014,12 +1329,12 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 4733,
+   "free_chars": 5065,
    "paid_chars": 0,
-   "body_chars": 4733,
+   "body_chars": 5065,
    "paid_heading_count": 0,
    "publish_at": "2026-11-26T22:01:05.000+09:00",
-   "synced_at": "2026-11-28T22:15:06+09:00"
+   "synced_at": "2026-12-31T21:26:32+09:00"
   },
   {
    "key": "n5b38c261d15e",
@@ -1029,241 +1344,567 @@
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 6536,
+   "free_chars": 6414,
    "paid_chars": 0,
-   "body_chars": 6536,
+   "body_chars": 6414,
    "paid_heading_count": 0,
    "publish_at": "2026-11-27T21:47:06.000+09:00",
-   "synced_at": "2026-11-28T22:15:08+09:00"
+   "synced_at": "2026-12-31T21:26:33+09:00"
+  },
+  {
+   "key": "n667468ee2e46",
+   "slug": "tubbutec-tr-8oh8-upgrade",
+   "url": "https://note.com/shining_finger01/n/n667468ee2e46",
+   "title": "TR-808の鼓動を残して広がる、Tubbutec TR-8oh8という選択",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 6290,
+   "paid_chars": 0,
+   "body_chars": 6290,
+   "paid_heading_count": 0,
+   "publish_at": "2026-11-28T22:14:19.000+09:00",
+   "synced_at": "2026-12-31T21:26:36+09:00"
+  },
+  {
+   "key": "n53a0fd237d0a",
+   "slug": "folding-umbrella-gentleman-history",
+   "url": "https://note.com/shining_finger01/n/n53a0fd237d0a",
+   "title": "雨の日の袖口と折りたたみ傘——紳士の身支度が映す静かな美意識",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 7089,
+   "paid_chars": 0,
+   "body_chars": 7089,
+   "paid_heading_count": 0,
+   "publish_at": "2026-11-28T23:20:44.000+09:00",
+   "synced_at": "2026-12-31T21:26:35+09:00"
+  },
+  {
+   "key": "n6e9215c401a0",
+   "slug": "duffle-coat-military-origin",
+   "url": "https://note.com/shining_finger01/n/n6e9215c401a0",
+   "title": "冬の朝、かじかむ手で木製のトグルを紐に通す。海軍の防寒着が街の日常着になるまで",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 7139,
+   "paid_chars": 0,
+   "body_chars": 7139,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-02T21:43:07.000+09:00",
+   "synced_at": "2026-12-31T21:26:34+09:00"
+  },
+  {
+   "key": "n7c8b0f5b0a47",
+   "slug": "new-snow-sound-absorption",
+   "url": "https://note.com/shining_finger01/n/n7c8b0f5b0a47",
+   "title": "新雪が音を飲み込む朝、雪面と気温が静けさを作る仕組み",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 4069,
+   "paid_chars": 0,
+   "body_chars": 4069,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-05T11:24:35.000+09:00",
+   "synced_at": "2026-12-31T21:26:35+09:00"
   },
   {
    "key": "n55f68699b7c6",
-   "slug": "condenser-mic-5choice-2026",
+   "slug": "home-studio-100k-budget-2026",
    "url": "https://note.com/shining_finger01/n/n55f68699b7c6",
    "title": "コンデンサーマイク5本比較 — 指向性と電源から選ぶ、宅録の最初の一本",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 4775,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 4775,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T16:32:28.000+09:00",
+   "synced_at": "2026-12-31T21:26:43+09:00"
   },
   {
    "key": "nffe37970fda2",
-   "slug": "islay-malt-5choice-2026",
+   "slug": "sherry-cask-5choice-2026",
    "url": "https://note.com/shining_finger01/n/nffe37970fda2",
    "title": "アイラの南北で変わる煙の色、5つのピート体験",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 5108,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 5108,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T16:37:27.000+09:00",
+   "synced_at": "2026-12-31T21:26:42+09:00"
   },
   {
    "key": "ncc2afa6c5723",
-   "slug": "sherry-cask-5choice-2026",
+   "slug": "islay-malt-5choice-2026",
    "url": "https://note.com/shining_finger01/n/ncc2afa6c5723",
    "title": "シェリー樽のスコッチを5本選ぶなら、オロロソとペドロヒメネスの違いから",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 7387,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 7387,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T16:43:12.000+09:00",
+   "synced_at": "2026-12-31T21:26:42+09:00"
   },
   {
    "key": "n75e1f522c110",
-   "slug": "bourbon-5choice-2026",
+   "slug": "canadian-whisky-rye-4choice-2026",
    "url": "https://note.com/shining_finger01/n/n75e1f522c110",
    "title": "バーボン5本、甘さを決めるのはライ麦の比率と樽の焼き方",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 7968,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 7968,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T16:54:35.000+09:00",
+   "synced_at": "2026-12-31T21:26:43+09:00"
   },
   {
    "key": "n6af5308aaedf",
-   "slug": "taiwan-india-whisky-climate-2026",
+   "slug": "scotch-whisky-5choice-2026",
    "url": "https://note.com/shining_finger01/n/n6af5308aaedf",
    "title": "台湾とインドのウイスキー比較 — 気候が熟成を加速させる理由と3本の選び方",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 6528,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 6528,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T16:59:09.000+09:00",
+   "synced_at": "2026-12-31T21:26:44+09:00"
   },
   {
    "key": "n22cf50279421",
-   "slug": "craft-cola-spice-syrup-2026",
+   "slug": "dr-pepper-23-flavors-deep-dive-2026",
    "url": "https://note.com/shining_finger01/n/n22cf50279421",
    "title": "クラフトコーラの原液は、割る人が最後の調合を担う",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 6251,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 6251,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T17:03:40.000+09:00",
+   "synced_at": "2026-12-31T21:26:40+09:00"
   },
   {
    "key": "nbcac192ceacb",
-   "slug": "nanbu-tetsubin-kanzake-yusen",
+   "slug": "kanzake-temperature-shukanki-2026",
    "url": "https://note.com/shining_finger01/n/nbcac192ceacb",
    "title": "南部鉄器の鉄瓶を燗の湯煎に使うと、なぜ温度が落ちにくいのか",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 5363,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 5363,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T17:07:50.000+09:00",
+   "synced_at": "2026-12-31T21:26:37+09:00"
   },
   {
    "key": "n5887c8779355",
-   "slug": "whisky-year-end-gift-guide-2026",
+   "slug": "compass-box-10-year-age-statement-2026",
    "url": "https://note.com/shining_finger01/n/n5887c8779355",
    "title": "ウイスキーを年末に贈るなら、化粧箱の1本とアドベントカレンダーは別の買い物",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 6353,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 6353,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T17:12:36.000+09:00",
+   "synced_at": "2026-12-31T21:26:36+09:00"
   },
   {
    "key": "naab01558e7b8",
-   "slug": "urushi-sakazuki-shu-kuro",
+   "slug": "nanbu-tetsubin-kanzake-yusen",
    "url": "https://note.com/shining_finger01/n/naab01558e7b8",
    "title": "漆の盃で燗を飲む夜、輪島塗の朱と黒が口当たりを変える",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 6210,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 6210,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T17:16:56.000+09:00",
+   "synced_at": "2026-12-31T21:26:35+09:00"
   },
   {
    "key": "n9543dd7655b0",
-   "slug": "shigaraki-guinomi-hiiro",
+   "slug": "urushi-sakazuki-shu-kuro",
    "url": "https://note.com/shining_finger01/n/n9543dd7655b0",
    "title": "信楽焼のぐい呑みは、なぜ土のざらつきを残したまま焼かれるのか",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 6100,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 6100,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T17:21:22.000+09:00",
+   "synced_at": "2026-12-31T21:26:34+09:00"
   },
   {
    "key": "na2b904073231",
-   "slug": "canadian-whisky-rye-4choice-2026",
+   "slug": "bourbon-5choice-2026",
    "url": "https://note.com/shining_finger01/n/na2b904073231",
    "title": "カナディアンウイスキー4本、ライ麦が少なくても「ライ」と呼ばれる造りを飲み分ける",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 8369,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 8369,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T17:27:18.000+09:00",
+   "synced_at": "2026-12-31T21:26:35+09:00"
   },
   {
    "key": "nae7a9a214fb6",
-   "slug": "kanzake-temperature-shukanki-2026",
+   "slug": "nanbu-tetsubin-kanzake-yusen",
    "url": "https://note.com/shining_finger01/n/nae7a9a214fb6",
    "title": "燗酒の温度は5℃刻みで名前が変わる。湯煎・電子レンジ・酒燗器でどこまで狙えるか",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 6863,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 6863,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T17:32:09.000+09:00",
+   "synced_at": "2026-12-31T21:26:34+09:00"
   },
   {
    "key": "ne1f84727102e",
-   "slug": "angels-share-evaporation-essay-2026",
+   "slug": "taiwan-india-whisky-climate-2026",
    "url": "https://note.com/shining_finger01/n/ne1f84727102e",
    "title": "エンジェルズシェアで毎年2%ずつ減る樽、熟成は失う時間でもある",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 4914,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 4914,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T17:35:59.000+09:00",
+   "synced_at": "2026-12-31T21:26:33+09:00"
   },
   {
    "key": "nf2aee12c01f3",
-   "slug": "new-scotch-distilleries-young-whisky-2026",
+   "slug": "angels-share-evaporation-essay-2026",
    "url": "https://note.com/shining_finger01/n/nf2aee12c01f3",
    "title": "新しいスコッチ蒸溜所は12年を待たずに何を売るのか、ハリス島とウルフバーンの答え",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 6244,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 6244,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T17:40:16.000+09:00",
+   "synced_at": "2026-12-31T21:26:32+09:00"
   },
   {
    "key": "n364c07211f3b",
-   "slug": "suzu-chirori-kanzake-2026",
+   "slug": "kanzake-temperature-shukanki-2026",
    "url": "https://note.com/shining_finger01/n/n364c07211f3b",
    "title": "錫のちろりで燗をつける。陶器の徳利より熱を速く渡す、大阪浪華錫器の酒器",
    "price": 0,
    "separator": "",
    "paid_from": "",
-   "free_chars": 0,
+   "free_chars": 6030,
    "paid_chars": 0,
-   "body_chars": 0,
+   "body_chars": 6030,
    "paid_heading_count": 0,
-   "publish_at": null,
-   "synced_at": "2026-12-06T12:58:03.249406+09:00"
+   "publish_at": "2026-12-05T17:44:34.000+09:00",
+   "synced_at": "2026-12-31T21:26:32+09:00"
+  },
+  {
+   "key": "n3c63d54e77f4",
+   "slug": "pink-floyd-dark-side-1000-weeks",
+   "url": "https://note.com/shining_finger01/n/n3c63d54e77f4",
+   "title": "半世紀を越えて響き続ける『狂気』が1000週に届いた背景",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 4215,
+   "paid_chars": 0,
+   "body_chars": 4215,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-10T21:53:09.000+09:00",
+   "synced_at": "2026-12-31T21:26:32+09:00"
+  },
+  {
+   "key": "ndffb177388dd",
+   "slug": "christmas-eve-supermoon-2026",
+   "url": "https://note.com/shining_finger01/n/ndffb177388dd",
+   "title": "冬至の三日後、クリスマスイブの月はなぜ近く見えるのか",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 5275,
+   "paid_chars": 0,
+   "body_chars": 5275,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-10T23:29:01.000+09:00",
+   "synced_at": "2026-12-31T21:26:32+09:00"
+  },
+  {
+   "key": "na7418a3ac4dd",
+   "slug": "",
+   "url": "https://note.com/shining_finger01/n/na7418a3ac4dd",
+   "title": "朝の集中と夜のくつろぎをつくる、2700K・4000Kの色温度切り替えガイド",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 4686,
+   "paid_chars": 0,
+   "body_chars": 4686,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-22T08:00:50.000+09:00",
+   "synced_at": "2026-12-31T21:26:45+09:00"
+  },
+  {
+   "key": "n458210d703f9",
+   "slug": "spirited-away-bathhouse-world-rules",
+   "url": "https://note.com/shining_finger01/n/n458210d703f9",
+   "title": "『千と千尋の神隠し』を読み解く、湯屋の建築的着想と名前をめぐる掟",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 7240,
+   "paid_chars": 0,
+   "body_chars": 7240,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-23T21:57:51.000+09:00",
+   "synced_at": "2026-12-31T21:26:37+09:00"
+  },
+  {
+   "key": "n85d24d4f85f4",
+   "slug": "guitar-chromatic-fingering-design",
+   "url": "https://note.com/shining_finger01/n/n85d24d4f85f4",
+   "title": "ギターのクロマチック練習を指移動の設計から見直す",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 6439,
+   "paid_chars": 0,
+   "body_chars": 6439,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-23T22:31:59.000+09:00",
+   "synced_at": "2026-12-31T21:26:41+09:00"
+  },
+  {
+   "key": "nf79c9d43424b",
+   "slug": "desk-height-ergonomics-guide",
+   "url": "https://note.com/shining_finger01/n/nf79c9d43424b",
+   "title": "身長で決めるデスクと椅子の高さ、無理のない姿勢をつくる寸法の考え方",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 4798,
+   "paid_chars": 0,
+   "body_chars": 4798,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-24T22:36:21.000+09:00",
+   "synced_at": "2026-12-31T21:26:47+09:00"
+  },
+  {
+   "key": "na7db5953140c",
+   "slug": "gerry-mulligan-chet-baker-cool-jazz-2026",
+   "url": "https://note.com/shining_finger01/n/na7db5953140c",
+   "title": "Gerry MulliganとChet Bakerが描いた、西海岸クールジャズの輪郭",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 5243,
+   "paid_chars": 0,
+   "body_chars": 5243,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-24T23:05:51.000+09:00",
+   "synced_at": "2026-12-31T21:26:47+09:00"
+  },
+  {
+   "key": "n863dd12ec985",
+   "slug": "casablanca-hays-code-1942",
+   "url": "https://note.com/shining_finger01/n/n863dd12ec985",
+   "title": "映画『カサブランカ』の誕生背景、検閲コードと実在の難民たちが残した軌跡",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 4053,
+   "paid_chars": 0,
+   "body_chars": 4053,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-25T00:23:24.000+09:00",
+   "synced_at": "2026-12-31T21:26:43+09:00"
+  },
+  {
+   "key": "nf59ac656eff9",
+   "slug": "",
+   "url": "https://note.com/shining_finger01/n/nf59ac656eff9",
+   "title": "1925年の喧騒に浮かぶ『グレート・ギャツビー』という物語",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 5982,
+   "paid_chars": 0,
+   "body_chars": 5982,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-25T08:59:18.000+09:00",
+   "synced_at": "2026-12-31T21:26:42+09:00"
+  },
+  {
+   "key": "nb773e17e8cd2",
+   "slug": "bookshelf-depth-dimension-2026",
+   "url": "https://note.com/shining_finger01/n/nb773e17e8cd2",
+   "title": "本棚の奥行き25cmがちょうどいい、手元の本に合わせる寸法の考え方",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 5035,
+   "paid_chars": 0,
+   "body_chars": 5035,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-25T21:47:31.000+09:00",
+   "synced_at": "2026-12-31T21:26:38+09:00"
+  },
+  {
+   "key": "n5dada806012c",
+   "slug": "bernard-herrmann-taxi-driver-soundtrack-50th",
+   "url": "https://note.com/shining_finger01/n/n5dada806012c",
+   "title": "サックスの吐息と不協和音が刻む孤独、50年後に聴き直す『タクシードライバー』最後のスコア",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 7024,
+   "paid_chars": 0,
+   "body_chars": 7024,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-25T22:32:01.000+09:00",
+   "synced_at": "2026-12-31T21:26:33+09:00"
+  },
+  {
+   "key": "n94941dcb18a8",
+   "slug": "",
+   "url": "https://note.com/shining_finger01/n/n94941dcb18a8",
+   "title": "自宅の音が立ち上がる、リスニング環境を心地よく整える考え方",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 5040,
+   "paid_chars": 0,
+   "body_chars": 5040,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-27T21:46:57.000+09:00",
+   "synced_at": "2026-12-31T21:26:35+09:00"
+  },
+  {
+   "key": "na0dd12fed4fc",
+   "slug": "music-spatial-audio-2026",
+   "url": "https://note.com/shining_finger01/n/na0dd12fed4fc",
+   "title": "音に奥行きが宿る瞬間をつくる、制作と鑑賞の空間デザイン",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 9498,
+   "paid_chars": 0,
+   "body_chars": 9498,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-28T22:10:50.000+09:00",
+   "synced_at": "2026-12-31T21:26:39+09:00"
+  },
+  {
+   "key": "ne828c32c4a38",
+   "slug": "post-2026w49-004",
+   "url": "https://note.com/shining_finger01/n/ne828c32c4a38",
+   "title": "1月から始めるDTM年間プラン：4クールで曲づくりを習慣にする",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 5697,
+   "paid_chars": 0,
+   "body_chars": 5697,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-29T17:39:17.000+09:00",
+   "synced_at": "2026-12-31T21:26:44+09:00"
+  },
+  {
+   "key": "n2c2074ef6982",
+   "slug": "interior-design-2026-guide",
+   "url": "https://note.com/shining_finger01/n/n2c2074ef6982",
+   "title": "住まいの空気を変える、機能と美しさを編むインテリアの考え方",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 5140,
+   "paid_chars": 0,
+   "body_chars": 5140,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-29T21:47:00.000+09:00",
+   "synced_at": "2026-12-31T21:26:40+09:00"
+  },
+  {
+   "key": "nab729ec443c0",
+   "slug": "sustainable-fashion-trends-2026",
+   "url": "https://note.com/shining_finger01/n/nab729ec443c0",
+   "title": "2026年、服を循環で選ぶということ：データから考える持続可能な装い",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 5754,
+   "paid_chars": 0,
+   "body_chars": 5754,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-30T09:24:28.000+09:00",
+   "synced_at": "2026-12-31T21:26:40+09:00"
+  },
+  {
+   "key": "n4a1dbdd5291b",
+   "slug": "digital-age-reading-habits-2026",
+   "url": "https://note.com/shining_finger01/n/n4a1dbdd5291b",
+   "title": "デジタル時代の読書習慣と本を深く味わう実践的ガイド",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 3765,
+   "paid_chars": 0,
+   "body_chars": 3765,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-30T09:45:52.000+09:00",
+   "synced_at": "2026-12-31T21:26:41+09:00"
+  },
+  {
+   "key": "n3631f6234e5d",
+   "slug": "interior-design-guide-2027",
+   "url": "https://note.com/shining_finger01/n/n3631f6234e5d",
+   "title": "光と素材で暮らしを調律する2027年インテリアの手引き",
+   "price": 0,
+   "separator": "",
+   "paid_from": "",
+   "free_chars": 6125,
+   "paid_chars": 0,
+   "body_chars": 6125,
+   "paid_heading_count": 0,
+   "publish_at": "2026-12-31T01:58:51.000+09:00",
+   "synced_at": "2026-12-31T21:26:46+09:00"
   }
- ],
- "folding-umbrella-gentleman-history": {
-  "key": "n53a0fd237d0a",
-  "url": "https://note.com/shining_finger01/n/n53a0fd237d0a"
- }
+ ]
 }

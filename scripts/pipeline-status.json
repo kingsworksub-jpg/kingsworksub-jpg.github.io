@@ -1,17 +1,16 @@
 {
- "updated": "2026-12-31T21:20:58+09:00",
+ "updated": "2026-12-31T21:29:01+09:00",
  "queue": {
-  "published": 275,
+  "published": 276,
   "rejected": 87,
   "approved": 24,
-  "deleted": 2,
-  "in_progress": 1
+  "deleted": 2
  },
- "today_posts": 3,
+ "today_posts": 4,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "published desk-top-thickness-clamp-compatibility-guide",
+ "last_result": "published 2026-space-odyssey-vfx-1968",
  "consecutive_failures": 0,
  "current_job": null,
  "last_run": {

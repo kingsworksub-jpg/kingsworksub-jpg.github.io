@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:02:01+09:00",
+ "updated": "2026-12-31T21:29:01+09:00",
  "items": [
   {
    "category": "gear",
@@ -17235,7 +17235,7 @@
     "total": 83
    },
    "id": "2026w48-029",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-11-27",
    "retry": 0,
    "claimed_at": "2026-12-31T21:02:01+09:00",
@@ -17246,7 +17246,9 @@
    "canonical_platform": "note",
    "content_dir": "culture",
    "slot_time": "21:30",
-   "slot_label": "夜ピーク: ウイスキー/音楽/酒器"
+   "slot_label": "夜ピーク: ウイスキー/音楽/酒器",
+   "slug": "2026-space-odyssey-vfx-1968",
+   "published_at": "2026-12-31T21:29:01+09:00"
   },
   {
    "category": "book",
