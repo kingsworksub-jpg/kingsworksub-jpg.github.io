@@ -7010,6 +7010,15 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-31T19:55:27+09:00"
+  },
+  {
+   "id": "2026w48-063",
+   "category": "learning",
+   "theme": "相対音感を鍛える、音程を当てる練習の順番",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
+   "engine": "gemini",
+   "at": "2026-12-31T21:00:29+09:00"
   }
  ]
 }
