@@ -7109,6 +7109,15 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2027-01-01T00:35:25+09:00"
+  },
+  {
+   "id": "2026w48-048",
+   "category": "anime",
+   "theme": "『君の名は。』の彗星と時間、新海誠が描いた距離の表現",
+   "status": "failed",
+   "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
+   "engine": "gemini",
+   "at": "2027-01-01T08:37:59+09:00"
   }
  ]
 }
