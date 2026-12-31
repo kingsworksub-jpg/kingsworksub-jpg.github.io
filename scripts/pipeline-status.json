@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-31T23:40:33+09:00",
+ "updated": "2027-01-01T00:02:02+09:00",
  "queue": {
   "published": 278,
   "rejected": 87,
-  "approved": 22,
+  "approved": 21,
+  "in_progress": 1,
   "deleted": 2
  },
- "today_posts": 5,
+ "today_posts": 0,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
