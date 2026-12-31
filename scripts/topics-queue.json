@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:31:34+09:00",
+ "updated": "2026-12-31T23:40:33+09:00",
  "items": [
   {
    "category": "gear",
@@ -12540,7 +12540,7 @@
    },
    "source_of_idea": "calendar",
    "id": "2026w45-028",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-11-08",
    "retry": 0,
    "claimed_at": "2026-12-31T22:31:34+09:00",
@@ -12551,7 +12551,9 @@
    "canonical_platform": "hatena",
    "content_dir": "culture",
    "slot_time": "23:00",
-   "slot_label": "就寝前: 検証メモ/個人備忘録(隔日)"
+   "slot_label": "就寝前: 検証メモ/個人備忘録(隔日)",
+   "slug": "cocktail-shaker-cobbler-boston-comparison",
+   "published_at": "2026-12-31T23:40:33+09:00"
   },
   {
    "category": "drink-hack",
