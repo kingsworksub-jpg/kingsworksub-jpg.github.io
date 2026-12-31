@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:02:01+09:00",
+ "updated": "2026-12-31T21:20:52+09:00",
  "queue": {
   "published": 275,
   "rejected": 87,
@@ -14,9 +14,9 @@
  "last_result": "published desk-top-thickness-clamp-compatibility-guide",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-31T20:00:22+09:00",
+  "job": "x-reply",
+  "label": "X返信",
+  "since": "2026-12-31T21:20:52+09:00",
   "engine": "gemini"
  },
  "last_run": {
