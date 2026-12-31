@@ -6992,6 +6992,24 @@
    "ameba_entry": "entry-12948291024",
    "engine": "gemini",
    "at": "2026-12-31T18:05:35+09:00"
+  },
+  {
+   "id": "2026w53-002",
+   "category": "setup",
+   "theme": "デスク天板の厚みとクランプの相性、重い機材を支える耐荷重の考え方",
+   "slug": "desk-top-thickness-clamp-compatibility-guide",
+   "status": "published",
+   "url": "https://kinbro.hatenablog.com/entry/2026/12/31/195405",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "canonical_url": "https://kinbro.hatenablog.com/entry/2026/12/31/195405",
+   "hatena_entry": "14729835035363941376",
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2026-12-31T19:55:27+09:00"
   }
  ]
 }

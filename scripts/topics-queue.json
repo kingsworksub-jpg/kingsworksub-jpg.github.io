@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:16:00+09:00",
+ "updated": "2026-12-31T19:55:27+09:00",
  "items": [
   {
    "category": "gear",
@@ -23722,7 +23722,7 @@
    },
    "source_of_idea": "gap",
    "id": "2026w53-002",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-12-31",
    "retry": 0,
    "claimed_at": "2026-12-31T19:16:00+09:00",
@@ -23733,7 +23733,9 @@
    "canonical_platform": "hatena",
    "content_dir": "reviews",
    "slot_time": "20:00",
-   "slot_label": "夜: テック/ソフト/制作環境(隔日)"
+   "slot_label": "夜: テック/ソフト/制作環境(隔日)",
+   "slug": "desk-top-thickness-clamp-compatibility-guide",
+   "published_at": "2026-12-31T19:55:27+09:00"
   },
   {
    "category": "tech",
