@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:05:56+09:00",
+ "updated": "2027-01-01T00:35:25+09:00",
  "items": [
   {
    "category": "gear",
@@ -15068,7 +15068,7 @@
    },
    "source_of_idea": "news",
    "id": "2026w47-025",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-11-22",
    "retry": 0,
    "claimed_at": "2027-01-01T00:02:02+09:00",
@@ -15079,7 +15079,9 @@
    "canonical_platform": "hatena",
    "content_dir": "tech",
    "slot_time": "07:30",
-   "slot_label": "朝: 検証メモ/個人備忘録"
+   "slot_label": "朝: 検証メモ/個人備忘録",
+   "slug": "anker-usb-c-hdmi-cable-monitor",
+   "published_at": "2027-01-01T00:35:25+09:00"
   },
   {
    "category": "dev",

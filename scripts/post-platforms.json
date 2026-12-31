@@ -4409,5 +4409,14 @@
     "ameba_entry": null,
     "needs_manual_review": null,
     "updated_at": "2027-01-01T00:05:03+09:00"
+  },
+  "anker-usb-c-hdmi-cable-monitor": {
+    "platforms": [
+      "hatena"
+    ],
+    "canonical_platform": "hatena",
+    "hatena_entry": "14729835035364117486",
+    "hatena_series": "後で効くこれ",
+    "hatena_series_no": 2
   }
 }
