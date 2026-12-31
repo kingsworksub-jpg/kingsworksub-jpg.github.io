@@ -6974,6 +6974,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2026-12-31T08:57:46+09:00"
+  },
+  {
+   "id": "2026w53-001",
+   "category": "whisky",
+   "theme": "ウイスキー樽のローストとトースト、内部の焼き方がもたらすバニラ香とスパイスの化学",
+   "slug": "whisky-barrel-charring-toast-chemistry",
+   "status": "published",
+   "url": "https://ameblo.jp/sfd0501/",
+   "platforms": [
+    "ameba"
+   ],
+   "canonical_platform": "ameba",
+   "canonical_url": "https://ameblo.jp/sfd0501/",
+   "hatena_entry": null,
+   "note_key": null,
+   "ameba_entry": "entry-12948291024",
+   "engine": "gemini",
+   "at": "2026-12-31T18:05:35+09:00"
   }
  ]
 }

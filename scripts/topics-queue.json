@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:37:02+09:00",
+ "updated": "2026-12-31T18:05:35+09:00",
  "items": [
   {
    "category": "gear",
@@ -23648,7 +23648,7 @@
    },
    "source_of_idea": "news",
    "id": "2026w53-001",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-12-31",
    "retry": 0,
    "claimed_at": "2026-12-31T17:37:02+09:00",
@@ -23659,7 +23659,9 @@
    "canonical_platform": "ameba",
    "content_dir": "culture",
    "slot_time": "17:30",
-   "slot_label": "夕: 機材レビュー/学習体験談"
+   "slot_label": "夕: 機材レビュー/学習体験談",
+   "slug": "whisky-barrel-charring-toast-chemistry",
+   "published_at": "2026-12-31T18:05:35+09:00"
   },
   {
    "category": "setup",
