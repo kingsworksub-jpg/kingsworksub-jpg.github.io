@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:05:56+09:00",
+ "updated": "2027-01-01T00:20:03+09:00",
  "queue": {
   "published": 278,
   "rejected": 87,
@@ -14,9 +14,9 @@
  "last_result": "published ear-training-interval-order",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-31T23:00:23+09:00",
+  "job": "x-reply",
+  "label": "X返信",
+  "since": "2027-01-01T00:20:03+09:00",
   "engine": "gemini"
  },
  "last_run": {
