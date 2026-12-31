@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:03:48+09:00",
+ "updated": "2026-12-31T13:34:22+09:00",
  "queue": {
   "published": 273,
   "rejected": 87,
@@ -13,9 +13,9 @@
  "last_result": "published portable-ssd-filesystem-selection-2026",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2026-12-31T12:03:48+09:00",
+  "job": "x-follow-dm",
+  "label": "Xフォローお礼DM",
+  "since": "2026-12-31T13:34:22+09:00",
   "engine": "gemini"
  },
  "last_run": {
