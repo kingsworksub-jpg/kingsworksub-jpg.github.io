@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:10:02+09:00",
+ "updated": "2027-01-01T07:18:24+09:00",
  "queue": {
   "published": 279,
   "rejected": 87,
@@ -13,21 +13,24 @@
  "pending_requests": 0,
  "last_result": "published anker-usb-c-hdmi-cable-monitor",
  "consecutive_failures": 0,
- "current_job": {
+ "current_job": null,
+ "last_run": {
   "job": "x-consulting",
   "label": "x-consulting",
-  "since": "2027-01-01T07:10:02+09:00",
-  "engine": "gemini"
- },
- "last_run": {
-  "job": "x-reply",
-  "label": "X返信",
   "state": "finished",
-  "at": "2027-01-01T07:00:41+09:00",
+  "at": "2027-01-01T07:18:24+09:00",
   "engine": "gemini",
-  "detail": "[i] 未処理の新規返信はありません。"
+  "detail": "[ok] analysis: C:\\Users\\norio\\my-github-blog\\data\\x-consulting\\analyses\\2027-01-01.json | deploy: } | verify: }"
  },
  "recent_runs": [
+  {
+   "job": "x-consulting",
+   "label": "x-consulting",
+   "state": "finished",
+   "at": "2027-01-01T07:18:24+09:00",
+   "engine": "gemini",
+   "detail": "[ok] analysis: C:\\Users\\norio\\my-github-blog\\data\\x-consulting\\analyses\\2027-01-01.json | deploy: } | verify: }"
+  },
   {
    "job": "x-reply",
    "label": "X返信",
@@ -99,14 +102,6 @@
    "at": "2027-01-01T02:30:25+09:00",
    "engine": "gemini",
    "detail": "[i] 未処理の新規返信はありません。"
-  },
-  {
-   "job": "x-follow-dm",
-   "label": "Xフォローお礼DM",
-   "state": "finished",
-   "at": "2027-01-01T02:05:34+09:00",
-   "engine": "gemini",
-   "detail": "[done] フォロバのみ: 3件 / 見送り: 0件"
   }
  ],
  "engine_post": "gemini",
