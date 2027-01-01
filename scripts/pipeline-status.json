@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:03:11+09:00",
+ "updated": "2027-01-02T00:20:02+09:00",
  "queue": {
   "published": 282,
   "rejected": 88,
@@ -14,9 +14,9 @@
  "last_result": "published little-prince-1943-essay",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2027-01-01T23:00:35+09:00",
+  "job": "x-reply",
+  "label": "X返信",
+  "since": "2027-01-02T00:20:02+09:00",
   "engine": "gemini"
  },
  "last_run": {
