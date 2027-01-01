@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:31:37+09:00",
+ "updated": "2027-01-01T22:58:01+09:00",
  "items": [
   {
    "category": "gear",
@@ -4366,7 +4366,7 @@
    "category": "music",
    "new_category": null,
    "theme": "Randy Crawford, Raw Silk",
-   "angle": "https://amzn.asia/d/03cif17Z",
+   "angle": "{{ASP_MOSHIMO:ASIN_OR_SLUG}}/03cif17Z",
    "article_type": "",
    "keywords": [],
    "subjects": [],
@@ -17460,7 +17460,7 @@
     "total": 85
    },
    "id": "2026w48-032",
-   "status": "in_progress",
+   "status": "published",
    "created": "2026-11-27",
    "retry": 0,
    "claimed_at": "2027-01-01T22:31:37+09:00",
@@ -17471,7 +17471,9 @@
    "canonical_platform": "note",
    "content_dir": "culture",
    "slot_time": "23:00",
-   "slot_label": "就寝前: カルチャーエッセイ"
+   "slot_label": "就寝前: カルチャーエッセイ",
+   "slug": "little-prince-1943-essay",
+   "published_at": "2027-01-01T22:58:01+09:00"
   },
   {
    "category": "interior",

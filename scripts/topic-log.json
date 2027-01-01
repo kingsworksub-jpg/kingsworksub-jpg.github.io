@@ -7163,6 +7163,24 @@
    "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
    "engine": "gemini",
    "at": "2027-01-01T22:30:19+09:00"
+  },
+  {
+   "id": "2026w48-032",
+   "category": "book",
+   "theme": "『星の王子さま』1943年、戦時下の亡命先で生まれた寓話",
+   "slug": "little-prince-1943-essay",
+   "status": "published",
+   "url": "https://note.com/shining_finger01/n/nce6885cd6e9c",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "canonical_url": "https://note.com/shining_finger01/n/nce6885cd6e9c",
+   "hatena_entry": null,
+   "note_key": "nce6885cd6e9c",
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2027-01-01T22:58:07+09:00"
   }
  ]
 }
