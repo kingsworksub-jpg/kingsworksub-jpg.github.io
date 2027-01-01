@@ -4434,5 +4434,12 @@
   "ameba_entry": null,
   "needs_manual_review": null,
   "updated_at": "2027-01-01T19:00:18+09:00"
+ },
+ "leather-vs-knit-gloves-2027": {
+  "platforms": [
+   "note"
+  ],
+  "canonical_platform": "note",
+  "note_key": "n022a5756e39c"
  }
 }
