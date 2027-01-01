@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:58:01+09:00",
+ "updated": "2027-01-02T00:03:11+09:00",
  "items": [
   {
    "category": "gear",
@@ -11628,9 +11628,18 @@
    },
    "source_of_idea": "calendar",
    "id": "2026w45-011",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-08",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2027-01-02T00:03:11+09:00",
+   "channel": "hatena",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "content_dir": "tech",
+   "slot_time": "07:30",
+   "slot_label": "朝: 検証メモ/個人備忘録"
   },
   {
    "category": "net",
