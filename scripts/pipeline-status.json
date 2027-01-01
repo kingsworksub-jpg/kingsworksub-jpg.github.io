@@ -1,17 +1,16 @@
 {
- "updated": "2027-01-01T17:41:34+09:00",
+ "updated": "2027-01-01T18:23:01+09:00",
  "queue": {
-  "published": 279,
+  "published": 280,
   "rejected": 87,
   "approved": 20,
-  "deleted": 2,
-  "in_progress": 1
+  "deleted": 2
  },
  "today_posts": 0,
  "daily_limit": 6,
  "engine_today": "gemini",
  "pending_requests": 0,
- "last_result": "published anker-usb-c-hdmi-cable-monitor",
+ "last_result": "published eric-dolphy-out-to-lunch-1964",
  "consecutive_failures": 0,
  "current_job": {
   "job": "blog-post",

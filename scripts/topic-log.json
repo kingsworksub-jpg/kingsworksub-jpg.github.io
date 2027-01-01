@@ -7118,6 +7118,24 @@
    "reason": "stage 1 (google/gemini-flash-latest#high) did not publish (timeout); cleaned up",
    "engine": "gemini",
    "at": "2027-01-01T08:37:59+09:00"
+  },
+  {
+   "id": "2026w53-004",
+   "category": "jazz",
+   "theme": "エリック・ドルフィー『Out to Lunch!』、1964年のアヴァンギャルドが提示した自由なリズム",
+   "slug": "eric-dolphy-out-to-lunch-1964",
+   "status": "published",
+   "url": "https://note.com/shining_finger01/n/n705a07612860",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "canonical_url": "https://note.com/shining_finger01/n/n705a07612860",
+   "hatena_entry": null,
+   "note_key": "n705a07612860",
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2027-01-01T18:23:01+09:00"
   }
  ]
 }
