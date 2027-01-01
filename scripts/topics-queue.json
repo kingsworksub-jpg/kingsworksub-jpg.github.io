@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:48:23+09:00",
+ "updated": "2027-01-02T08:31:34+09:00",
  "items": [
   {
    "category": "gear",
@@ -13694,9 +13694,18 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w47-001",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-22",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2027-01-02T08:31:34+09:00",
+   "channel": "hatena",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "content_dir": "culture",
+   "slot_time": "07:30",
+   "slot_label": "朝: 検証メモ/個人備忘録"
   },
   {
    "category": "drink-lab",
