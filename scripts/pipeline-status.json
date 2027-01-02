@@ -1,10 +1,11 @@
 {
- "updated": "2027-01-02T20:00:29+09:00",
+ "updated": "2027-01-02T21:00:50+09:00",
  "queue": {
   "published": 285,
   "rejected": 88,
-  "approved": 14,
-  "deleted": 2
+  "approved": 13,
+  "deleted": 2,
+  "in_progress": 1
  },
  "today_posts": 3,
  "daily_limit": 6,
