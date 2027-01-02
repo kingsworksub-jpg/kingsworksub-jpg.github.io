@@ -7217,6 +7217,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2027-01-02T09:19:28+09:00"
+  },
+  {
+   "id": "2026w46-005",
+   "category": "drink-tools",
+   "theme": "ペットボトルの炭酸キープキャップは効くのか、空気で加圧しても炭酸が抜ける理由",
+   "slug": "carbonation-keeper-cap-effective",
+   "status": "published",
+   "url": "https://kinbro.hatenablog.com/entry/14729835035365291997",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "canonical_url": "https://kinbro.hatenablog.com/entry/14729835035365291997",
+   "hatena_entry": "14729835035365291997",
+   "note_key": null,
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2027-01-02T17:44:01+09:00"
   }
  ]
 }
