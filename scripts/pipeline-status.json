@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T22:30:25+09:00",
+ "updated": "2027-01-02T22:50:02+09:00",
  "queue": {
   "published": 286,
   "rejected": 88,
@@ -14,9 +14,9 @@
  "last_result": "published godfather-cinematography-gordon-willis",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2027-01-02T21:30:02+09:00",
+  "job": "x-reply",
+  "label": "X返信",
+  "since": "2027-01-02T22:50:02+09:00",
   "engine": "gemini"
  },
  "last_run": {
