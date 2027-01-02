@@ -4465,5 +4465,18 @@
   "hatena_series": "失敗が残したこれ",
   "hatena_series_no": 1,
   "title": "来客とスマート家電を分けてつなぐ、ゲストWi-Fi設定の手順と考え方"
+ },
+ "sports-drink-osmotic-pressure": {
+  "title": "等張性ドリンクの280〜300mOsm/Lを成分表示から読み解く",
+  "platforms": [
+   "hatena"
+  ],
+  "hatena_entry": "14729835035365078429",
+  "hatena_series": null,
+  "hatena_series_no": null,
+  "note_key": null,
+  "ameba_entry": null,
+  "needs_manual_review": null,
+  "updated_at": "2027-01-02T10:00:16+09:00"
  }
 }
