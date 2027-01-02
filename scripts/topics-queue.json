@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T21:25:46+09:00",
+ "updated": "2027-01-02T22:30:25+09:00",
  "items": [
   {
    "category": "gear",
@@ -13773,9 +13773,18 @@
    },
    "source_of_idea": "matrix",
    "id": "2026w47-002",
-   "status": "approved",
+   "status": "in_progress",
    "created": "2026-11-22",
-   "retry": 0
+   "retry": 0,
+   "claimed_at": "2027-01-02T22:30:25+09:00",
+   "channel": "hatena",
+   "platforms": [
+    "hatena"
+   ],
+   "canonical_platform": "hatena",
+   "content_dir": "culture",
+   "slot_time": "23:00",
+   "slot_label": "就寝前: 検証メモ/個人備忘録(隔日)"
   },
   {
    "category": "software",
