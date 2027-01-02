@@ -7235,6 +7235,24 @@
    "ameba_entry": null,
    "engine": "gemini",
    "at": "2027-01-02T17:44:01+09:00"
+  },
+  {
+   "id": "2026w48-058",
+   "category": "film",
+   "theme": "『ゴッドファーザー』の撮影、暗い色が作ったマフィアの世界",
+   "slug": "godfather-cinematography-gordon-willis",
+   "status": "published",
+   "url": "https://note.com/shining_finger01/n/n41c42d52f6b8",
+   "platforms": [
+    "note"
+   ],
+   "canonical_platform": "note",
+   "canonical_url": "https://note.com/shining_finger01/n/n41c42d52f6b8",
+   "hatena_entry": null,
+   "note_key": "n41c42d52f6b8",
+   "ameba_entry": null,
+   "engine": "gemini",
+   "at": "2027-01-02T21:25:46+09:00"
   }
  ]
 }
