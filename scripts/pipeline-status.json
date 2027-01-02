@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T21:00:50+09:00",
+ "updated": "2027-01-02T21:21:13+09:00",
  "queue": {
   "published": 285,
   "rejected": 88,
@@ -14,9 +14,9 @@
  "last_result": "published carbonation-keeper-cap-effective",
  "consecutive_failures": 0,
  "current_job": {
-  "job": "blog-post",
-  "label": "投稿",
-  "since": "2027-01-02T20:00:29+09:00",
+  "job": "x-reply",
+  "label": "X返信",
+  "since": "2027-01-02T21:21:13+09:00",
   "engine": "gemini"
  },
  "last_run": {
